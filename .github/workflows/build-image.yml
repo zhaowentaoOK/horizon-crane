@@ -1,0 +1,34 @@
+name: Build Horizon CraneCloud image
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "crane/**"
+      - "config.wentao.json"
+      - ".github/workflows/build-image.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Checkout deployment files
+        uses: actions/checkout@v6
+      - name: Checkout Horizon upstream (pinned)
+        uses: actions/checkout@v6
+        with:
+          repository: Thysrael/Horizon
+          ref: 1af79d96c2633b9d826789866474abc34b5448ac
+          path: repo
+      - name: Build and push to GHCR
+        run: |
+          IMAGE="ghcr.io/${{ github.repository_owner }}/horizon-crane:latest"
+          docker build -f crane/Dockerfile -t "$IMAGE" .
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker push "$IMAGE"
+          echo "Pushed $IMAGE"
+          echo "Reminder: set the GHCR package visibility to Public so CraneCloud can pull it without credentials."
