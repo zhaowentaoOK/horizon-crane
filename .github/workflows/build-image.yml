@@ -26,7 +26,8 @@ jobs:
           path: repo
       - name: Build and push to GHCR
         run: |
-          IMAGE="ghcr.io/${{ github.repository_owner }}/horizon-crane:latest"
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          IMAGE="ghcr.io/$OWNER/horizon-crane:latest"
           docker build -f crane/Dockerfile -t "$IMAGE" .
           echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
           docker push "$IMAGE"
