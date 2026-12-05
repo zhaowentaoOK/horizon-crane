@@ -1,0 +1,51 @@
+name: Horizon Preview Run
+
+# Preview runner: runs Horizon on GitHub Actions and publishes the digest to
+# GitHub Pages (gh-pages branch). Manual trigger only; the CraneCloud app is
+# the primary runner once deployed. Secrets needed in this repo:
+# GOOGLE_API_KEY, APIFY_TOKEN (GITHUB_TOKEN is the built-in one).
+
+on:
+  workflow_dispatch:
+
+jobs:
+  preview-summary:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: Thysrael/Horizon
+          ref: 1af79d96c2633b9d826789866474abc34b5448ac
+          path: repo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+      - name: Install dependencies (with OpenBB extra)
+        working-directory: repo
+        run: uv sync --frozen --no-dev --extra openbb
+      - name: Prepare config
+        run: cp config.wentao.json repo/data/config.json
+      - name: Run Horizon
+        working-directory: repo
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run horizon --hours 24
+      - name: List generated summaries
+        run: ls -la repo/data/summaries/ repo/docs/_posts/ || true
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./repo/docs
+          keep_files: true
+          commit_message: "Horizon daily summary"
+          publish_branch: gh-pages
+          enable_jekyll: true
