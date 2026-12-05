@@ -31,6 +31,11 @@ jobs:
         run: uv sync --frozen --no-dev --extra openbb
       - name: Prepare config
         run: cp config.wentao.json repo/data/config.json
+      - name: Fix Pages baseurl
+        run: |
+          sed -i 's|^baseurl:.*|baseurl: "/horizon-crane"|' repo/docs/_config.yml
+          sed -i 's|^url:.*|url: "https://zhaowentaook.github.io"|' repo/docs/_config.yml
+          grep -E '^(baseurl|url):' repo/docs/_config.yml
       - name: Run Horizon
         working-directory: repo
         env:
