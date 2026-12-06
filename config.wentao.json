@@ -25,7 +25,7 @@
           "llm-inference",
           "machine-learning"
         ],
-        "limit": 9
+        "limit": 7
       },
       "dev": {
         "categories": [
@@ -35,7 +35,7 @@
           "linux-kernel",
           "cuda"
         ],
-        "limit": 6
+        "limit": 5
       },
       "finance": {
         "categories": [
@@ -43,19 +43,19 @@
           "equities",
           "semiconductors"
         ],
-        "limit": 5
+        "limit": 4
       },
       "social": {
         "categories": [
           "social",
           "crypto"
         ],
-        "limit": 5
+        "limit": 3
       }
     },
     "default_group": "other",
-    "default_group_limit": 4,
-    "max_items": 24,
+    "default_group_limit": 3,
+    "max_items": 16,
     "profile_order": [
       "tech-news",
       "finance-news",
@@ -94,7 +94,7 @@
       "country": null,
       "enabled": true,
       "language": null,
-      "max_records": 50,
+      "max_records": 25,
       "mode": "ArtList",
       "profile": [
         "tech-news",
@@ -165,7 +165,7 @@
       "country": "US",
       "enabled": true,
       "language": "en",
-      "max_results": 50,
+      "max_results": 20,
       "profile": [
         "tech-news",
         "finance-news"
@@ -175,7 +175,7 @@
     "hackernews": {
       "category": "ai-tools",
       "enabled": true,
-      "fetch_top_stories": 30,
+      "fetch_top_stories": 20,
       "min_score": 100,
       "profile": "tech-news"
     },
@@ -381,7 +381,7 @@
           "category": "ai-news",
           "channel": "zaihuapd",
           "enabled": true,
-          "fetch_limit": 20,
+          "fetch_limit": 12,
           "profile": [
             "tech-news",
             "finance-news"
