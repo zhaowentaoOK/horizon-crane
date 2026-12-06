@@ -1,15 +1,19 @@
-name: Horizon Preview Run
+name: Horizon Daily Run
 
-# Preview runner: runs Horizon on GitHub Actions and publishes the digest to
-# GitHub Pages (gh-pages branch). Manual trigger only; the CraneCloud app is
-# the primary runner once deployed. Secrets needed in this repo:
+# Daily runner on GitHub Actions: runs Horizon and publishes the digest to
+# GitHub Pages (gh-pages branch). Schedule 23:30 UTC = 07:30 Asia/Shanghai;
+# manual trigger kept for same-day reruns. Secrets needed in this repo:
 # GOOGLE_API_KEY, APIFY_TOKEN (GITHUB_TOKEN is the built-in one).
+# Remove the schedule block when the CraneCloud app takes over as the
+# primary runner.
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "30 23 * * *"
 
 jobs:
-  preview-summary:
+  daily-summary:
     runs-on: ubuntu-latest
     permissions:
       contents: write
