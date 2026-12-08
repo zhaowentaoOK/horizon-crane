@@ -1,16 +1,20 @@
 name: Horizon Daily Run
 
 # Daily runner on GitHub Actions: runs Horizon and publishes the digest to
-# GitHub Pages (gh-pages branch). Schedule 23:30 UTC = 07:30 Asia/Shanghai;
-# manual trigger kept for same-day reruns. Secrets needed in this repo:
+# GitHub Pages (gh-pages branch). Schedule 23:37 UTC = 07:37 Asia/Shanghai
+# (off the congested :00/:30 minutes; GitHub schedule can still lag, so a
+# Muse-side fallback check triggers workflow_dispatch if a run is missing).
+# Manual trigger kept for same-day reruns. Secrets needed in this repo:
 # GOOGLE_API_KEY, APIFY_TOKEN (GITHUB_TOKEN is the built-in one).
-# Remove the schedule block when the CraneCloud app takes over as the
-# primary runner.
+# The summary date is patched to Asia/Shanghai below: upstream Horizon
+# dates editions by UTC, which put the 07:30 Beijing run on the previous
+# day's page. Remove the schedule block when the CraneCloud app takes over
+# as the primary runner.
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 23 * * *"
+    - cron: "37 23 * * *"
 
 jobs:
   daily-summary:
@@ -40,6 +44,34 @@ jobs:
           sed -i 's|^baseurl:.*|baseurl: "/horizon-crane"|' repo/docs/_config.yml
           sed -i 's|^url:.*|url: "https://zhaowentaook.github.io"|' repo/docs/_config.yml
           grep -E '^(baseurl|url):' repo/docs/_config.yml
+      - name: Patch summary date to Asia/Shanghai
+        working-directory: repo
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          p = pathlib.Path("src/orchestrator.py")
+          s = p.read_text()
+          if "from zoneinfo import ZoneInfo" not in s:
+              s = s.replace("from datetime import datetime, timedelta, timezone\n",
+                            "from datetime import datetime, timedelta, timezone\nfrom zoneinfo import ZoneInfo\n", 1)
+          n = s.count('datetime.now(timezone.utc).strftime("%Y-%m-%d")')
+          s = s.replace('datetime.now(timezone.utc).strftime("%Y-%m-%d")',
+                        'datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d")')
+          p.write_text(s)
+          print(f"orchestrator.py date patches: {n}")
+          if n == 0:
+              sys.exit("date pattern not found in orchestrator.py")
+          h = pathlib.Path("src/processing/history.py")
+          t = h.read_text()
+          if "from zoneinfo import ZoneInfo" not in t:
+              t = t.replace("from datetime import date, datetime, timedelta, timezone\n",
+                            "from datetime import date, datetime, timedelta, timezone\nfrom zoneinfo import ZoneInfo\n", 1)
+          m = t.count("datetime.now(timezone.utc).date()")
+          t = t.replace("datetime.now(timezone.utc).date()",
+                        'datetime.now(ZoneInfo("Asia/Shanghai")).date()')
+          h.write_text(t)
+          print(f"history.py date patches: {m}")
+          PY
       - name: Run Horizon
         working-directory: repo
         env:
