@@ -6,135 +6,143 @@ lang: en
 ---
 
 {% raw %}
-> From 69 items, 7 important content pieces were selected
+> From 71 items, 8 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [vLLM v0.35.0 Released With Python 3.14, CUDA 13.2, and New Model Support](#item-tech-news-1) ⭐️ 8.0/10
-2. [State of AI 2026: Trends in Token Volume and Enterprise Spending](#item-tech-news-2) ⭐️ 8.0/10
-3. [Debian APT May Drop Support for Legacy Repositories in 2027](#item-tech-news-3) ⭐️ 7.0/10
-4. [Bluefin Linux Releases Dakotaraptor Beta Built Without Fedora](#item-tech-news-4) ⭐️ 7.0/10
-5. [Introducing DPC: A New Video Generative World Model](#item-tech-news-5) ⭐️ 7.0/10
+1. [vLLM v0.35.0 Released With Python 3.14, CUDA 13.2, and ROCm 10.1 Support](#item-tech-news-1) ⭐️ 8.0/10
+2. [Debian APT Plans to Remove Legacy Repository Formats in 2027](#item-tech-news-2) ⭐️ 7.0/10
 
 **Financial News**
-1. [U.S.-China Tech Spending and Industrial Policy](#item-finance-news-1) ⭐️ 8.0/10
-2. [Kalshi asks Supreme Court to delay sports prediction market case](#item-finance-news-2) ⭐️ 8.0/10
+1. [EU Designates AWS and Azure as Gatekeepers](#item-finance-news-1) ⭐️ 9.0/10
+2. [U.S.-China Tech Spending Disparity](#item-finance-news-2) ⭐️ 8.0/10
+3. [White House convenes financial and corporate leaders for AI security meeting](#item-finance-news-3) ⭐️ 7.0/10
+4. [Kalshi asks Supreme Court to delay sports prediction market case](#item-finance-news-4) ⭐️ 7.0/10
+5. [CIA Shares Secret Economic Intelligence With AI Firms](#item-finance-news-5) ⭐️ 7.0/10
+6. [US Justice Department Issues AI Compliance Guidance](#item-finance-news-6) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [vLLM v0.35.0 Released With Python 3.14, CUDA 13.2, and New Model Support](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) ⭐️ 8.0/10
+### [vLLM v0.35.0 Released With Python 3.14, CUDA 13.2, and ROCm 10.1 Support](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) ⭐️ 8.0/10
 
-vLLM version 0.35.0 has been released, featuring 1,709 commits from 571 contributors. The release updates default release Docker images and environments to Python 3.14 and upgrades the default CUDA build to CUDA 13.2.1 with FlashInfer 0.7.6.post1, alongside ROCm 10.1 support. It introduces native serving support for new models including Kimi K3.1 Pro, Tencent HY4, Inkling 2, and NVIDIA Nemotron variants. Additionally, v0.35.0 delivers hardware-specific performance optimizations for NVIDIA Blackwell and Hopper architectures and AMD MI355X GPUs, as well as breaking changes that remove legacy models like Mamba1 and DBRX.
+vLLM version 0.35.0 has been released, featuring 1,709 commits from 571 contributors. The update shifts default release Docker images and environments to Python 3.14 and upgrades the default CUDA build to CUDA 13.2.1 with FlashInfer 0.7.6.post1, while ROCm wheels and images move to ROCm 10.1. New hardware optimizations, engine core enhancements, security fixes, and model integrations—including Kimi K3.1 Pro and Tencent HY4—are included across NVIDIA, AMD, CPU, and XPU platforms.
 
 github · khluu · Dec 8, 11:07
 
-**「Framework Context」** vLLM is an open-source high-throughput, memory-efficient LLM serving and inference engine designed to optimize memory management through techniques like PagedAttention. Major version updates typically bundle runtime environment upgrades, driver version dependencies, and core hardware accelerator integrations for newly released model architectures.
+**「Core Serving Framework Context」** vLLM is an open-source high-throughput, memory-efficient LLM serving and inference engine that uses PagedAttention to manage key-value cache memory. Major version updates typically bundle ecosystem dependencies, performance optimizations for new GPU architectures, and expanding model families.
 
-**「Upgrade and Compatibility Notice」** Users upgrading to v0.35.0 must account for breaking changes that remove deprecated components—such as Mamba1 models, DBRX, and the lm-format-enforcer structured-outputs backend—while ensuring compatibility with the new default Python 3.14 runtime and updated CUDA 13.2 or ROCm 10.1 environments.
+**「Upgrade and Compatibility Notice」** Upgrading to v0.35.0 requires adapting to breaking changes, including the removal of Mamba1 models, the lm-format-enforcer structured-outputs backend, and several legacy CLI flags and model architectures such as DBRX. Users must also account for the environment default shift to Python 3.14 and CUDA 13.2 or ROCm 10.1.
 
-**Tags**: `#Artificial Intelligence`, `#Machine Learning`, `#Open Source`, `#Software Engineering`, `#Computer Systems`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#open source`, `#software engineering`, `#computer systems`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [State of AI 2026: Trends in Token Volume and Enterprise Spending](https://openrouter.ai/state-of-ai/2026) ⭐️ 8.0/10
+### [Debian APT Plans to Remove Legacy Repository Formats in 2027](https://lwn.net/Articles/1108845/) ⭐️ 7.0/10
 
-An analysis of the artificial intelligence landscape in 2026 highlights shifts in token usage volume, enterprise spending patterns, and model switching behavior derived from aggregated data. The report notes that while 57% of enterprises used more tokens in November than in June, nearly a third experienced a decline in overall spending. Additionally, the data indicates that model switching behavior among users is accelerating.
-
-hackernews · vinhnx · Dec 8, 17:00 · [Discussion](https://news.ycombinator.com/item?id=50810899)
-
-**「Background」** OpenRouter operates as a multi-model AI inference platform and aggregation hub, processing large volumes of real-world large language model interactions that researchers use for empirical usage studies.
-
-**「Impact」** Organizations face shifting economic dynamics where rising token consumption does not necessarily correlate with increased software spending, requiring closer monitoring of provider costs and caching efficiency.
-
-**「Community Discussion」** Commenters noted that OpenRouter represents a smaller window compared to the broader AI market, where the majority of global traffic continues to flow directly through major labs like Anthropic and OpenAI. Users also discussed how rapid provider switching can introduce cache-breaking costs, and debated the security practices preventing model weights from leaking.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arxiv.org/abs/2601.10088">[2601.10088] State of AI : An Empirical 100 Trillion Token ...</a></li>
-<li><a href="https://openrouter.ai/state-of-ai">State of AI 2025: 100T Token LLM Usage Study | OpenRouter</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#artificial intelligence`, `#machine learning`, `#industry trends`, `#large language models`, `#software engineering`
-
----
-
-<a id="item-tech-news-3"></a>
-### [Debian APT May Drop Support for Legacy Repositories in 2027](https://lwn.net/Articles/1108845/) ⭐️ 7.0/10
-
-Debian APT maintainer Julian Andres Klode announced that stable releases beginning in 2027 may drop support for legacy repository formats. The change follows the discovery and patching of a critical security vulnerability, tracked as CVE-2026-109518, which could have permitted remote code execution through attacker-controlled packages. As a result, users and repository owners will likely need to update their configurations before the 2027 rollout to maintain compatibility.
+Following the discovery of a critical security vulnerability \(CVE-2026-109518\), Debian APT maintainer Julian Andres Klode announced plans to remove support for legacy repository formats starting in stable Debian releases in 2027. The vulnerability could have allowed an attacker to install a controlled package and achieve remote code execution before it was patched. Consequently, Debian users and repository owners may need to update their repository configurations to maintain compatibility.
 
 rss · LWN.net · Dec 8, 15:00
 
-**「Background」** Debian&\#x27;s Advanced Package Tool \(APT\) manages software installation and updates across Debian and its derivative Linux distributions, relying on structured repository metadata to fetch and verify packages.
+**「Background」** APT is the core package management utility used by Debian and its derivatives like Ubuntu to handle software installation, removal, and updates from remote repositories.
 
-**「Impact」** Administrators and developers maintaining custom or legacy Debian package repositories must migrate to supported formats before 2027 to prevent client update failures.
+**「Impact」** Administrators managing custom or legacy Debian package repositories must migrate to supported formats before 2027 to prevent update failures on stable Debian systems.
 
-**Tags**: `#debian`, `#apt`, `#linux`, `#security`, `#software engineering`
-
----
-
-<a id="item-tech-news-4"></a>
-### [Bluefin Linux Releases Dakotaraptor Beta Built Without Fedora](https://lwn.net/Articles/1112290/) ⭐️ 7.0/10
-
-The Bluefin Linux distribution has released its &quot;Dakotaraptor&quot; beta, abandoning its previous Fedora base to rebuild the operating system from scratch. The project now utilizes standard CNCF and Apache projects directly, bypassing traditional intermediary distribution tooling to deliver its desktop environment.
-
-rss · LWN.net · Dec 8, 14:59
-
-**「Background」** Bluefin previously relied on a Fedora foundation to build and distribute its desktop operating system. Linux distributions traditionally depend on upstream base distributions or specialized build toolchains to manage packages and system components.
-
-**「Impact」** Users and developers evaluating the Dakotaraptor beta will experience a fundamentally different underlying architecture that relies on cloud-native and Apache ecosystem projects rather than Fedora-based packages and workflows.
-
-**Tags**: `#Linux`, `#Operating Systems`, `#Open Source`, `#CNCF`, `#Software Engineering`
-
----
-
-<a id="item-tech-news-5"></a>
-### [Introducing DPC: A New Video Generative World Model](https://twitter.com/ylecun/status/tweet-2130297365361754480) ⭐️ 7.0/10
-
-Researcher Dongwonn Kim introduced DPC \(Denoising Predictive Coding\), a new video generative world model that performs predictions within its own learned representation space. The release was highlighted via a retweet by Yann LeCun, drawing attention from the artificial intelligence and machine learning research community.
-
-twitter · Yann LeCun · Dec 8, 13:44
-
-**「Background」** Video generative world models attempt to simulate physical environments and predict future visual states from past observations.
-
-**Tags**: `#artificial intelligence`, `#machine learning`, `#generative models`, `#video generation`, `#world models`
+**Tags**: `#Debian`, `#APT`, `#Linux`, `#Security`, `#Package Management`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [U.S.-China Tech Spending and Industrial Policy](https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html) ⭐️ 8.0/10
+### [EU Designates AWS and Azure as Gatekeepers](https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html) ⭐️ 9.0/10
 
-From 2019 to 2024, China spent over $5 trillion on industrial policy, more than five times the $989.6 billion spent by the U.S., according to a Center for Strategic and International Studies report.
+The European Commission designated Amazon AWS and Microsoft Azure as gatekeepers under the Digital Markets Act on December 8, 2026, giving both companies a six-month deadline to comply with strict regulatory requirements.
 
-rss · CNBC Finance · Dec 8, 23:41
+telegram · zaihuapd · Dec 9, 02:53
 
-**「Background」** The figures estimate total state incentives including subsidies and below-market credit rates as part of a global technology-spending race.
+**「Background」** The Digital Markets Act is an EU regulation designed to curb the market power of large technology platforms acting as vital gateways between businesses and consumers.
 
-**Tags**: `#Industrial Policy`, `#U.S.-China Relations`, `#Semiconductors`, `#Technology`
+**「Impact」** Enterprise cloud customers and the designated technology companies face potential operational changes and lower switching barriers as they prepare to meet the EU compliance deadline.
+
+**Tags**: `#Digital Markets Act`, `#Amazon AWS`, `#Microsoft Azure`, `#EU Regulation`, `#Cloud Computing`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [Kalshi asks Supreme Court to delay sports prediction market case](https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html) ⭐️ 8.0/10
+### [U.S.-China Tech Spending Disparity](https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html) ⭐️ 8.0/10
 
-Prediction market platform Kalshi filed a brief on Monday asking the Supreme Court to delay hearing New Jersey&\#x27;s petition regarding whether federal authorities or state governments have the power to regulate sports-related event contracts.
+From 2019 to 2024, China spent over $5 trillion on industrial policy, more than five times the $989.6 billion spent by the U.S., according to a report published by the Center for Strategic and International Studies.
+
+rss · CNBC Finance · Dec 9, 02:19
+
+**「Background」** Industrial policy involves government-directed subsidies, below-market credit rates, and state incentives designed to boost domestic technology and manufacturing sectors.
+
+**「Impact」** Global technology companies and foreign firms in China are increasingly pursuing partnerships and joint ventures with Chinese counterparts to access local research networks and innovation hubs.
+
+**Tags**: `#U.S.-China Relations`, `#Industrial Policy`, `#Semiconductors`, `#Technology`, `#Economy`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [White House convenes financial and corporate leaders for AI security meeting](https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html) ⭐️ 7.0/10
+
+JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among corporate leaders scheduled to attend a White House roundtable on artificial intelligence and critical-infrastructure security on Wednesday, according to a U.S. administration official.
+
+rss · CNBC Finance · Dec 9, 06:03
+
+**「Background」** The meeting aims to strengthen protections for essential U.S. systems amid growing government concern that artificial intelligence advances could give attackers more powerful tools to target critical infrastructure like banking and energy.
+
+**「Impact」** Financial institutions and other critical infrastructure operators may face tighter security requirements or coordinated government standards as officials push to address artificial intelligence-related hacking risks.
+
+**Tags**: `#Artificial Intelligence`, `#Critical Infrastructure`, `#Banking`, `#Government Policy`, `#Cybersecurity`
+
+---
+
+<a id="item-finance-news-4"></a>
+### [Kalshi asks Supreme Court to delay sports prediction market case](https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html) ⭐️ 7.0/10
+
+Prediction market platform Kalshi asked the Supreme Court to delay hearing a case on whether federal authorities or states should regulate sports-related event contracts until lower courts review new federal rules.
 
 rss · CNBC Finance · Dec 8, 17:01
 
-**「Background」** The legal dispute centers on conflicting federal appeals court rulings over whether sports prediction markets are federally regulated financial derivatives or state-governed sports betting.
+**「Background」** New Jersey and other states argue that sports prediction markets are a form of gambling subject to local laws, while exchanges maintain they are federally regulated derivatives under the Commodity Futures Trading Commission.
 
-**「Impact」** A Supreme Court decision to delay the case would postpone regulatory clarity for prediction market platforms, state regulators, and traders operating across the industry.
+**「Impact」** A Supreme Court decision to delay the case would extend the regulatory uncertainty for prediction market platforms, traders, and state gaming regulators operating across different jurisdictions.
 
-**Tags**: `#Prediction Markets`, `#Regulation`, `#Supreme Court`, `#Derivatives`, `#Legal`
+**Tags**: `#Regulation`, `#Supreme Court`, `#Prediction Markets`, `#Derivatives`
+
+---
+
+<a id="item-finance-news-5"></a>
+### [CIA Shares Secret Economic Intelligence With AI Firms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5) ⭐️ 7.0/10
+
+According to officials, the Central Intelligence Agency \(CIA\) is sharing secret economic intelligence with leading artificial intelligence companies.
+
+google\_news · The Washington Post · Dec 9, 07:32
+
+**「Background」** Intelligence agencies traditionally gather confidential data on foreign economies and governments to inform national security decisions and policy.
+
+**Tags**: `#Artificial Intelligence`, `#Intelligence Community`, `#National Security`, `#Economic Policy`
+
+---
+
+<a id="item-finance-news-6"></a>
+### [US Justice Department Issues AI Compliance Guidance](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXy04d0hobzFaNkx1emFkSkxHSG1HOEQtOGU5YkVRYi1NZF92Y2RQbmczVjZLc0s4UndQcW5NY3E2ZnJnNFlMZmI2N3ZJdGt3RFhVUG5FLTJiWXJ1LWxkZkFWR2tYbWNBX0kwWGRXVW1wdk5od1hTdXh0RmZrNHg1TXlycGFGT0ZrUEdOTE82VnAyYy1paFkyQmliNU4ta1Z6X1FXNzV0WkZaVEFaMnhoQzhIaXEzV2lpNFYySVdFN09HQnFKdjQxcE9lRW5Rc0ZVOVVrUXlKUTZQZjgwREo0d2l6WWowTkE?oc=5) ⭐️ 7.0/10
+
+The U.S. Justice Department has released new guidance outlining how prosecutors will evaluate corporate compliance programs that incorporate artificial intelligence systems.
+
+google\_news · Herbert Smith Freehills Kramer · Dec 9, 05:07
+
+**「Background」** Federal prosecutors regularly assess corporate compliance programs—formal internal policies and monitoring systems designed to prevent and detect legal violations—to determine appropriate penalties during investigations.
+
+**「Impact」** Businesses utilizing artificial intelligence must update their internal oversight frameworks to align with federal evaluation standards and mitigate potential legal liabilities.
+
+**Tags**: `#Artificial Intelligence`, `#Department of Justice`, `#Corporate Compliance`, `#Regulation`
 
 ---
 {% endraw %}
