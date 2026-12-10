@@ -33,3 +33,19 @@ jobs:
           docker push "$IMAGE"
           echo "Pushed $IMAGE"
           echo "Reminder: set the GHCR package visibility to Public so CraneCloud can pull it without credentials."
+      - name: Mirror to DockerHub (CraneCloud pulls DockerHub reliably)
+        env:
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [ -z "$DOCKERHUB_TOKEN" ]; then
+            echo "DOCKERHUB_TOKEN secret not set; skipping DockerHub mirror."
+            exit 0
+          fi
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          SRC="ghcr.io/$OWNER/horizon-crane:latest"
+          DST="docker.io/$DOCKERHUB_USERNAME/horizon-crane:latest"
+          echo "$DOCKERHUB_TOKEN" | docker login docker.io -u "$DOCKERHUB_USERNAME" --password-stdin
+          docker tag "$SRC" "$DST"
+          docker push "$DST"
+          echo "Pushed $DST"
