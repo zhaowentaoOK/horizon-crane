@@ -6,91 +6,99 @@ lang: en
 ---
 
 {% raw %}
-> From 50 items, 5 important content pieces were selected
+> From 49 items, 5 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [OpenAI publishes 12 model-generated mathematics papers with formal proofs for major conjectures](#item-tech-news-1) ⭐️ 9.0/10
-2. [Gravity Linux Released for M4 Macs With Vulkan 1.4 Support](#item-tech-news-2) ⭐️ 8.0/10
-3. [OpenAI&\#x27;s GPT-6.3 Astra Generates Animated Videos via Custom Code](#item-tech-news-3) ⭐️ 8.0/10
-4. [Developer Turns Hometown Into a 144 km² Open World Using an Echo Dot](#item-tech-news-4) ⭐️ 7.0/10
-5. [Deterministic BitTorrent Infohashes for Open-Weight Models](#item-tech-news-5) ⭐️ 7.0/10
+1. [OpenAI&\#x27;s GPT-6.3 Astra Demonstrates Advanced Video and 3D Generation via Code](#item-tech-news-1) ⭐️ 8.0/10
+2. [Converting a Hometown into a 144 km² Open World via an Echo Dot](#item-tech-news-2) ⭐️ 7.0/10
+3. [Peking University Introduces Colombo Autonomous Scientific Research System for Optimization](#item-tech-news-3) ⭐️ 7.0/10
+
+**Financial News**
+1. [US Senator Proposes Ban on AI Tech Exports to China](#item-finance-news-1) ⭐️ 7.0/10
+
+**Technology Blog**
+1. [Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](#item-tech-blog-1) ⭐️ 8.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [OpenAI publishes 12 model-generated mathematics papers with formal proofs for major conjectures](https://cellcog.ai/blog/openai-abc-riemann-proofs/) ⭐️ 9.0/10
+### [OpenAI&\#x27;s GPT-6.3 Astra Demonstrates Advanced Video and 3D Generation via Code](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) ⭐️ 8.0/10
 
-OpenAI released 12 model-generated mathematical papers containing formal proofs for major conjectures, including the abc conjecture, Schanuel&\#x27;s conjecture, and the Extended Riemann Hypothesis. The proofs were verified using the Lean proof assistant, with independent verification by researchers from MIT and the University of Waterloo confirming the core formal proofs have passed checks, while full codebases and extended conclusions remain under further review.
+OpenAI&\#x27;s newly released GPT-6.3 Astra model creates complex 2D and 3D animated videos by combining static image generation tools with custom code execution rather than relying on dedicated video generation models like the discontinued Sora. In personal experiments using the ChatGPT iOS app with GPT-6.3 Astra Ultra, the model generated reference images and wrote thousands of lines of C++, Python, and JavaScript code to handle fluid simulations, procedural animations, speech synthesis, and musical score generation.
 
-telegram · zaihuapd · Dec 13, 02:18
+rss · Simon Willison · Dec 13, 22:16
 
-**「Background」** The abc conjecture, Schanuel&\#x27;s conjecture, and the Riemann Hypothesis are long-standing, fundamental problems in number theory concerning the relationships between integers, prime numbers, and constants like pi and e. The Lean proof assistant is a software tool used to check mathematical proofs with formal, machine-readable logic.
+**「OpenAI&\#x27;s Video Generation History」** OpenAI previously offered a dedicated video generation model named Sora, which was discontinued earlier in the year.
 
-**「Impact」** Mathematicians and researchers examining the ~150-page Extended Riemann Hypothesis proof have noted that it relies on AI-generated predecessor papers and utilizes an entirely novel theoretical framework distinct from traditional human number theory.
-
-**Tags**: `#artificial intelligence`, `#mathematics`, `#formal verification`, `#machine learning`, `#research`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#generative video`, `#3d modeling`, `#openai`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Gravity Linux Released for M4 Macs With Vulkan 1.4 Support](https://gravitylinux.org/blog/m4-release/) ⭐️ 8.0/10
+### [Converting a Hometown into a 144 km² Open World via an Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) ⭐️ 7.0/10
 
-Gravity Linux has released an update for M4 Macs featuring Vulkan 1.4 support and a fully rewritten GPU kernel driver that delivers more than double the performance of the project&\#x27;s original driver. The release also implements an alternative audio path designed to process output samples inline with sense data monitoring, distinguishing it from out-of-band monitoring approaches used in other Apple Silicon Linux efforts.
+An independent developer built a 144 km² open-world game of their hometown using an old Echo Dot alongside AI generation tools. The project demonstrates a novel pipeline for combining voice interfaces with AI-driven procedural environment creation.
 
-hackernews · ADevWithAnIdea · Dec 13, 19:39 · [Discussion](https://news.ycombinator.com/item?id=50880229)
+hackernews · kotrys\_bartas · Dec 13, 14:14 · [Discussion](https://news.ycombinator.com/item?id=50876644)
 
-**「Background」** Running standard Linux distributions on Apple Silicon hardware requires specialized kernel drivers and custom firmware implementations to support proprietary hardware blocks like the Apple GPU and audio systems. Projects like Asahi Linux have previously pioneered upstream-focused reverse engineering efforts to bring functional Linux environments to earlier generations of Apple Silicon Macs.
+**「Background」** Smart speakers like the Amazon Echo Dot rely on voice recognition and cloud APIs to process spoken commands, while modern AI text and image generators have increasingly been adapted for automated 3D asset and game environment creation.
 
-**「Community Discussion」** Commenters praised the developers&\#x27; use of modern LLMs to accelerate GPU driver optimization and discussed the architectural differences between Gravity&\#x27;s inline audio DSP approach and Asahi&\#x27;s out-of-band speaker safety monitor. Several users expressed a strong desire to see these hardware enablement efforts eventually upstreamed so that any Linux distribution could easily run on Apple Silicon hardware.
+**「Impact」** Developers and hobbyists exploring procedural world-building can look to voice-driven AI workflows as a viable method for rapidly prototyping large-scale geographic environments.
 
-**Tags**: `#Linux`, `#Apple Silicon`, `#Vulkan`, `#GPU Drivers`, `#Open Source`
+**「Community Discussion」** Commenters praised the project&\#x27;s real-world appeal while debating the financial costs of using frontier AI models for large-scale 3D asset generation, with some noting alternative self-hosted hardware setups.
+
+**Tags**: `#artificial intelligence`, `#game development`, `#voice interfaces`, `#creative coding`, `#hardware`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [OpenAI&\#x27;s GPT-6.3 Astra Generates Animated Videos via Custom Code](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) ⭐️ 8.0/10
+### [Peking University Introduces Colombo Autonomous Scientific Research System for Optimization](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652748782&amp;idx=3&amp;sn=d970150fd3f9a9f4c5312ec25b1e79da) ⭐️ 7.0/10
 
-OpenAI&\#x27;s newly released GPT-6.3 Astra demonstrated advanced video creation capabilities by combining static image generation with custom-written code rather than relying on a dedicated video model. Operating within the ChatGPT iOS app using GPT-6.3 Astra Ultra, the model generated reference images and wrote 1,635 lines of C++, 660 lines of Python, and 158 lines of JavaScript to build a custom animation engine, fluid simulation for tears, and procedural audio. The generated application coordinates specialized tools including CMU&\#x27;s Flite for speech synthesis and FluidSynth for musical score generation.
+Peking University&\#x27;s team led by Professor Lin Zhouchen has released Colombo \(Colombo: Frontier-to-Frontier Autoresearch System\), an autonomous scientific research system for oracle-based optimization. Moving beyond traditional human-prompted problem-solving, Colombo autonomously perceives disciplinary frontiers, identifies theoretical gaps, forms conjectures, proves them, and stores reusable scientific memories. To date, the system has established over 50 optimal or near-optimal complexity rates across six directions—including single-objective optimization, bilevel optimization, and online learning—while closing long-standing gaps from conferences like STOC, COLT, and ICML. All generated conclusions are verified via Lean theorem proving to prevent hallucinations, and the architecture has demonstrated compatibility with open-source models like Kimi K3.1 Pro and Tencent Hunyuan Hy4.
 
-rss · Simon Willison · Dec 13, 22:16
+rss · 新智元 · Dec 14, 08:43
 
-**「Background on OpenAI&\#x27;s Media Generation Tools」** OpenAI previously offered a dedicated video generation model named Sora before discontinuing it earlier in the year. Static image generation capabilities are handled separately through models such as ChatGPT Images 2.6.
+**「Oracle-Based Optimization and AI Proof Assistants」** Oracle-based optimization involves finding algorithmic solutions and complexity bounds when access to objective functions or gradients is mediated through query or evaluation oracles, representing a foundational area in mathematical optimization and machine learning theory. Meanwhile, formal proof assistants like Lean enable computer-checked verification of mathematical proofs, addressing the limitation of large language models to produce plausible but incorrect reasoning steps.
 
-**Tags**: `#Artificial Intelligence`, `#Machine Learning`, `#Generative AI`, `#Computer Vision`, `#OpenAI`
-
----
-
-<a id="item-tech-news-4"></a>
-### [Developer Turns Hometown Into a 144 km² Open World Using an Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) ⭐️ 7.0/10
-
-A developer transformed a 144 km² area of their hometown into a playable 3D open-world game using an older Amazon Echo Dot device and generative AI workflows. The creative project relied on voice interactions and generative techniques to map and construct the large virtual geographic environment.
-
-hackernews · kotrys\_bartas · Dec 13, 14:14 · [Discussion](https://news.ycombinator.com/item?id=50876644)
-
-**「Background」** Personal creative coding projects often combine legacy consumer hardware like smart speakers with generative workflows to prototype experimental virtual environments.
-
-**「Community Discussion」** Commenters praised the project&\#x27;s creativity and noted that real neighbors enjoyed playing it, though some debated the overall asset quality and the economic challenges of generating large-scale 3D geometry with current language models. Others discussed alternative hardware setups for self-hosted voice assistants and the difficulties of balancing open contributions with content moderation.
-
-**Tags**: `#artificial intelligence`, `#software engineering`, `#voice assistants`, `#creative coding`
+**Tags**: `#Artificial Intelligence`, `#Machine Learning`, `#Autonomous Research`, `#Optimization`
 
 ---
 
-<a id="item-tech-news-5"></a>
-### [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) ⭐️ 7.0/10
+## Financial News
 
-A newly published technical specification proposes using deterministic BitTorrent infohashes specifically for open-weight machine learning models. The approach aims to enable decentralized distribution and improve registry resilience by tying torrent checksums directly to model files hosted on platforms like Hugging Face. The specification details a packing method intended to handle large model files independently of traditional centralized servers.
+<a id="item-finance-news-1"></a>
+### [US Senator Proposes Ban on AI Tech Exports to China](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmlkOE1YeUo1LWtQb0tKTFJXSUlBMVpSVDA5Uzd1bnpXVEQ1V1p0dTJFeUFNSTBLc1ltaGxhT3hjN05qcGNyb192M3ZEZEN3bzd4ZTdsZ0RhUzZXd3YxSXJnUXRQeTd3SzJzY0lyMm1DNGRMN1RUM3FfMWJrYVFwMFZodDNlNzZpaUpNSDhqTjlLaFVWS1lteWptaUtXN0Nhel81bmlKcVpEUQ?oc=5) ⭐️ 7.0/10
 
-hackernews · thepirateface · Dec 13, 14:26 · [Discussion](https://news.ycombinator.com/item?id=50876782)
+Senator Josh Hawley introduced a proposed policy to prevent the export and diversion of American artificial intelligence technology to China.
 
-**「Background」** BitTorrent relies on cryptographic hashes organized into a tree structure to verify file integrity and enable peer-to-peer distribution without relying on a single central server. Open-weight machine learning models have grown significantly in file size, presenting severe bandwidth and storage challenges for centralized hosting platforms and making decentralized distribution increasingly attractive.
+google\_news · CBS News · Dec 14, 10:01
 
-**「Community Discussion」** Commenters debated the practical necessity of a specialized spec over standard torrent practices, with some questioning whether standard Merkle trees already suffice for verification. Others raised technical concerns regarding raw UTF-8 byte handling and potential character normalization collisions, while expressing general enthusiasm for seeding decentralized model copies.
+**「Background」** Lawmakers have increasingly proposed legislative restrictions to protect critical domestic technology from reaching geopolitical rivals.
 
-**Tags**: `#artificial intelligence`, `#open source`, `#distributed systems`, `#machine learning`
+**「Impact」** American artificial intelligence companies and technology exporters face potential new legal hurdles in selling their products abroad if the legislation passes.
+
+**Tags**: `#Artificial Intelligence`, `#Export Controls`, `#Geopolitics`, `#United States Policy`, `#Technology Regulation`
+
+---
+
+## Technology Blog
+
+<a id="item-tech-blog-1"></a>
+### [Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash) ⭐️ 8.0/10
+
+rss · vLLM Blog · Dec 14, 00:00
+
+**「Background」** The Ascend Team investigated how vLLM Ascend serves DeepSeek-V4.1-Flash decode on a 64-NPU Atlas 950 SuperPoD configuration, addressing the high communication and memory demands of large-scale Mixture-of-Experts models. Because standard serving approaches often suffer from host-side bottlenecks, memory staging overhead, and inefficient expert routing at scale, the authors evaluated aggressive hardware-software co-design strategies.
+
+**「Solution」** To overcome these hurdles, the author details a series of framework and hardware optimizations implemented in vLLM Ascend. The system adopts W4A4 MegaMoE quantization—performing FP4×FP4 matrix multiplications on the Ascend 950DT Cube cores—while fusing the SwiGLU, routing-weight multiplication, and requantization epilogue on the Vector cores. By scaling expert parallelism up to DEP64, the local expert count per NPU drops from 49 to 7, significantly reducing target MegaMoE execution time. Communication overhead is curtailed using URMA \(Unified Remote Memory Access\) over the UnifiedBus, allowing expert ranks to write completed output tiles directly into token owners&\#x27; receive buffers and bypassing sender staging copies. Furthermore, host metadata overhead is cut by batching kernel launches and running indexer metadata preparation concurrently on a separate stream, while CPU thread pinning to dedicated local NUMA pools prevents kernel submission jitter across wide-EP ranks.
+
+**「Takeaway」** The author demonstrates that pairing W4A4 quantization, wide expert parallelism, and direct remote memory operations unlocks high-performance MoE serving on Huawei Ascend hardware. These optimizations collectively mitigate host bottlenecks and communication overhead, establishing a viable blueprint for running large-scale deep learning models efficiently.
+
+**Tags**: `#vLLM`, `#DeepSeek`, `#Ascend`, `#MoE`, `#Quantization`
 
 ---
 {% endraw %}
