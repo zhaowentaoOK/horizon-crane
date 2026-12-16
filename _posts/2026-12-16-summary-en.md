@@ -6,162 +6,172 @@ lang: en
 ---
 
 {% raw %}
-> From 76 items, 8 important content pieces were selected
+> From 64 items, 9 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [GPT-6.3 Astra Demonstrates Advanced Video Generation and 3D Modeling Capabilities](#item-tech-news-1) ⭐️ 8.0/10
-2. [OpenAI Introduces Skydive Interface for macOS](#item-tech-news-2) ⭐️ 8.0/10
-3. [Oxide Computer Company Publishes Request for Discussion on Technical Review and AI](#item-tech-news-3) ⭐️ 8.0/10
-4. [Local Privilege Escalation Vulnerability Found in shadow-utils and AccountsService](#item-tech-news-4) ⭐️ 8.0/10
-5. [Hackers Exploit Microsoft Flaw to Target Government Agencies](#item-tech-news-5) ⭐️ 7.0/10
-6. [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](#item-tech-news-6) ⭐️ 7.0/10
+1. [Researcher Releases iOS Zero-Day After Unresponsive Vendor Disclosure](#item-tech-news-1) ⭐️ 8.0/10
+2. [AI Attack Tools Expose the Cost of Technical Debt](#item-tech-news-2) ⭐️ 8.0/10
+3. [Google Releases Gemini Decision 2 Model](#item-tech-news-3) ⭐️ 8.0/10
+4. [New Preprint Claims Elliptic Curve Discrete Logarithms in Subexponential L\[1/2\] Time](#item-tech-news-4) ⭐️ 8.0/10
+5. [Open Intelligence Foundation Launches Initiative to Protect Open-Source and Open-Weight AI](#item-tech-news-5) ⭐️ 8.0/10
+6. [Google DeepMind Announces Lyria 4 Music Generation Model](#item-tech-news-6) ⭐️ 8.0/10
+7. [DeepSeek Releases AI Model Upgrade Trained on Nvidia and Huawei Chips](#item-tech-news-7) ⭐️ 8.0/10
+8. [Cancellation support and automatic resource release proposed for BPF programs](#item-tech-news-8) ⭐️ 7.0/10
 
 **Financial News**
-1. [China&\#x27;s November economic indicators miss expectations](#item-finance-news-1) ⭐️ 8.0/10
-2. [States sue federal regulator over prediction markets](#item-finance-news-2) ⭐️ 8.0/10
+1. [New York Fed President Williams Signals Further Rate Hikes](#item-finance-news-1) ⭐️ 9.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [GPT-6.3 Astra Demonstrates Advanced Video Generation and 3D Modeling Capabilities](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) ⭐️ 8.0/10
+### [Researcher Releases iOS Zero-Day After Unresponsive Vendor Disclosure](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
 
-Simon Willison&\#x27;s overview highlights the advanced video generation and 3D modeling capabilities of the new GPT-6.3 Astra model. Users report substantial performance and cost efficiency improvements over predecessor models like Astra 6.2 and competing systems.
+A security researcher publicly released an unpatched iOS zero-day exploit, named hotd0g, after receiving no response from Apple regarding the vulnerability report. Commenters noted that the exploit potentially allows any iOS app to steal data from other apps or default applications without requiring permissions or entitlements, and that mitigations like Lockdown Mode do not protect against it.
 
-hackernews · bigwheels · Dec 15, 00:41 · [Discussion](https://news.ycombinator.com/item?id=50899404)
+hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
 
-**「Background」** Generative AI models have rapidly evolved to handle multimodal tasks such as complex physics simulations, rendering, and automated 3D design generation.
+**「Background」** Independent security researchers frequently disclose vulnerabilities publicly when software vendors fail to respond or issue patches within agreed disclosure timelines, a practice intended to pressure vendors into addressing risks.
 
-**「Impact」** Users working on 3D modeling and video generation can achieve complex design outputs at a fraction of previous token and subscription costs.
+**「Impact」** iOS users face unmitigated exposure to data theft because the disclosed vulnerability requires no special app permissions and cannot be bypassed by standard device hardening features like Lockdown Mode until Apple issues an official patch.
 
-**「Community Discussion」** Commenters noted that GPT-6.3 Astra drastically outperforms earlier models like Astra 6.2 and Claude Opus 5.5 on complex benchmarks while consuming significantly less of a monthly token allowance.
+**「Community Discussion」** Community participants debated the ethics of full disclosure, with some defending the researcher&\#x27;s choice due to Apple&\#x27;s immense resources and slow response times, while others highlighted the severe security implications for end users whose cross-app data privacy is now at risk.
 
-**Tags**: `#artificial intelligence`, `#video generation`, `#3d modeling`, `#machine learning`, `#industry news`
+**Tags**: `#iOS`, `#security`, `#zero-day`, `#vulnerability`, `#apple`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [OpenAI Introduces Skydive Interface for macOS](https://openai.com/index/meet-skydive/) ⭐️ 8.0/10
+### [AI Attack Tools Expose the Cost of Technical Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) ⭐️ 8.0/10
 
-OpenAI has introduced Skydive, a new interface built into the macOS ChatGPT desktop app that allows users to control their computers via voice or text commands. The system enables real-time clicking, typing, and navigation, operating more than ten times faster than existing ChatGPT computer use features.
+Automated AI attack tools are rapidly exploiting existing technical debt, creating an imbalance as defenders struggle to keep up with machine-speed vulnerabilities. Security professionals report that while attackers use automated tools capable of learning and adapting from feedback, defenders remain reliant on manual firefighting and remediation.
 
-hackernews · amima · Dec 14, 19:02 · [Discussion](https://news.ycombinator.com/item?id=50895017)
+hackernews · notfried · Dec 16, 03:26 · [Discussion](https://news.ycombinator.com/item?id=50914441)
 
-**「Background」** AI labs have been developing computer use capabilities that allow models to interact with desktop environments, though earlier iterations often faced speed and latency limitations.
+**「Background」** Technical debt refers to the implied cost of additional rework caused by choosing an easy, short-term solution during software development instead of applying a better, long-term approach. Over time, accumulated technical debt increases system complexity and vulnerability surface areas, making them harder to secure.
 
-**「Community Discussion」** Commenters noted that the experience resembles the voice-driven computing depicted in the film Her, while others raised concerns about privacy risks when streaming continuous desktop feeds containing sensitive information like passwords. Users also debated whether voice interaction fits the exploratory, hesitant nature of creative workflows as well as physical keyboards and mice.
+**「Impact」** Organizations face mounting pressure to reevaluate their security postures and accelerate vulnerability remediation before automated exploits overwhelm manual response teams.
 
-**Tags**: `#artificial intelligence`, `#human-computer interaction`, `#machine learning`, `#industry news`
+**「Community Discussion」** Commenters noted that the widening asymmetry between automated attacks and manual defense causes operational chaos. Some participants questioned whether securing infrastructure in the future will require reducing internet exposure through air-gapping and abandoning trusted cloud services, while others wondered why automated defense tools are not developing at the same pace as offensive AI.
+
+**Tags**: `#artificial intelligence`, `#cybersecurity`, `#technical debt`, `#software engineering`, `#industry trends`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Oxide Computer Company Publishes Request for Discussion on Technical Review and AI](https://rfd.shared.oxide.computer/rfd/0801) ⭐️ 8.0/10
+### [Google Releases Gemini Decision 2 Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 8.0/10
 
-Oxide Computer Company published an internal Request for Discussion \(RFD\) titled &quot;Technical Review at Oxide&quot; to examine modern engineering standards, code quality, and the integration of AI tools. Authored by Steve Klabnik, the document addresses internal organizational tensions regarding automated tools and evolving software engineering practices. Company co-founder Bryan Cantrill noted that the RFD emerged from both internal observations and broader industry discussions on AI-generated code.
+Google has released Gemini Decision 2, a new artificial intelligence model evaluated by practitioners for decision-making tasks and multimodal capabilities. Users testing the model reported high accuracy on specific structured classification tasks, such as coin identification, though some noted cost trade-offs compared to lighter alternatives like Gemini 2.5 Flash Lite.
 
-hackernews · steveklabnik · Dec 14, 19:25 · [Discussion](https://news.ycombinator.com/item?id=50895419)
+hackernews · ravenical · Dec 15, 22:07 · [Discussion](https://news.ycombinator.com/item?id=50911482)
 
-**「Background」** Requests for Discussion \(RFDs\) are structured internal documents traditionally used by engineering organizations to propose, debate, and refine technical policies or architectural decisions before adoption.
+**「Context」** Google previously introduced the Gemini Decisions API to provide fast, calibrated multimodal decisions and allow evaluations across large sets of questions in a single pass.
 
-**「Community Discussion」** Commenters highlighted section 4.2 of the RFD, which argues that using LLMs to write code comments deprives engineers of critical self-review and produces prose with distinct stylistic tells. Other participants shared contrasting industry approaches, ranging from fully automated AI pull request reviews for non-critical modules to risk-based workflows that determine whether human oversight is required for production deployment.
+**「Community Discussion」** Commenters discussed the practical trade-offs of Gemini Decision 2 compared to other models, noting that while it offers high accuracy for complex tasks, alternatives such as Jev can be significantly faster and cheaper. Users also highlighted Google&\#x27;s strong model fundamentals and historical training data as advantages for specialized workloads.
 
-**Tags**: `#software engineering`, `#code review`, `#artificial intelligence`, `#computer systems`, `#industry trends`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decisions API: Fast multimodal decisions - The Keyword</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#artificial intelligence`, `#machine learning`, `#language models`, `#google`, `#benchmarks`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Local Privilege Escalation Vulnerability Found in shadow-utils and AccountsService](https://lwn.net/Articles/1114185/) ⭐️ 8.0/10
+### [New Preprint Claims Elliptic Curve Discrete Logarithms in Subexponential L\[1/2\] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) ⭐️ 8.0/10
 
-Alejandro Colomar announced a decades-old local privilege escalation vulnerability affecting shadow-utils when used with the AccountsService D-Bus service. In response, maintainers released patched versions across multiple release lines, specifically 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Users running AccountsService are advised to upgrade immediately.
+A newly shared preprint by Kaiyi Zhang claims an algorithmic approach solving elliptic curve discrete logarithms in L\[1/2\] subexponential time. The paper specifies an L\[1/2, c=sqrt\(12\)\] bound, though the author notes that the time bounds currently predict no practical crossover point for real-world curves.
 
-rss · LWN.net · Dec 15, 14:56
+hackernews · vedanshbhartia · Dec 16, 03:48 · [Discussion](https://news.ycombinator.com/item?id=50914594)
 
-**「Background」** The shadow-utils package provides critical command-line utilities for managing user accounts on Linux systems, such as useradd and usermod. AccountsService is a D-Bus service that queries and manipulates user account information, frequently integrating with desktop environments and user management tools.
+**「Background」** Elliptic curve cryptography relies on the presumed hardness of the discrete logarithm problem, which currently requires fully exponential time attacks like Pollard&\#x27;s rho for standard curves. Subexponential L-notation describes algorithms whose running times grow faster than polynomial time but significantly slower than full exponential time.
 
-**「Impact」** Linux systems utilizing AccountsService alongside vulnerable versions of shadow-utils are exposed to local privilege escalation. Administrators should immediately apply the newly released shadow-utils patches to mitigate potential unauthorized root access.
+**「Community Discussion」** Commenters noted that the paper was shared by cryptographer Yu Yu, giving the unreviewed preprint serious initial consideration among technologists. Participants pointed out that the current asymptotic bounds constitute a galactic algorithm that is infeasible against real curves, though some cautioned that AI tooling could accelerate the optimization of such theoretical attacks.
 
-**Tags**: `#security`, `#linux`, `#vulnerability`, `#shadow-utils`
+**Tags**: `#cryptography`, `#mathematics`, `#security`, `#algorithms`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Hackers Exploit Microsoft Flaw to Target Government Agencies](https://www.ktvo.com/news/nation-world/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/article_72711245-4ad0-54ca-b0fc-928a78e650c8.html) ⭐️ 7.0/10
+### [Open Intelligence Foundation Launches Initiative to Protect Open-Source and Open-Weight AI](https://openintelligence.foundation/protect-open-models/) ⭐️ 8.0/10
 
-Security firms report that hackers have exploited a Microsoft vulnerability to target federal, state, and local government agencies. The campaign specifically leveraged the security flaw against public sector organizations, though specific technical details and patch availability were not provided in the initial reports.
+The Open Intelligence Foundation has launched an initiative urging the United States Congress to protect open-source and open-weight artificial intelligence. The campaign argues that accessible model weights and open-source code are essential for maintaining public domain contributions, free speech, and American technological innovation.
 
-gdelt · ktvo.com · Dec 15, 04:30
+hackernews · blueSky1989 · Dec 16, 00:36 · [Discussion](https://news.ycombinator.com/item?id=50913048)
 
-**「Background」** Federal, state, and local government agencies in the United States have historically been frequent targets of advanced cyberattacks exploiting vulnerabilities in widely used enterprise software.
+**「Background」** Debates over artificial intelligence regulation have increasingly focused on whether governments should restrict or license the distribution of model weights to prevent misuse, raising concerns among developers about the future accessibility of open-source architectures.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach">2020 United States federal government data breach - Wikipedia</a></li>
+**「Impact」** Developers and organizations relying on open-weight models face potential legislative shifts that could determine whether unfettered distribution and modification of powerful AI systems remain legally protected.
 
-</ul>
-</details>
+**「Community Discussion」** Commenters debated the commercial incentives behind open-weight models, noting that while hardware vendors and infrastructure providers benefit from open access, major frontier labs have largely pursued closed approaches. Participants also discussed timing strategies for approaching legislators, with some suggesting delays until after January to improve the likelihood of legislative engagement.
 
-**Tags**: `#cybersecurity`, `#microsoft`, `#vulnerability`, `#government agencies`
+**Tags**: `#artificial intelligence`, `#open source`, `#public policy`, `#machine learning`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRzZLaWppa3NHZ2NUY1NEVEVhOWZoVEpqTHlVeGxZTjRYMENQMzBONnFLd29LNFNXaGswa0NEeFhlS2xrbnJ3OG9mMmthUHIyeDFBUHRMV1lhNlVyYkZPbmhlM1Y0Z0N6MA?oc=5) ⭐️ 7.0/10
+### [Google DeepMind Announces Lyria 4 Music Generation Model](https://aihot.news/daily/2026-12-16) ⭐️ 8.0/10
 
-CISA and the FBI have issued official security alerts concerning the potential malicious exploitation of agentic artificial intelligence frameworks. The advisories address emerging cybersecurity risks associated with autonomous AI systems capable of executing complex workflows. Organizations deploying agentic AI technologies are urged to review security postures in light of these warnings.
+Google DeepMind has released the Lyria 4 music generation model, designed as a collaborative co-production tool for musicians. Before generating audio, the model creates a timestamped song structure plan and supports user-uploaded audio references, single-section or instrument modifications, style conversions, and multilingual lyric translation. It renders final tracks in 48kHz audio for up to five minutes in length.
 
-google\_news · Inside Privacy · Dec 15, 16:38
+rss · AIHOT 日报 · Dec 16, 00:00
 
-**「Background」** An agentic framework is an autonomous system that uses a planner to break goals into steps, execute tools, evaluate results, and determine subsequent actions against targets. Threat actors have increasingly leveraged these AI-driven offensive frameworks to automate various stages of cyber intrusions across critical infrastructure networks.
+**「Background」** Lyria is Google DeepMind&\#x27;s proprietary family of generative AI models built specifically for music creation, preceding earlier iterations focused on audio synthesis and prompt-based track generation.
 
-**「Security Impact」** Organizations and federal agencies face increased risks from cyberattacks using LLM-driven agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to automate and accelerate intrusions.
+**「Impact」** Musicians and creators can now directly integrate AI into targeted production workflows—such as altering specific instruments or changing song styles—while maintaining structural control over the final 48kHz output.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">FBI Warns Hackers Are Using Autonomous AI to Attack Government...</a></li>
-<li><a href="https://ai-threat.watch/aof/artex/">ARTEX: agentic offensive framework | AI Threat Watch</a></li>
-<li><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Defending Against Malicious Use of Agentic Offensive ... - CISA</a></li>
-<li><a href="https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/">CISA and FBI Release AI Guidance Amid Attacks - SecurityWeek</a></li>
+**Tags**: `#artificial intelligence`, `#machine learning`, `#audio generation`, `#ai agents`, `#industry news`
 
-</ul>
-</details>
+---
 
-**Tags**: `#artificial intelligence`, `#security`, `#agentic AI`, `#cybersecurity`, `#policy`
+<a id="item-tech-news-7"></a>
+### [DeepSeek Releases AI Model Upgrade Trained on Nvidia and Huawei Chips](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5) ⭐️ 8.0/10
+
+Chinese artificial intelligence lab DeepSeek has released an AI model upgrade trained using a combination of Nvidia and Huawei hardware. The announcement highlights the lab&\#x27;s ongoing development efforts utilizing heterogeneous chip architectures amid international trade restrictions.
+
+google\_news · WSJ · Dec 16, 07:20
+
+**「Background」** Chinese AI developers have faced severe export controls from the United States restricting their access to advanced Nvidia processors. Consequently, domestic organizations have increasingly explored hardware diversification and optimization strategies involving local alternatives like Huawei chips.
+
+**Tags**: `#artificial intelligence`, `#hardware`, `#machine learning`, `#china`, `#industry news`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [Cancellation support and automatic resource release proposed for BPF programs](https://lwn.net/Articles/1112695/) ⭐️ 7.0/10
+
+A proposed Linux kernel patch set by Kumar Kartikeya Dwivedi introduces a uniform cancellation mechanism and automatic resource release for BPF programs. The change handles abnormal exits from prolonged loops, deep recursion, or explicit calls to bpf\_throw\(\) through a unified method. While this enables cancellation in broader circumstances, it also introduces a new security restriction on program loading.
+
+rss · LWN.net · Dec 15, 14:50
+
+**「Background」** BPF programs previously lacked a uniform mechanism to handle abnormal exits during execution, relying instead on disparate implementations for different failure modes. These exits can be triggered by runtime conditions such as excessive loop iterations, deep function recursion, or explicit runtime exceptions.
+
+**「Impact」** Developers loading BPF programs will need to adapt to new security restrictions introduced by the cancellation and resource-release mechanism.
+
+**Tags**: `#Linux Kernel`, `#BPF`, `#Systems Engineering`, `#Performance`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [China&\#x27;s November economic indicators miss expectations](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html) ⭐️ 8.0/10
+### [New York Fed President Williams Signals Further Rate Hikes](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) ⭐️ 9.0/10
 
-China&\#x27;s fixed-asset investment contracted by an actual 8.9% in the first 11 months of the year compared to the same period in 2025, missing the 8.3% contraction forecasted by economists.
+New York Federal Reserve President John Williams forecasted that the central bank will need to implement further interest rate hikes next year to lower inflation to the Federal Reserve&\#x27;s 2% target by 2029.
 
-rss · CNBC Finance · Dec 15, 03:30
+rss · CNBC Finance · Dec 15, 20:34
 
-**「Background」** The world&\#x27;s second-largest economy continues to struggle with a prolonged property slump, where real estate investment fell 22.1% over the same 11-month period compared to a year ago.
+**「Background」** This outlook follows a quarter percentage point rate hike that raised the Federal Reserve&\#x27;s benchmark borrowing rate to a range between 4% and 4.25%, driven by economic strength, tariffs, and pricing pressures from the artificial intelligence boom.
 
-**「Impact」** Global investors and markets monitor these indicators to gauge the health of Chinese domestic demand and the potential need for further government stimulus.
+**「Impact」** Financial markets and borrowers face higher borrowing costs as investors price in additional monetary policy tightening when the Federal Open Market Committee meets next.
 
-**Tags**: `#China economy`, `#economic indicators`, `#real estate`, `#retail sales`, `#macro policy`
-
----
-
-<a id="item-finance-news-2"></a>
-### [States sue federal regulator over prediction markets](https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html) ⭐️ 8.0/10
-
-A bipartisan coalition of 24 states sued the Commodity Futures Trading Commission, a federal agency that oversees financial derivatives, to halt its newly finalized prediction market rules.
-
-rss · CNBC Finance · Dec 15, 00:06
-
-**「Background」** The lawsuit centers on a jurisdictional conflict between states, which traditionally regulate gambling, and the federal government, which oversees financial derivatives like swaps.
-
-**「Impact」** Prediction market platforms and investors face heightened legal uncertainty regarding whether sports-related event contracts are governed by state gambling laws or federal rules.
-
-**Tags**: `#CFTC`, `#Regulation`, `#Prediction Markets`, `#Legal Action`, `#Sports Betting`
+**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Inflation`, `#Monetary Policy`, `#Artificial Intelligence`
 
 ---
 {% endraw %}
