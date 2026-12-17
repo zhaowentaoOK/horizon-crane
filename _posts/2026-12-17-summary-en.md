@@ -6,144 +6,190 @@ lang: en
 ---
 
 {% raw %}
-> From 64 items, 8 important content pieces were selected
+> From 70 items, 10 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Own Your Phone Initiative Advocates for End-User Digital Sovereignty](#item-tech-news-1) ⭐️ 8.0/10
-2. [CVE-2026-86990 iOS Camera Permission Bypass Flaw](#item-tech-news-2) ⭐️ 8.0/10
-3. [Google Releases Gemini Live 1 and Gemini Live Duplex 1 Models](#item-tech-news-3) ⭐️ 8.0/10
-4. [Tsinghua Researcher Proposes L\[1/2\] Complexity Algorithm for Elliptic Curve Cryptography](#item-tech-news-4) ⭐️ 8.0/10
-5. [Chris Angelico Revives PEP 671 for Late-Bound Python Argument Defaults](#item-tech-news-5) ⭐️ 7.0/10
-6. [A Technical Introduction to Xenomai and the Cobalt Realtime Core](#item-tech-news-6) ⭐️ 7.0/10
+1. [Canada Passes Bill C-22, Prompting Tech Exits Over Secret Surveillance Mandates](#item-tech-news-1) ⭐️ 8.0/10
+2. [Google Launches Gemini Live 1 and Gemini Live Duplex 1 Real-Time Models](#item-tech-news-2) ⭐️ 8.0/10
+3. [Anna&\#x27;s Archive Shuts Down Following Apparent Enforcement Action](#item-tech-news-3) ⭐️ 8.0/10
+4. [Own Your Phone Initiative Advocates for Hardware and Software Sovereignty](#item-tech-news-4) ⭐️ 8.0/10
+5. [Further Theorems Beyond the Alpöge–Anon–Claude AI-Assisted Mathematics Research](#item-tech-news-5) ⭐️ 8.0/10
+6. [LWN.net Weekly Edition for December 17, 2026](#item-tech-news-6) ⭐️ 7.0/10
+7. [Updated PEP 671 Proposal Seeks Late-Bound Argument Defaults for Python](#item-tech-news-7) ⭐️ 7.0/10
+8. [A Gentle Introduction to Xenomai and Realtime Linux](#item-tech-news-8) ⭐️ 7.0/10
+9. [Artificial Intelligence Drives Divergent Greenhouse Gas Emission Futures, Nature Study Finds](#item-tech-news-9) ⭐️ 7.0/10
 
 **Financial News**
-1. [DOJ report accuses major banks of dropping Trump over politics](#item-finance-news-1) ⭐️ 8.0/10
-2. [Bank Stocks Enter Bear Market After Record Losing Streak](#item-finance-news-2) ⭐️ 8.0/10
+1. [Trump Administration Launches AI Workforce Hub](#item-finance-news-1) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Own Your Phone Initiative Advocates for End-User Digital Sovereignty](https://www.ownyourphone.org/) ⭐️ 8.0/10
+### [Canada Passes Bill C-22, Prompting Tech Exits Over Secret Surveillance Mandates](https://news.ycombinator.com/item?id=50927980) ⭐️ 8.0/10
 
-The &\#x27;Own Your Phone&\#x27; initiative launched to advocate for end-user control, power symmetry, and non-discrimination regarding hardware and software execution on mobile devices. The framework asserts that post-sale device owners should retain equal or greater control over code execution than manufacturers, while protecting user choices from third-party app discrimination.
+Canada has passed Bill C-22, granting the government power to order digital service providers to build secret surveillance tools into products like messaging apps and smart devices without judicial authorization. The legislation permits authorities to mandate the tracking of user locations, interactions, and app usage for up to six months under secret orders. In response, Canadian VPN provider Windscribe announced it is pulling out of the Canadian market rather than comply with the requirements.
 
-hackernews · todsacerdoti · Dec 16, 19:58 · [Discussion](https://news.ycombinator.com/item?id=50925154)
+hackernews · slopinthebag · Dec 16, 23:44
 
-**「Background」** The Own Your Phone initiative is a European citizen initiative advocating for user control and non-discrimination regarding hardware and software execution on mobile devices.
+**「Background」** Legislative debates and civil liberties organizations have increasingly scrutinized government mandates requiring technology companies to build exceptional access mechanisms into encrypted systems. Similar lawful-access frameworks have historically raised concerns regarding system vulnerabilities and expanded attack surfaces.
 
-**「Community Discussion」** Commenters expressed strong support for the initiative&\#x27;s focus on power symmetry and digital sovereignty, while noting practical challenges such as device financing models and the lack of incentives for third-party app compatibility on alternative operating systems.
+**「Impact」** Digital service providers operating in Canada face immediate compliance and architectural pressures to integrate mandated surveillance capabilities or relocate their infrastructure outside the jurisdiction.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://codeberg.org/own-your-phone/web">own-your-phone/web: Work in progress website for the Own your ...</a></li>
+**「Community Discussion」** Commenters, including a representative from Windscribe, expressed frustration over the lack of public and media attention while the bill moved through the legislative process. Participants also noted that mandated access points historically introduce severe security vulnerabilities and predicted the law will face challenges under Canada&\#x27;s Charter of Rights and Freedoms.
 
-</ul>
-</details>
-
-**Tags**: `#mobile computing`, `#open source`, `#digital sovereignty`, `#hardware ownership`, `#privacy`
+**Tags**: `#privacy`, `#legislation`, `#surveillance`, `#security`, `#canada`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [CVE-2026-86990 iOS Camera Permission Bypass Flaw](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) ⭐️ 8.0/10
+### [Google Launches Gemini Live 1 and Gemini Live Duplex 1 Real-Time Models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) ⭐️ 8.0/10
 
-An analysis of CVE-2026-86990 details an iOS vulnerability where tapping Don&\#x27;t Allow on a permission prompt failed to stop certain applications from accessing the device camera. Apple patched this vulnerability on October 26, 2026, across iOS and iPadOS versions 27.2, 26.7.2, and 18.7.11, as well as macOS 27.2, 26.7.2, and visionOS 27.2.
+Google has released Gemini Live 1 and the full-duplex Gemini Live Duplex 1, introducing real-time audio and video conversation capabilities. Developers can access the models via Google AI Studio and the Gemini API, utilizing WebRTC and WebSocket support alongside async tool calling and Google Search grounding. Testing in AI Studio is also available for live feedback and interactive voice sessions.
 
-hackernews · MrFinch · Dec 16, 19:19 · [Discussion](https://news.ycombinator.com/item?id=50924548)
+hackernews · acossta · Dec 16, 20:07 · [Discussion](https://news.ycombinator.com/item?id=50925298)
 
-**「Background」** Operating systems use permission frameworks to regulate app access to sensitive device hardware like cameras and microphones, requiring explicit user consent before granting access.
+**「Background」** Building conversational AI agents with low-latency voice and multimodal capabilities has historically required complex integration of separate speech-to-text, LLM, and text-to-speech pipelines. Recent advancements in native multimodal architectures aim to streamline this by processing audio and video streams directly.
 
-**「Impact」** Users running vulnerable pre-patch versions of iOS, iPadOS, macOS, or visionOS face potential privacy violations where denied camera permissions are bypassed by applications.
+**「Impact」** Developers can now build real-time voice and multimodal AI agents utilizing WebRTC and WebSocket protocols, though early users report encountering audio lag issues and feedback loops when using computer speakers without headphones.
 
-**「Community Discussion」** Commenters noted that privacy indicators like camera green dots have historically depended on process-level implementation rather than strict hardware enforcement, while others highlighted that the fix was explicitly detailed in the underlying vulnerability disclosure.
+**「Community Discussion」** Commenters testing the new models in Google AI Studio reported mixed early experiences, noting an audio lag where the text transcript outpaced the audio playback. Another user demonstrated a feedback loop issue when running the service with a microphone and computer speakers at maximum volume without headphones.
 
-**Tags**: `#iOS`, `#Security`, `#Vulnerabilities`, `#Mobile Development`, `#Privacy`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#apis`, `#voice agents`, `#developer tools`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Google Releases Gemini Live 1 and Gemini Live Duplex 1 Models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) ⭐️ 8.0/10
+### [Anna&\#x27;s Archive Shuts Down Following Apparent Enforcement Action](https://annas-archive.gl/) ⭐️ 8.0/10
 
-Google has released two real-time audio and video conversation models: Gemini Live 1 and the full-duplex Gemini Live Duplex 1. Developers can access these models for production voice agents and live interactions through Google AI Studio and the Gemini API, utilizing WebRTC and WebSocket protocols, asynchronous tool calling, and Google Search grounding.
+On December 16, 2026, the shadow library and metadata aggregator Anna&\#x27;s Archive announced its permanent closure or major disruption after the operations team lost access to its servers, an event attributed to suspected law enforcement action. The platform, which faced multiple prior copyright lawsuits, stated that while most collection data has been backed up, the restoration of the original platform remains uncertain.
 
-hackernews · acossta · Dec 16, 20:07 · [Discussion](https://news.ycombinator.com/item?id=50925298)
+hackernews · jarboot · Dec 16, 18:58 · [Discussion](https://news.ycombinator.com/item?id=50924202)
 
-**「Background」** Real-time multimodal AI interactions rely on low-latency streaming architectures to process audio, video, and text concurrently without chopping data into discrete single-modality steps.
+**「Background」** Anna&\#x27;s Archive launched as a massive open-source shadow library and metadata aggregator designed to index and provide access to millions of books, papers, and media from various restricted or offline repositories like Library Genesis and Sci-Hub.
 
-**「Community Discussion」** One user reported experiencing an audio lag during a conversation in Google AI Studio where the text transcript remained ahead of the audio output, while others tested the new endpoints in AI Studio.
+**「Impact」** Researchers and the general public who relied on the platform for comprehensive open access to texts must now turn to distributed torrent backups, alternative mirrors, or surviving independent repositories such as Z-Library, Libgen, and WeLib.
 
-**Tags**: `#artificial intelligence`, `#machine learning`, `#apis`, `#multimodal ai`, `#google`
+**「Community Discussion」** Commenters mourned the loss of a vital resource while discussing the practical challenges of distributed seeding, noting that while raw data backups and torrents survive, filtering and hosting large uncurated datasets remains difficult for individual contributors.
+
+**Tags**: `#information systems`, `#open access`, `#data preservation`, `#community`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Tsinghua Researcher Proposes L\[1/2\] Complexity Algorithm for Elliptic Curve Cryptography](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247970791&amp;idx=3&amp;sn=968ca5fcf9e27d2097cf34af718ac56f) ⭐️ 8.0/10
+### [Own Your Phone Initiative Advocates for Hardware and Software Sovereignty](https://www.ownyourphone.org/) ⭐️ 8.0/10
 
-Kaiyi Zhang, a Mizuho Scholar postdoctoral researcher at Tsinghua University advised by Academician Xiaoyun Wang, has published a 37-page single-author paper introducing a classical algorithm with L\[1/2\] sub-exponential time complexity for the elliptic curve discrete logarithm problem \(ECDLP\) across arbitrary finite fields. Developed with substantial assistance from OpenAI Codex for algorithm design, mathematical derivation, and formalization, the work features an independent formal verification written in Lean 4 that awaits full human peer review. The author explicitly cautions that the practical performance crossover point—determining when this theoretical algorithm outpaces older methods—remains unproven at actual cryptographic scales.
+The Own Your Phone initiative has launched to advocate for user control and power symmetry over mobile device hardware and software. The project centers on two main principles: ensuring end users retain equal or greater control over code execution post-sale than manufacturers, and protecting users from app and service discrimination when exercising that control.
 
-rss · 量子位 · Dec 16, 10:05
+hackernews · todsacerdoti · Dec 16, 19:58 · [Discussion](https://news.ycombinator.com/item?id=50925154)
 
-**「Background on ECDLP and Cryptographic Security」** Proposed independently by mathematicians Neal Koblitz and Victor Miller in 1985, elliptic curve cryptography \(ECC\) provides security levels comparable to older systems like RSA using much smaller keys by relying on the extreme computational difficulty of reversing elliptic curve point additions. While Peter Shor&\#x27;s 1994 quantum algorithm threatened ECDLP, classical general algorithms previously faced exponential growth rates, requiring massive computational power as key lengths increased.
+**「Background」** Mobile device operating systems and hardware are increasingly restricted by manufacturer lock-in, proprietary bootloaders, and strict digital rights management that limit third-party software installation and modification.
 
-**Tags**: `#cryptography`, `#algorithms`, `#security`, `#mathematics`
+**「Impact」** Developers and advocates of alternative operating systems may leverage these principles to push for broader hardware openness and resist restrictions imposed by device manufacturers and app vendors.
+
+**「Community Discussion」** Commenters strongly supported the focus on power symmetry and user autonomy, while raising practical concerns about how device financing and third-party app compatibility with alternative operating systems might limit widespread adoption.
+
+**Tags**: `#mobile computing`, `#open source`, `#hardware freedom`, `#device ownership`, `#operating systems`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Chris Angelico Revives PEP 671 for Late-Bound Python Argument Defaults](https://lwn.net/Articles/1112333/) ⭐️ 7.0/10
+### [Further Theorems Beyond the Alpöge–Anon–Claude AI-Assisted Mathematics Research](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) ⭐️ 8.0/10
 
-Chris Angelico has revived PEP 671 with an updated proposal to introduce late-bound function argument defaults in Python. Posted for discussion at the end of November, the updated proposal addresses a long-standing pattern where argument defaults are calculated at definition time rather than runtime. An earlier push for the PEP stalled following discussions to turn it into a more general deferred-computation scheme.
+Researchers have published documentation detailing further mathematical theorems extending the work built upon the recent Alpöge–Anon–Claude discoveries. The new theorems include formal bounds such as EllipticTorsionPolyBound, involving extremely large numbers typical of advanced pure mathematics proofs. This body of work highlights the ongoing expansion of automated and AI-assisted techniques in generating and verifying mathematical research.
+
+hackernews · throwway262515 · Dec 16, 19:15 · [Discussion](https://news.ycombinator.com/item?id=50924467)
+
+**「Background」** Automated theorem proving and AI-assisted mathematics have advanced rapidly, enabling researchers to leverage computational systems for discovering and verifying complex mathematical conjectures and proofs.
+
+**「Community Discussion」** Commenters discussed how frontier AI models can extrapolate unpublished discoveries from existing project history, while noting that understanding the massive proofs generated by these systems remains a significant intellectual challenge compared to simply finding the results.
+
+**Tags**: `#artificial intelligence`, `#mathematics`, `#theorem proving`, `#research`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) ⭐️ 7.0/10
+
+The December 17, 2026, edition of LWN.net covers developments in core systems and open source software, featuring articles on openSUSE governance, removing high memory, and Python late-bound arguments. Additional kernel-focused topics include BPF cancellation and heterogeneous system scheduling, alongside security and software release briefs such as shadow-utils, Home Assistant, OpenWrt, and Kdenlive 26.12.
+
+rss · LWN.net · Dec 17, 00:15
+
+**「Background」** LWN.net is a prominent independent news site focusing on Linux and free software developments, providing technical deep dives into kernel development, security advisories, and community governance. Kernel subsystems like BPF and heterogeneous CPU scheduling continually evolve to address performance, safety, and hardware complexity.
+
+**「Impact」** Systems developers and maintainers tracking these updates can review upcoming Python language changes, kernel scheduling modifications, and various security notices affecting distributions and embedded software projects.
+
+**Tags**: `#Linux`, `#Open Source`, `#Kernel`, `#Python`, `#Security`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [Updated PEP 671 Proposal Seeks Late-Bound Argument Defaults for Python](https://lwn.net/Articles/1112333/) ⭐️ 7.0/10
+
+An updated proposal for PEP 671 has been submitted to introduce late-bound function argument defaults in Python. Posted for discussion at the end of November by Chris Angelico, the revised proposal revisits the syntax for generating default values at function call time rather than definition time. Previous efforts to advance the feature stalled amid discussions around turning it into a more general deferred-computation scheme.
 
 rss · LWN.net · Dec 16, 15:53
 
-**「Background」** In Python, function argument defaults are traditionally evaluated once when the function is defined, causing mutable default values like lists or dictionaries to persist across subsequent function calls.
+**「Background」** Python functions normally calculate their argument defaults once when the function is defined, a behavior that frequently causes unexpected side effects with mutable default arguments such as lists or dictionaries. PEP 671 was originally proposed five years ago to address this issue by introducing syntax for run-time default evaluation.
+
+**「Impact」** If accepted and implemented, Python developers will be able to write mutable or dynamically evaluated default arguments without relying on sentinel values like None.
 
 **Tags**: `#Python`, `#Programming Languages`, `#Software Engineering`, `#PEP 671`
 
 ---
 
-<a id="item-tech-news-6"></a>
-### [A Technical Introduction to Xenomai and the Cobalt Realtime Core](https://lwn.net/Articles/1114418/) ⭐️ 7.0/10
+<a id="item-tech-news-8"></a>
+### [A Gentle Introduction to Xenomai and Realtime Linux](https://lwn.net/Articles/1114418/) ⭐️ 7.0/10
 
-An article by Richard Weinberger on the Sigma Star blog details the Xenomai realtime framework and its Cobalt core. Rather than transforming Linux into a realtime kernel, Xenomai places the Cobalt core inside the Linux kernel to run alongside it. An interrupt pipeline manages hardware interrupts between both kernels to achieve deterministic performance while maintaining a standard Linux programming environment for applications.
+Richard Weinberger published an introduction to the Xenomai realtime system on the Sigma Star blog, detailing how it brings hard realtime capabilities to Linux. Instead of modifying Linux into a realtime kernel, Xenomai uses a dual-kernel approach by running its Cobalt realtime core side by side with Linux. An interrupt pipeline manages hardware interrupts between both kernels to achieve determinism while maintaining a standard Linux programming interface for applications.
 
 rss · LWN.net · Dec 16, 15:07
 
-**「Background」** Standard Linux kernels are not inherently designed for hard realtime tasks because background kernel operations and non-deterministic interrupt handling can introduce unpredictable latency. Realtime extensions or dual-kernel architectures like Xenomai intercept interrupts and prioritize critical workloads to guarantee strict response times.
+**「Background」** Standard Linux kernels are not inherently deterministic, meaning they cannot guarantee bounded response times for high-priority tasks due to factors like interrupt latency and kernel locking. Dual-kernel approaches like Xenomai bypass these limitations by running a dedicated, high-priority microkernel alongside the main operating system to handle time-critical operations.
 
-**Tags**: `#real-time systems`, `#linux kernel`, `#embedded systems`, `#operating systems`
+**「Impact」** Embedded systems developers and engineers working on time-critical hardware can use Xenomai to run hard realtime tasks alongside conventional Linux workloads without rewriting their applications for a completely separate real-time operating system.
+
+**Tags**: `#Linux`, `#Real-time Systems`, `#Kernel`, `#Embedded Systems`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [Artificial Intelligence Drives Divergent Greenhouse Gas Emission Futures, Nature Study Finds](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5) ⭐️ 7.0/10
+
+A study published in Nature examines how the rapid growth and adoption of artificial intelligence could lead to divergent greenhouse gas emission trajectories. The research outlines the contrasting pathways through which AI development might either accelerate environmental footprints or contribute to sustainability solutions, depending on policy and industry choices. The publication highlights these alternative futures as technology demands scale up globally.
+
+google\_news · Nature · Dec 16, 13:38
+
+**「Background」** Estimates of how artificial intelligence will shape greenhouse gas emissions are largely absent from standard climate futures despite widespread technological growth.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.nature.com/articles/s41558-026-02793-9">Artificial intelligence drives divergent emission futures ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Artificial Intelligence`, `#Sustainability`, `#Carbon Emissions`, `#Environment`, `#Technology Industry`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [DOJ report accuses major banks of dropping Trump over politics](https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html) ⭐️ 8.0/10
+### [Trump Administration Launches AI Workforce Hub](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllOHNzSjZnMWRLWDlyWlU5VEE3NzVMajF5a1VQWVp5STB5eUpDejEwM0REdEEwMXI3UVJtVjRFRGRIWlhDMnhZbVRoZjJtU1RQM2R3cGNxbFhOTGwtNDdhUUpIdHYtSkprSjlZRjZ4ZDN1QlFPaWtrOVM5Mm4yalg3WGdENzVHWWhoekNkUmpRczZhb0dJYjRRTFJkcV82eExJWWxGRFJCRXJ6bVJKUWF1RndTeWpkRWw0Snd5VEtlNG1uVzV4TEticE1ITGpCaDg5dm1YM1FCZFJSbWhiaXdCb05ldw?oc=5) ⭐️ 7.0/10
 
-U.S. Attorney Jeanine Pirro announced a Department of Justice report accusing JPMorgan Chase and Capital One of dropping President Donald Trump and other clients over political views, while acknowledging that no federal laws were broken.
+The Trump administration launched an artificial intelligence workforce hub to monitor and evaluate the technology&\#x27;s effects on the labor market.
 
-rss · CNBC Finance · Dec 16, 23:48
+google\_news · Nextgov/FCW · Dec 16, 22:39
 
-**「Background」** The investigation reviewed major U.S. lenders following a 2025 executive order directing regulators to examine whether financial institutions were improperly cutting off customers for their beliefs.
+**「Background」** Governments track artificial intelligence impacts as automation and machine learning increasingly alter job requirements and employment across various industries.
 
-**Tags**: `#Banking`, `#Regulation`, `#Department of Justice`, `#JPMorgan Chase`, `#Capital One`
+**「Impact」** Workers and businesses across industries face potential shifts in hiring and job security as the federal government begins formally assessing artificial intelligence integration in the workplace.
 
----
-
-<a id="item-finance-news-2"></a>
-### [Bank Stocks Enter Bear Market After Record Losing Streak](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html) ⭐️ 8.0/10
-
-The SPDR S&amp;P Bank ETF fell 13% over a record 12 consecutive losing sessions, plunging the banking sector into a bear market amid a flattening yield curve and rising cybersecurity concerns.
-
-rss · CNBC Finance · Dec 16, 22:44
-
-**「Background」** A flattening yield curve—where the gap between short- and long-term Treasury yields narrows—pinches bank profits by increasing deposit funding costs relative to loan returns.
-
-**Tags**: `#banking sector`, `#yield curve`, `#bear market`, `#cybersecurity`, `#financial markets`
+**Tags**: `#Artificial Intelligence`, `#Labor Market`, `#Public Policy`, `#Economy`
 
 ---
 {% endraw %}
