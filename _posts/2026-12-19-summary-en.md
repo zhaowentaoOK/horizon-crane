@@ -6,163 +6,123 @@ lang: en
 ---
 
 {% raw %}
-> From 73 items, 9 important content pieces were selected
+> From 70 items, 7 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Chonk.cpp Achieves High Inference Speeds on Consumer GPUs](#item-tech-news-1) ⭐️ 8.0/10
-2. [Google Introduces Gemini Helium for High-Throughput Workflows and Low Latency](#item-tech-news-2) ⭐️ 8.0/10
-3. [OpenAI Introduces GPT‑Live‑1.2 with Full-Duplex Video Capabilities](#item-tech-news-3) ⭐️ 8.0/10
-4. [Git Prepares for Version 3.0 Release and Default SHA-256 Transition](#item-tech-news-4) ⭐️ 7.0/10
-5. [AI Scaling Competes With Clean Energy Transition For Critical Minerals](#item-tech-news-5) ⭐️ 7.0/10
+1. [Jilin University-Led Teams Push High-Pressure Superconductivity to 0 degrees Celsius in Nature Papers](#item-tech-news-1) ⭐️ 9.0/10
+2. [Meta Releases Muse Glimmer 1.5 Open-Weights Model](#item-tech-news-2) ⭐️ 8.0/10
+3. [AI Scaling and Clean Energy Transition Compete for Critical Minerals](#item-tech-news-3) ⭐️ 7.0/10
+4. [Nature Explores Artificial Intelligence as Assistive Infrastructure for Urban Resilience](#item-tech-news-4) ⭐️ 7.0/10
 
 **Financial News**
-1. [Fed&\#x27;s Williams Links AI Demand to Higher Interest Rates](#item-finance-news-1) ⭐️ 9.0/10
-2. [Federal Reserve Reviews Future of Interest Rate &\#x27;Dot Plot&\#x27;](#item-finance-news-2) ⭐️ 8.0/10
-3. [Nvidia Asks Cloud Partners to Screen Downstream AI Users](#item-finance-news-3) ⭐️ 8.0/10
-4. [U.S. Soldier Convicted of Wire Fraud in Polymarket Betting Case](#item-finance-news-4) ⭐️ 7.0/10
+1. [Federal Reserve Considers Overhauling Interest Rate Dot Plot](#item-finance-news-1) ⭐️ 9.0/10
+2. [Fed&\#x27;s Williams Says AI Demand May Drive Up Interest Rates](#item-finance-news-2) ⭐️ 9.0/10
+3. [U.S. Soldier Convicted of Wire Fraud Over Polymarket Bets](#item-finance-news-3) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Chonk.cpp Achieves High Inference Speeds on Consumer GPUs](https://github.com/V3sr/chonk.cpp) ⭐️ 8.0/10
+### [Jilin University-Led Teams Push High-Pressure Superconductivity to 0 degrees Celsius in Nature Papers](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247971157&amp;idx=2&amp;sn=3661b7166f0c43949af7ddf5c5072289) ⭐️ 9.0/10
 
-The open-source project chonk.cpp has been released to run large language models locally, achieving inference speeds exceeding 100 tokens per second on a single consumer RTX 3090 GPU. The developer recently pushed version 1.1, which reaches prefill speeds of up to 1,625 tokens per second and decode speeds near 79 tokens per second using Q8\_0 quantization and MTP-2 at a 32K context length. Other users have also reported successfully running the software on hardware like the RTX 4090 with comparable optimizations.
+Nature published three independent research papers featuring contributions from Jilin University and the Max Planck Institute that push the superconductivity transition temperature under high-pressure conditions to 270K, or 0 degrees Celsius. Two of the studies were led by teams from Jilin University, while the third involved researchers from institutions including the Max Planck Institute. All three teams independently focused on the same class of materials to reach this threshold.
 
-hackernews · V3sr · Dec 18, 19:57 · [Discussion](https://news.ycombinator.com/item?id=50956530)
+rss · 量子位 · Dec 18, 05:23
 
-**「Background」** Running large language models locally on consumer hardware typically faces severe memory bandwidth and VRAM constraints, making high token-per-second generation speeds difficult to achieve on single-GPU setups without specialized inference engines and quantization techniques.
+**「High-Pressure Superconductivity Research」** Physicists have long sought to raise the critical temperature at which materials exhibit zero electrical resistance. While high-pressure hydrides have previously achieved high transition temperatures, reaching the 0 degrees Celsius mark represents a significant milestone in bringing experimental conditions closer to ambient temperatures.
 
-**「Impact」** Developers and enthusiasts with single-GPU consumer setups can achieve significantly faster local inference speeds for large models, reducing reliance on cloud APIs for intensive workloads.
-
-**「Community Discussion」** Commenters expressed excitement over running large models locally at high speeds, while discussing the practical coding performance and VRAM constraints of running various models on consumer hardware. One user questioned whether NVIDIA itself would eventually release officially supported tooling for similar architectures given their sponsorship history.
-
-**Tags**: `#artificial intelligence`, `#machine learning`, `#hardware`, `#open source`, `#software engineering`
+**Tags**: `#superconductivity`, `#physics`, `#hardware`, `#materials science`, `#research`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Google Introduces Gemini Helium for High-Throughput Workflows and Low Latency](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) ⭐️ 8.0/10
+### [Meta Releases Muse Glimmer 1.5 Open-Weights Model](https://dev.meta.ai/models/muse-glimmer) ⭐️ 8.0/10
 
-Google has introduced Gemini Helium, a new AI model variant designed for high-throughput workflows, parallel sub-agents, and complex multi-step tasks. Google states that under default thinking settings, Helium matches Hydrogen&\#x27;s top intelligence tier while reducing output tokens by over 40%, with its xhigh coding rounds running up to 2 times faster. Priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1-million token context window, Helium is available starting today across the Gemini API, Google AI Studio, Google Antigravity, enterprise Gemini editions, the Gemini app, and Google AI Pro and Ultra subscription tiers.
+Meta has released Muse Glimmer 1.5, a 30-billion parameter open-weights model featuring notable improvements in reasoning, vision tasks, and coding performance over its predecessor. The model is available on Hugging Face as a dense 30B architecture. It offers enhanced screen and document reading capabilities alongside stronger programmatic problem-solving.
 
-hackernews · \_hmj · Dec 18, 16:33 · [Discussion](https://news.ycombinator.com/item?id=50953587)
+hackernews · giancarlostoro · Dec 18, 21:24 · [Discussion](https://news.ycombinator.com/item?id=50957517)
 
-**「Background」** Google&\#x27;s Gemini model family encompasses various tiers tailored for different performance, cost, and latency requirements in tasks ranging from standard conversational queries to complex programming.
+**「Background」** The Muse Glimmer series consists of open-weights models developed by Meta, with earlier versions focusing on efficient multimodal capabilities and reasoning tasks.
 
-**「Impact」** Developers and organizations building latency-sensitive multi-agent systems can now deploy Gemini Helium via API and Google AI Studio to reduce token overhead and accelerate coding workflows.
+**「Impact」** Developers running local hardware will need substantial VRAM to accommodate the 30-billion parameter dense architecture compared to smaller or sparse models.
 
-**「Community Discussion」** Practitioners report that Helium performs exceptionally well on latency-sensitive and multi-agent benchmarks like KradleBench, though multiple commenters express frustration with Google&\#x27;s confusing, element-based model naming conventions.
+**「Community Discussion」** Users reported strong coding and custom context menu handling capabilities during initial tests, though some noted it runs slower than competing models and offers only basic structure for image-to-HTML tasks.
 
-**Tags**: `#artificial intelligence`, `#machine learning`, `#large language models`, `#google`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#open source`, `#language models`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [OpenAI Introduces GPT‑Live‑1.2 with Full-Duplex Video Capabilities](https://openai.com/index/introducing-gpt-live-1-2/) ⭐️ 8.0/10
+### [AI Scaling and Clean Energy Transition Compete for Critical Minerals](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5) ⭐️ 7.0/10
 
-OpenAI released GPT-Live-1.2, introducing full-duplex video support that allows ChatGPT to simultaneously listen, speak, and process real-time video from device cameras and phone screen sharing on iOS and Android. Plus, Pro, Business, and Enterprise subscribers receive the full model by default, while Free and Go users get a variant called GPT-Live-1.2 Quip. The update also brings the total number of available voices to 41 with the addition of 15 new options, and makes the model and its video capabilities accessible to developers via the API.
+Artificial intelligence scaling is increasingly competing directly with the global clean energy transition for the same finite supplies of critical minerals. As data center expansion and hardware manufacturing accelerate, demand for these essential resources threatens to constrain deployment timelines and availability. The findings, published in Nature, highlight a growing systemic resource conflict between digital infrastructure growth and sustainable energy initiatives.
 
-hackernews · ilkkao · Dec 18, 16:04 · [Discussion](https://news.ycombinator.com/item?id=50953208)
+google\_news · Nature · Dec 18, 12:41
 
-**「Background」** Earlier OpenAI audio and voice releases established real-time conversational modes, but typically relied solely on audio input and output rather than native, simultaneous video streaming. Multimodal AI systems have progressively integrated vision processing, moving from static image analysis to continuous video frames.
+**「Background」** Both advanced computing hardware and clean energy technologies such as electric vehicles, wind turbines, and solar panels rely heavily on a shared suite of scarce critical minerals. Securing these materials has become a central challenge for industrial policy and supply chain management.
 
-**「Community Discussion」** Commenters experimented with connecting the new video stream capabilities to external applications like Model Context Protocol \(MCP\) servers for gaming assistance, while others initially confused the term full-duplex video with an interactive avatar. Some users expressed frustration with perceived performance degradation in recent conversational iterations and confusion surrounding OpenAI&\#x27;s product strategy and target use cases.
+**「Impact」** Hardware manufacturers and energy developers face heightened supply chain competition, which may drive up material costs and slow down the rollout of both large-scale AI infrastructure and green energy projects.
 
-**Tags**: `#artificial intelligence`, `#multimodal models`, `#machine learning`, `#technology industry`
+**Tags**: `#artificial intelligence`, `#hardware`, `#energy`, `#industry trends`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Git Prepares for Version 3.0 Release and Default SHA-256 Transition](https://lwn.net/Articles/1113183/) ⭐️ 7.0/10
+### [Nature Explores Artificial Intelligence as Assistive Infrastructure for Urban Resilience](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5) ⭐️ 7.0/10
 
-Junio C. Hamano announced the second release candidate for Git v2.98.0, featuring new additions and preparatory work for the planned major 3.0 release. A key component of this preparation is the intended transition to making SHA-256 hashes the default, a shift that the wider ecosystem may not yet be fully prepared to adopt.
+Nature published an analysis examining the deployment of artificial intelligence as foundational assistive infrastructure to improve urban resilience. The article explores how machine learning systems and AI frameworks can support cities in managing complex civil challenges and infrastructure strains. The publication details the theoretical and practical intersections between advanced computational tools and urban planning.
 
-rss · LWN.net · Dec 18, 14:53
+google\_news · Nature · Dec 18, 07:02
 
-**「Background」** Git has historically relied on SHA-1 hashes for object identification, but security vulnerabilities and collision attacks prompted the project to introduce SHA-256 support as an alternative hash algorithm in earlier versions.
+**「Background」** Urban resilience refers to a city&\#x27;s capacity to prepare for, absorb, recover from, and successfully adapt to adverse events such as natural disasters, infrastructure failures, and climate shifts. Researchers increasingly study how computational models can assist municipal management and civil engineering in addressing these systemic vulnerabilities.
 
-**「Impact」** Developers and tool maintainers must prepare for compatibility issues and integration updates across scripts and hosting platforms before the default hash format changes in Git 3.0.
-
-**Tags**: `#git`, `#version control`, `#software engineering`, `#open source`
-
----
-
-<a id="item-tech-news-5"></a>
-### [AI Scaling Competes With Clean Energy Transition For Critical Minerals](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5) ⭐️ 7.0/10
-
-A Nature analysis highlights that the rapid scaling of artificial intelligence infrastructure is directly competing with the global clean energy transition for limited supplies of critical minerals. This resource contention threatens to constrain hardware deployment for both sectors as demand for specialized materials outpaces current supply chains.
-
-google\_news · Nature · Dec 18, 12:41
-
-**「Background」** Both advanced AI hardware manufacturing and clean energy technologies such as wind turbines, solar panels, and electric vehicle batteries rely heavily on a shared set of specialized critical minerals and rare earth elements.
-
-**「Impact」** Hardware manufacturers and energy developers may face increased procurement costs and supply chain bottlenecks as they vie for the same scarce mineral resources.
-
-**Tags**: `#artificial intelligence`, `#clean energy`, `#critical minerals`, `#hardware`, `#technology industry`
+**Tags**: `#artificial intelligence`, `#urban resilience`, `#infrastructure`, `#machine learning`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [Fed&\#x27;s Williams Links AI Demand to Higher Interest Rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) ⭐️ 9.0/10
+### [Federal Reserve Considers Overhauling Interest Rate Dot Plot](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) ⭐️ 9.0/10
 
-New York Federal Reserve President John Williams stated that artificial intelligence investments are fueling demand and will likely require higher interest rates to control inflation over the next couple of years.
+Federal Reserve Chairman Kevin Warsh and other officials are reviewing potential changes to the central bank&\#x27;s interest rate dot plot and Summary of Economic Projections, with possible updates anticipated in 2027.
+
+rss · CNBC Finance · Dec 18, 17:11
+
+**「Background」** Instituted in 2012 by then-Chairman Ben Bernanke to improve transparency, the dot plot is a grid showing individual officials&\#x27; expectations for future interest rates.
+
+**「Impact」** Financial markets and investors relying on the dot plot for interest rate direction could face increased uncertainty and a heavier reliance on public speeches by policymakers.
+
+**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Monetary Policy`, `#Financial Markets`, `#Economy`
+
+---
+
+<a id="item-finance-news-2"></a>
+### [Fed&\#x27;s Williams Says AI Demand May Drive Up Interest Rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) ⭐️ 9.0/10
+
+New York Federal Reserve President John Williams stated that artificial intelligence investments are driving up prices and will likely require higher interest rates.
 
 rss · CNBC Finance · Dec 18, 19:54
 
-**「Background」** Central banks use interest rates, which are the cost of borrowing money set to influence economic activity, to manage inflation, representing the rate at which prices rise over time.
-
-**「Impact」** Financial markets and borrowers face the prospect of higher borrowing costs as central bankers weigh strong economic demand against White House pressure for interest rate cuts.
+**「Background」** The Federal Reserve raised its benchmark interest rate by a quarter percentage point in December 2026, contrasting with White House calls for rate cuts.
 
 **Tags**: `#Federal Reserve`, `#Interest Rates`, `#Inflation`, `#Artificial Intelligence`, `#Monetary Policy`
 
 ---
 
-<a id="item-finance-news-2"></a>
-### [Federal Reserve Reviews Future of Interest Rate &\#x27;Dot Plot&\#x27;](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) ⭐️ 8.0/10
-
-Federal Reserve Chairman Kevin Warsh and other central bank officials are reviewing potential changes to or the abolition of the &\#x27;dot plot&\#x27; interest rate projection tool, with expected communication adjustments for 2027.
-
-rss · CNBC Finance · Dec 18, 17:11
-
-**「Background」** Former Fed Chairman Ben Bernanke introduced the dot plot in 2012 as part of the Summary of Economic Projections to improve central bank transparency, but critics argue the tool can rigidly lock policymakers into forecasts.
-
-**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Monetary Policy`, `#Financial Markets`, `#Kevin Warsh`
-
----
-
 <a id="item-finance-news-3"></a>
-### [Nvidia Asks Cloud Partners to Screen Downstream AI Users](https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc) ⭐️ 8.0/10
+### [U.S. Soldier Convicted of Wire Fraud Over Polymarket Bets](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html) ⭐️ 7.0/10
 
-Nvidia has instructed cloud rental companies to vet downstream users beyond their direct customers and report potential violations following new United States export restrictions.
-
-telegram · zaihuapd · Dec 18, 14:24
-
-**「Background」** The directive follows United States rules effective November 19 that restrict Chinese enterprises from remotely accessing advanced artificial intelligence \(AI\) chips via overseas cloud services, though Nvidia CEO Jensen Huang testified in December that chipmakers can rarely track end users several layers down.
-
-**「Impact」** Cloud rental companies and downstream businesses face increased compliance burdens and verification requirements when supplying advanced AI computing power.
-
-**Tags**: `#Nvidia`, `#Export Controls`, `#Artificial Intelligence`, `#Semiconductors`, `#Regulatory Compliance`
-
----
-
-<a id="item-finance-news-4"></a>
-### [U.S. Soldier Convicted of Wire Fraud in Polymarket Betting Case](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html) ⭐️ 7.0/10
-
-A U.S. Army Special Forces soldier was convicted of wire fraud by a Manhattan federal court jury on Friday for using classified information to trade on the prediction market platform Polymarket, generating over $400,000 in actual profit according to prosecutors.
+A U.S. Army Special Forces soldier was convicted of wire fraud on Friday in a Manhattan federal court for placing bets on the prediction market platform Polymarket using confidential government information, yielding prosecutors&\#x27; estimated profits of more than $400,000.
 
 rss · CNBC Finance · Dec 18, 23:35
 
-**「Background」** Prediction markets are platforms where users bet on the outcomes of real-world events, and this verdict concludes the first prosecuted insider trading case involving such a platform.
+**「Background」** The verdict marks the conclusion of the first prosecuted insider trading case involving a prediction market, which are online platforms where users buy and sell contracts based on the outcome of future events.
 
-**「Impact」** Government employees and market participants face heightened legal risks regarding the use of confidential information on prediction platforms following this verdict.
-
-**Tags**: `#prediction markets`, `#wire fraud`, `#insider trading`, `#Polymarket`, `#regulation`
+**Tags**: `#Prediction Markets`, `#Insider Trading`, `#Wire Fraud`, `#Polymarket`, `#Regulation`
 
 ---
 {% endraw %}
