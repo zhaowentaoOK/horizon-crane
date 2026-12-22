@@ -6,244 +6,204 @@ lang: en
 ---
 
 {% raw %}
-> From 84 items, 13 important content pieces were selected
+> From 63 items, 11 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Malicious Agent Skills on skills.sh Deliver Windows Infostealer](#item-tech-news-1) ⭐️ 8.0/10
-2. [SpaceX Completes Starship Flight 16 Booster Catch and Sub-Orbital Flight](#item-tech-news-2) ⭐️ 8.0/10
-3. [OpenAI Highlights GPT-Ada Progress on Long-Standing Physics Problems Amid Debate](#item-tech-news-3) ⭐️ 8.0/10
-4. [Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6](#item-tech-news-4) ⭐️ 8.0/10
-5. [OpenWrt 25.12.7 Released to Fix Critical uHTTPd RCE Vulnerability](#item-tech-news-5) ⭐️ 8.0/10
-6. [Open-Sourcing AI Reasoning Traces to Improve Model Distillation](#item-tech-news-6) ⭐️ 7.0/10
-7. [Google Releases Native Antigravity Mobile Apps for Android and iOS](#item-tech-news-7) ⭐️ 7.0/10
-8. [Git 2.98.0 Released With New Tutorial and 3.0 Preparations](#item-tech-news-8) ⭐️ 7.0/10
-9. [Linux 7.4 Kernel Sets Busiest Development Cycle Record](#item-tech-news-9) ⭐️ 7.0/10
+1. [OpenAI Announces GPT-Ada with Capabilities in Chip Design and Software Engineering](#item-tech-news-1) ⭐️ 9.0/10
+2. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6](#item-tech-news-2) ⭐️ 8.0/10
+3. [Anthropic Pilots 14-Day Restriction on Frontier Models for AI Capability Research](#item-tech-news-3) ⭐️ 8.0/10
+4. [Anthropic Restricts Tokenizer Access and AI Research Sharing](#item-tech-news-4) ⭐️ 7.0/10
+5. [Open-Sourcing AI Inference and Reasoning Traces for Model Optimization](#item-tech-news-5) ⭐️ 7.0/10
+6. [Apple Container Tool: Features and Early Community Feedback](#item-tech-news-6) ⭐️ 7.0/10
+7. [OpenWrt 25.12.7 Released With Fix for Critical uHTTPd Vulnerability](#item-tech-news-7) ⭐️ 7.0/10
+8. [Git 2.98.0 Released With New Squash Subcommand and Tutorial](#item-tech-news-8) ⭐️ 7.0/10
+9. [Linux 7.4 Kernel Concludes as Busiest Development Cycle in History](#item-tech-news-9) ⭐️ 7.0/10
 
 **Financial News**
-1. [Congress moves to block advanced US chips from reaching China](#item-finance-news-1) ⭐️ 8.0/10
-2. [Congress Restricts Nvidia Chip Sales to China](#item-finance-news-2) ⭐️ 8.0/10
-3. [Capital One to Acquire Cars.com](#item-finance-news-3) ⭐️ 7.0/10
-4. [FDA Approves ENTYVIO for Pediatric Bowel Diseases](#item-finance-news-4) ⭐️ 7.0/10
+1. [US House Passes AI Chip Export Restrictions](#item-finance-news-1) ⭐️ 9.0/10
+2. [Capital One to Acquire Cars.com](#item-finance-news-2) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Malicious Agent Skills on skills.sh Deliver Windows Infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ⭐️ 8.0/10
+### [OpenAI Announces GPT-Ada with Capabilities in Chip Design and Software Engineering](https://openai.com/index/next-generation-game-development) ⭐️ 9.0/10
 
-Security research revealed a supply chain attack involving 4,000 malicious agent skills distributed through skills.sh that deployed a Windows infostealer. Platform maintainers at Vercel removed surge.sh sources from leaderboards and search, blocked them from re-indexing, and worked with GitHub to take down the associated malicious repositories. Skill pages that lack security scans now display a warning notice, while maintainers collaborate with security partners to improve scanning coverage.
+OpenAI has announced GPT-Ada, a next-generation model made available to select enterprises and research institutions through the Voyager program. In internal safety evaluations, the model reached a Critical level in cybersecurity and High levels in biology/chemistry and AI self-improvement. GPT-Ada demonstrates breakthroughs across multiple demanding domains, including designing 64-bit out-of-order RISC-V CPU cores from written specifications, enabling a single engineer to build a 375,000-line JavaScript engine in two days via multi-agent collaboration, converting animation assets into playable Unreal Engine worlds, and assisting in scientific research and robotics.
 
-hackernews · acossta · Dec 21, 15:50 · [Discussion](https://news.ycombinator.com/item?id=50992330)
+telegram · zaihuapd · Dec 21, 14:13
 
-**「Background」** AI agent skills are modular packages or instructions that extend the capabilities of language models by allowing them to execute specific tools, scripts, or workflows. Ecosystem registries and leaderboards like skills.sh curate and distribute these community-contributed packages for easy integration into agent frameworks.
+**「Background」** OpenAI previously developed large language models focused primarily on text, chat, and general coding tasks, while newer research directions have increasingly targeted specialized long-horizon reasoning, multi-agent workflows, and domain-specific engineering applications.
 
-**「Impact」** Users and developers who installed skills from the compromised surge.sh sources should check their Windows systems for compromise and credential theft. Administrators should enforce strict permission prompts or manual review rules before allowing AI agents to install third-party packages or run bundled scripts.
+**「Impact」** Organizations participating in the Voyager program gain access to advanced multi-agent and reasoning capabilities that can automate complex engineering tasks from hardware chip design to large-scale software development.
 
-**「Community Discussion」** Commenters noted that AI agents are particularly vulnerable to installing malicious skills automatically when given broad user prompts, heightening the risk compared to human software installation. A contributor from skills.sh confirmed the platform&\#x27;s ongoing mitigation steps, including source removals and repository takedowns.
-
-**Tags**: `#security`, `#ai-agents`, `#supply-chain`, `#malware`, `#threat-intelligence`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#software engineering`, `#hardware design`, `#openai`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [SpaceX Completes Starship Flight 16 Booster Catch and Sub-Orbital Flight](https://www.spacex.com/launches/starship-flight-16) ⭐️ 8.0/10
+### [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ⭐️ 8.0/10
 
-SpaceX successfully executed a booster catch and achieved a nominal sub-orbital flight during the Starship Flight 16 mission. The milestone brings the program closer to its full reusability goals, with preparations underway for a subsequent ship catch attempt.
+Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 at the same pricing as their predecessors, accompanied by a 2x usage limit increase and a holiday usage reset for subscribers. The new models demonstrate advanced problem-solving and creative capabilities, such as programmatic audio-visual verification and detailed vector generation across adjustable effort levels. However, the release coincides with stricter research restrictions targeting LLM pretraining and compute multipliers.
 
-hackernews · runningmike · Dec 21, 21:10 · [Discussion](https://news.ycombinator.com/item?id=50997451)
+hackernews · \_hmj · Dec 21, 19:36 · [Discussion](https://news.ycombinator.com/item?id=50995718)
 
-**「Background」** SpaceX&\#x27;s Starship development program aims to achieve rapid reusability of both the Super Heavy booster and the Starship spacecraft using mechanical arms on the launch tower to catch descending hardware.
+**「Background」** Anthropic&\#x27;s latest model updates arrive amid intense competition in the large language model space from systems like GPT-6.3 Astra and Gemini 4 Neon. The company&\#x27;s updated safeguards specifically aim to restrict capabilities around recursive self-improvement and potential compute multiplier discovery.
 
-**「Community Discussion」** Commenters noted the visual intensity of the booster catch and the tight 22.5-hour turnaround window required to clear the tower before the upcoming Starship catch attempt. Users also discussed how routine these complex flight maneuvers are beginning to look as the program progresses toward jetliner-like operations.
+**「Impact」** Developers and researchers attempting complex mathematical or biological tasks report encountering frequent security guardrails and false-positive rejections under the updated policies.
 
-**Tags**: `#aerospace`, `#spacex`, `#hardware`, `#engineering`
+**「Community Discussion」** Community commenters expressed frustration that aggressive security filters trigger false positives on legitimate technical and mathematical queries, with some users shifting to competing platforms while others debate whether overly strict safeguards act as a market gatekeeper.
+
+**Tags**: `#artificial intelligence`, `#machine learning`, `#large language models`, `#safety guardrails`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [OpenAI Highlights GPT-Ada Progress on Long-Standing Physics Problems Amid Debate](https://openai.com/index/gpt-ada-physics/) ⭐️ 8.0/10
+### [Anthropic Pilots 14-Day Restriction on Frontier Models for AI Capability Research](https://www.anthropic.com/news/piloting-a-speed-limit) ⭐️ 8.0/10
 
-OpenAI highlighted progress made by GPT-Ada on decades-old physics problems, drawing attention to its potential application in scientific research workflows. The announcement prompted public debate regarding the genuine scientific significance of the reported results and the model&\#x27;s limited accessibility.
+Anthropic has completed a pilot test enforcing a 14-day waiting period on its newest frontier model, Model 8, restricting its use in capability research while permitting safety-related work. Preliminary results showed that approximately 0.3% of model usage flowed toward the restricted research during this window, compared to roughly 12% for the previous generation during its first 14 days. The company stated that the self-imposed rules were internally defined, and future waiting periods could be extended as AI governance policy evolves.
 
-hackernews · chaos\_emergent · Dec 21, 13:56 · [Discussion](https://news.ycombinator.com/item?id=50990663)
+telegram · zaihuapd · Dec 22, 03:43
 
-**「Background」** Physicists have long pursued theoretical challenges related to M-theory cosmology and the Standard Model, which involve complex mathematical frameworks that often resist analytical solutions.
+**「Background」** Frontier AI labs have increasingly focused on the theoretical risks of recursive self-improvement, where advanced models are utilized to accelerate the creation of even more capable successor systems. Implementing usage pauses or speed limits is a proactive safety measure designed to maintain human oversight during the initial deployment phase of new models.
 
-**「Impact」** Researchers looking to evaluate or utilize GPT-Ada for specialized scientific workflows face restricted access, as the model remains controlled by OpenAI rather than being broadly released to the public or scientific community.
+**「Impact」** Researchers and internal developers working with Anthropic&\#x27;s latest models must adjust their workflows to accommodate the two-week prohibition on capability research, ensuring that early usage remains strictly aligned with safety evaluations.
 
-**「Community Discussion」** Commenters expressed frustration over the lack of public access to advanced models like GPT-Ada, arguing that keeping such tools behind closed doors hinders democratization and leaves independent researchers unable to verify or build upon the reported claims.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/gpt-ada-physics/">GPT-Ada helps physicists make progress on decades-old ...</a></li>
-<li><a href="https://opentools.ai/news/openai-gpt-ada-physics-preprints-m-theory-standard-model-explained">OpenAI details how GPT-Ada helped physicists tackle M-theory ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#artificial intelligence`, `#machine learning`, `#physics`, `#research`, `#openai`
+**Tags**: `#Artificial Intelligence`, `#AI Safety`, `#Anthropic`, `#Machine Learning`, `#AI Governance`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6](https://simonwillison.net/2026/Dec/21/artificial-analysis/) ⭐️ 8.0/10
+### [Anthropic Restricts Tokenizer Access and AI Research Sharing](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) ⭐️ 7.0/10
 
-Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 at the same pricing as their predecessors. Claude Opus 5.6 secured the top position on the Artificial Analysis Intelligence Index with a score of 65 at max effort, outperforming prior models while maintaining high cost efficiency and a doubled usage limit for subscribers over the holiday period.
+Anthropic announced new safeguards that restrict work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling for its upcoming Opus models across all sizes. The restriction prevents access to proprietary components like Claude&\#x27;s non-standard tokenizer, drawing criticism from software engineers and researchers relying on predictable tools.
 
-rss · Simon Willison · Dec 21, 23:59
+hackernews · ubutler · Dec 21, 23:34 · [Discussion](https://news.ycombinator.com/item?id=50999227)
 
-**「Context on Claude Releases and Benchmarks」** Prior iterations like Claude Opus 5.5 and competitor models such as Fable 5.2 set earlier benchmarks on the Artificial Analysis Intelligence Index. Anthropic&\#x27;s release introduces upgraded capabilities across variable effort tiers.
+**「Background」** Large language models traditionally rely on tokenizers such as Byte-Pair Encoding \(BPE\) to convert text into numerical tokens for processing. While standard tokenizers are widely accessible and open source, custom implementations can create integration challenges for developers building deterministic workflows.
 
-**「New Usage Restrictions on LLM Pretraining Research」** Concurrently with the model rollout, Anthropic introduced restrictions blocking research assistance on LLM pretraining to manage recursive self-improvement risks, drawing pushback from external developers and researchers.
+**「Community Discussion」** Commenters expressed frustration that restricting access to foundational tools like tokenizers introduces unreliability into software engineering workflows. Some users reported downgrading their subscriptions in protest against these proprietary limitations.
 
-**Tags**: `#artificial intelligence`, `#large language models`, `#anthropic`, `#claude`, `#llm pricing`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#tokenization`, `#software engineering`, `#industry news`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [OpenWrt 25.12.7 Released to Fix Critical uHTTPd RCE Vulnerability](https://lwn.net/Articles/1115634/) ⭐️ 8.0/10
+### [Open-Sourcing AI Inference and Reasoning Traces for Model Optimization](https://www.jonat.li/writing/share-your-traces) ⭐️ 7.0/10
 
-OpenWrt version 25.12.7 has been released to address multiple security issues, most notably a critical unauthenticated remote root command execution flaw in the uHTTPd web server. While default WAN firewall settings block external access to uHTTPd, any attacker with access to the LAN or a permitted network can exploit the flaw to execute commands as root. The release also includes fixes for vulnerabilities in several other components, and immediate updating is strongly recommended for administrators.
+An article and community discussion advocate for open-sourcing AI inference and reasoning traces to help bootstrap model optimization and distillation. Practitioners note that sharing these traces can help bypass redundant experimentation by letting models shortcut their own reasoning processes.
 
-rss · LWN.net · Dec 21, 19:48
+hackernews · davidyli · Dec 21, 20:45 · [Discussion](https://news.ycombinator.com/item?id=50997088)
 
-**「Background」** uHTTPd is a lightweight web server developed specifically for embedded distributions like OpenWrt, commonly serving the router&\#x27;s web administration interface and local HTTP services.
+**「Background」** Model distillation and inference optimization traditionally rely on high-quality input-output pairs or reasoning chains to train smaller, more efficient models to mimic larger ones.
 
-**「Impact」** Network administrators managing OpenWrt routers should immediately update to version 25.12.7 or ensure that access to the web administration interface is strictly restricted from untrusted local networks.
+**「Impact」** Developers and researchers attempting to open-source or utilize reasoning traces must navigate the tension between contributing useful data for model optimization and protecting sensitive user information.
 
-**Tags**: `#OpenWrt`, `#Security`, `#Networking`, `#Vulnerability`, `#Router`
+**「Community Discussion」** Commenters debated the practical utility and feasibility of sharing traces, with some arguing that closed models obscure true token-level reasoning and that useful professional data is often too sensitive to make public.
+
+**Tags**: `#Artificial Intelligence`, `#Machine Learning`, `#Open Source`, `#Model Optimization`, `#Inference`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Open-Sourcing AI Reasoning Traces to Improve Model Distillation](https://www.jonat.li/writing/share-your-traces) ⭐️ 7.0/10
+### [Apple Container Tool: Features and Early Community Feedback](https://github.com/apple/container) ⭐️ 7.0/10
 
-An analysis and community discussion advocate for open-sourcing AI reasoning traces to help developers avoid redundant optimization work and improve model distillation. Commenters note that while post-processed reasoning summaries can help bootstrap model shortcuts, challenges remain regarding data quality, sensitive information exposure, and whether closed models expose true token-by-token reasoning traces.
+Apple&\#x27;s official container tool launched in 2025 to provide native container support on macOS, handling basic tasks like pulling, building, and running images. However, users report that the tool is still maturing, citing ongoing bugs in image management and memory utilization.
 
-hackernews · davidyli · Dec 21, 20:45 · [Discussion](https://news.ycombinator.com/item?id=50997088)
+hackernews · based2 · Dec 21, 23:42 · [Discussion](https://news.ycombinator.com/item?id=50999318)
 
-**「Background」** Model distillation involves training smaller, more efficient student models using outputs and reasoning steps generated by larger, more capable models. Capturing detailed inference traces has become a key technique for improving reasoning performance in open-weight models.
+**「Background」** Apple introduced native container functionality for macOS, implemented as a tool written in Swift and optimized for Apple silicon.
 
-**「Impact」** Developers and researchers looking to distill and optimize open-source AI models can potentially accelerate their workflows by sharing and utilizing public reasoning traces, provided they navigate privacy and data quality constraints.
+**「Impact」** Developers attempting to use the tool in corporate environments may encounter significant networking challenges, as the virtio-based networking can fail under strict network policies and firewalls.
 
-**「Community Discussion」** Commenters debated the practical utility and privacy risks of sharing traces, with some arguing that user data is often too sensitive or low-quality to be useful, while others emphasized that closed-source providers rarely expose their raw, token-by-token reasoning output.
+**「Community Discussion」** Commenters note that while the tool offers clean virtio-based networking compared to alternatives like Docker or Podman, stability issues prevent many from adopting it as a daily driver.
 
-**Tags**: `#artificial intelligence`, `#machine learning`, `#open source`, `#inference optimization`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.linkedin.com/posts/pedro-pi%C3%B1era-buendia-9765a9125_github-applecontainer-a-tool-for-creating-activity-7337943341579304960-9R9c">GitHub - apple / container : A tool for creating and running Linux...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#macOS`, `#containers`, `#Apple`, `#virtualization`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Google Releases Native Antigravity Mobile Apps for Android and iOS](https://antigravity.google/blog/antigravity-mobile/) ⭐️ 7.0/10
+### [OpenWrt 25.12.7 Released With Fix for Critical uHTTPd Vulnerability](https://lwn.net/Articles/1115634/) ⭐️ 7.0/10
 
-Google has launched native Google Antigravity mobile applications for Android and iOS, enabling users to manage remote agents, receive push notifications, review code changes, and approve or reject commands directly from mobile devices. The release follows Google&\#x27;s rollout of Remote Agents to all users, allowing free users to create cloud-based remote projects. The mobile interface is optimized for smaller screens, shifting functionality previously restricted to the web-based remote page.
+OpenWrt version 25.12.7 has been released to fix multiple security issues, most notably a critical unauthenticated remote command execution flaw in the uHTTPd web server. The vulnerability allows any attacker with network access to the web interface to execute commands with root privileges. While OpenWrt&\#x27;s default firewall blocks external WAN access to uHTTPd, local network users or attackers on permitted networks can exploit the flaw. The release also includes patches for vulnerabilities in several other components, and updating is strongly recommended.
 
-hackernews · xnx · Dec 21, 17:48 · [Discussion](https://news.ycombinator.com/item?id=50994007)
+rss · LWN.net · Dec 21, 19:48
 
-**「Background」** Google Antigravity previously required users to manage cloud-based agents and review development workflows through a web browser interface. Remote agent capabilities allow developers to delegate tasks and projects to cloud infrastructure.
+**「Background」** uHTTPd is a lightweight, default web server developed specifically for embedded Linux distributions like OpenWrt to serve administrative web interfaces such as LuCI. OpenWrt is a widely used open-source router firmware designed for routing and network management on embedded devices.
 
-**「Impact」** Android and iOS developers using Antigravity can now track agent progress and authorize commands on the go, though some users have encountered regional availability restrictions and device compatibility issues upon release.
+**「Impact」** Administrators managing OpenWrt routers should update to version 25.12.7 immediately to protect their devices against unauthorized root command execution from compromised or untrusted local network clients.
 
-**「Community Discussion」** Hacker News commenters welcomed the official mobile release to replace makeshift web wrappers, though some reported regional blocks on app stores—which certain users bypassed via side-loading—and expressed security concerns regarding remote development tools exposing desktop environments to cloud infrastructure.
-
-**Tags**: `#mobile development`, `#developer tools`, `#artificial intelligence`, `#software engineering`
+**Tags**: `#Security`, `#OpenWrt`, `#Networking`, `#Vulnerability`, `#Router`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Git 2.98.0 Released With New Tutorial and 3.0 Preparations](https://lwn.net/Articles/1115628/) ⭐️ 7.0/10
+### [Git 2.98.0 Released With New Squash Subcommand and Tutorial](https://lwn.net/Articles/1115628/) ⭐️ 7.0/10
 
-Git maintainer Junio Hamano has announced Git 2.98.0, featuring contributions from 161 people, including 83 first-time contributors. The release introduces a new squash subcommand for git history, a new Git tutorial by Julia Evans, and more consistent command-line interfaces. This version also jumps from 2.56.x to 2.98.0 to prepare for the upcoming 3.0 release planned for 2027.
+Git maintainer Junio Hamano has announced the release of Git 2.98.0, featuring contributions from 161 people, including 83 first-time contributors. The update introduces a new squash subcommand for git history, a new Git tutorial written by Julia Evans, and more consistent command-line interfaces. The version number jumps from 2.56.x directly to 2.98.0 as the project prepares for the upcoming 3.0 release scheduled for 2027.
 
 rss · LWN.net · Dec 21, 18:07
 
-**「Background」** Git is a widely used distributed version control system that underpins software development workflows across the industry. Major version transitions in the project are carefully staged by maintainers to manage backward compatibility and introduce structural changes.
+**「Background」** Git is a widely used distributed version control system maintained by open-source contributors and coordinated by Junio Hamano.
 
-**Tags**: `#git`, `#version control`, `#software engineering`, `#open source`
+**「Impact」** Developers updating to Git 2.98.0 can utilize the new history squash subcommand and command-line improvements while anticipating future breaking changes ahead of the Git 3.0 release.
+
+**Tags**: `#Git`, `#Version Control`, `#Software Engineering`, `#Open Source`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Linux 7.4 Kernel Sets Busiest Development Cycle Record](https://lwn.net/Articles/1114209/) ⭐️ 7.0/10
+### [Linux 7.4 Kernel Concludes as Busiest Development Cycle in History](https://lwn.net/Articles/1114209/) ⭐️ 7.0/10
 
-The Linux 7.4 kernel was released on December 20, concluding the busiest development cycle in the project&\#x27;s history with 23,816 non-merge changesets. Over the 63-day cycle, contributors added a net 755,000 lines of code at a rate of nearly 16 patches per hour.
+The Linux 7.4 kernel was released on December 20, 2026, following the busiest development cycle in the project&\#x27;s history. Spanning 63 days, the cycle incorporated 23,816 non-merge changesets—averaging nearly 16 patches per hour—and resulted in a net addition of 755,000 lines of code.
 
 rss · LWN.net · Dec 21, 15:19
 
-**「Background」** Linux kernel development cycles typically follow a steady rhythm of merge windows followed by release candidates, with historical cycles varying in patch volume and contributor activity depending on seasonal timing and subsystem merges.
+**「Background」** Linux kernel development cycles typically follow a standard cadence of fixed-duration merge windows followed by release candidates, allowing maintainers to continuously track code volume, contributor dynamics, and patch rates across successive versions.
 
-**「Impact」** Downstream maintainers and distributors integrating Linux 7.4 must manage a significantly larger volume of new code and changesets than in previous release cycles.
-
-**Tags**: `#Linux Kernel`, `#Open Source`, `#Operating Systems`, `#Software Engineering`
+**Tags**: `#Linux kernel`, `#open source`, `#operating systems`, `#software engineering`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [Congress moves to block advanced US chips from reaching China](https://mynews4.com/news/connect-to-congress/congress-moves-to-close-loopholes-allowing-advanced-us-chips-to-reach-china) ⭐️ 8.0/10
+### [US House Passes AI Chip Export Restrictions](https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM?oc=5) ⭐️ 9.0/10
 
-Congress is moving to pass legislation that closes regulatory loopholes currently allowing advanced US semiconductor chips to be exported to China.
+The U.S. House of Representatives passed a bill to limit artificial intelligence chip exports following Senate action and congressional hearings involving chipmaker Nvidia.
 
-gdelt · mynews4.com · Dec 21, 23:30
+google\_news · PBS · Dec 21, 23:05
 
-**「Background」** Lawmakers pursued stricter export rules following concerns that Chinese firms circumvented existing U.S. controls to acquire advanced semiconductors used for artificial intelligence \[tool-1-2\].
+**「Background」** Legislators have pursued tighter export controls on advanced semiconductors amid growing national security and trade concerns regarding advanced computing technology.
 
-**「Impact」** Technology companies and semiconductor manufacturers face tighter export restrictions and potential revenue changes as lawmakers act to restrict advanced chip sales.
+**「Impact」** Semiconductor manufacturers and technology companies face stricter regulatory hurdles and potential limits on overseas sales of advanced processors.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html">Congress Passes New Export Restrictions on A.I. Chips</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Semiconductors`, `#US-China Relations`, `#Technology Policy`, `#Export Controls`
+**Tags**: `#AI Chips`, `#Export Controls`, `#Government Policy`, `#Semiconductors`, `#Legislation`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [Congress Restricts Nvidia Chip Sales to China](https://www.wkyufm.org/news/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill) ⭐️ 8.0/10
-
-Congress passed new legislation that places stricter limitations on selling artificial intelligence computer chips made by Nvidia to buyers in China.
-
-gdelt · wkyufm.org · Dec 21, 23:30
-
-**「Background」** Lawmakers have increasingly used trade rules and export controls to restrict foreign access to advanced semiconductor technology over national security concerns.
-
-**「Impact」** Chipmakers like Nvidia face reduced market access and lower potential sales revenue in China due to the tighter export restrictions.
-
-**Tags**: `#Regulation`, `#Semiconductors`, `#China Trade`, `#Nvidia`, `#Congress`
-
----
-
-<a id="item-finance-news-3"></a>
 ### [Capital One to Acquire Cars.com](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html) ⭐️ 7.0/10
 
-Capital One agreed to buy digital automotive marketplace Cars.com in an all-cash deal valued at approximately $993 million, or $17 per share, with the transaction expected to close in the first quarter of 2027.
+Capital One has agreed to acquire online automotive marketplace Cars.com in an all-cash deal valued at approximately $993 million, or $17 per share, with the transaction expected to close in the first quarter of 2027 according to the company announcement.
 
 rss · CNBC Finance · Dec 21, 21:05
 
-**「Background」** The acquisition expands Capital One Auto&\#x27;s existing digital portfolio, which includes consumer loan estimation platforms and dealer financing tools.
+**「Background」** The purchase expands Capital One&\#x27;s existing auto financing and dealer tools portfolio, which includes consumer loan platforms and dealer financing software.
 
-**Tags**: `#Acquisitions`, `#Banking`, `#Automotive Industry`, `#Corporate Finance`
+**「Impact」** Cars.com shareholders saw the company&\#x27;s shares rise nearly 32% to match the $17 per share purchase price following the announcement.
 
----
-
-<a id="item-finance-news-4"></a>
-### [FDA Approves ENTYVIO for Pediatric Bowel Diseases](https://www.timminspress.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/) ⭐️ 7.0/10
-
-The U.S. Food and Drug Administration \(FDA\) approved intravenous ENTYVIO, known generically as vedolizumab, as the first gut-focused treatment for pediatric patients with moderately to severely active ulcerative colitis and Crohn disease.
-
-gdelt · timminspress.com · Dec 21, 23:30
-
-**「Background」** Ulcerative colitis and Crohn disease are chronic inflammatory conditions of the digestive tract that cause long-term pain and digestive issues.
-
-**「Impact」** Pediatric patients suffering from these chronic bowel diseases now have access to a newly authorized targeted therapy option.
-
-**Tags**: `#FDA approval`, `#pharmaceuticals`, `#healthcare`, `#pediatric medicine`
+**Tags**: `#Mergers and Acquisitions`, `#Banking`, `#Automotive Industry`, `#Corporate Finance`
 
 ---
 {% endraw %}
