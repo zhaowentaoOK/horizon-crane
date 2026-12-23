@@ -6,119 +6,128 @@ lang: en
 ---
 
 {% raw %}
-> From 64 items, 6 important content pieces were selected
+> From 65 items, 7 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [SpaceX Successfully Catches Orbital Launcher During Starship Flight 16](#item-tech-news-1) ⭐️ 9.0/10
-2. [Samba Patches Critical CVE-2026-125632 Memory-Leak Vulnerability Allowing Password Hash Theft](#item-tech-news-2) ⭐️ 9.0/10
-3. [Mistral Discovery Launches Frontier AI Initiatives for Scientific Research](#item-tech-news-3) ⭐️ 8.0/10
-4. [Aurora Silicon Releases Beta Enabling Functional Linux on Apple Silicon](#item-tech-news-4) ⭐️ 8.0/10
-5. [Anthropic Releases Crypto-Notes Repository on Cryptographic Research](#item-tech-news-5) ⭐️ 8.0/10
-6. [OpenWrt Releases 25.12.7 to Patch 13-Year-Old uhttpd Remote Root Vulnerability](#item-tech-news-6) ⭐️ 8.0/10
+1. [SpaceX Starship Flight 16 Achieves First Full System Catch](#item-tech-news-1) ⭐️ 9.0/10
+2. [Mistral AI Announces Mistral Discovery for Scientific Research Partnerships](#item-tech-news-2) ⭐️ 8.0/10
+3. [Anthropic Lifts 14-Day Safety Restriction on Advanced Model 8](#item-tech-news-3) ⭐️ 8.0/10
+4. [Anthropic Releases Claude 5.6 Flagship Opus and Sonnet Models](#item-tech-news-4) ⭐️ 8.0/10
+5. [OpenWrt 25.12.7 Patches 13-Year-Old uhttpd Root RCE Vulnerability](#item-tech-news-5) ⭐️ 8.0/10
+6. [Mathematician Wang Hong wins 2027 Ruth Lyttle Satter Prize](#item-tech-news-6) ⭐️ 8.0/10
+7. [Unpatched Vulnerability Affects Forgejo Actions CI System](#item-tech-news-7) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [SpaceX Successfully Catches Orbital Launcher During Starship Flight 16](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) ⭐️ 9.0/10
+### [SpaceX Starship Flight 16 Achieves First Full System Catch](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) ⭐️ 9.0/10
 
-SpaceX successfully caught and recovered its orbital-class rocket system during Starship Flight 16 on December 22, 2026. The flight achieved a major milestone for the Starship program by successfully recovering the launch hardware. The mission delivered approximately 60,000 kg to Low Earth Orbit.
+During Starship Flight 16 on December 21 and 22, 2026, SpaceX successfully captured both the Super Heavy booster and the Starship upper stage using launch tower mechanical arms at Starbase in Texas. The V3 booster completed its return after launching with 33 Raptor engines, and the upper stage was caught after approximately 22 hours in space following the orbital deployment of 24 Starlink V3 satellites, marking the first complete recovery of a full orbital launch system.
 
 hackernews · iamronaldo · Dec 22, 19:46 · [Discussion](https://news.ycombinator.com/item?id=51012156)
 
-**「Background」** The Starship program, evolving from initial designs of the Big Falcon Rocket, has pursued full and rapid reusability through tower catches of both boosters and ships. Conventional aerospace wisdom previously viewed designs like using 33 engines on a single booster as high-risk, drawing historical comparisons to the Soviet N1 rocket.
+**「Background」** SpaceX previously demonstrated tower catches of individual Super Heavy boosters during earlier test flights, but capturing both the booster and the orbital-stage vehicle in a single mission represents the first full-system return for the program.
 
-**「Community Discussion」** Commenters celebrated the milestone as a historic event comparable to early aviation breakthroughs. Discussions also analyzed the economics of reusability, noting that fuel costs alone amount to roughly $17 per kilogram delivered to Low Earth Orbit based on a roughly one million dollar propellant cost.
+**「Community Discussion」** Commenters expressed excitement over witnessing the full-system recovery live and discussed the potential economic implications, noting that propellant costs alone translate to roughly $17 per kilogram for payloads delivered to low Earth orbit.
 
 **Tags**: `#aerospace engineering`, `#hardware`, `#computer systems`, `#industry news`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Samba Patches Critical CVE-2026-125632 Memory-Leak Vulnerability Allowing Password Hash Theft](https://www.samba.org/samba/security/CVE-2026-125632.html) ⭐️ 9.0/10
+### [Mistral AI Announces Mistral Discovery for Scientific Research Partnerships](https://mistral.ai/news/mistral-discovery/) ⭐️ 8.0/10
 
-Samba has released versions 4.25.4, 4.24.11, and 4.23.15 to patch CVE-2026-125632, a critical CVSS 9.8 memory-leak vulnerability affecting all versions since 3.4.0. The flaw allows unauthenticated attackers to read up to 8 KiB of server memory per request, enabling them to steal password hashes and potentially take over domain controllers. Administrators are advised to update immediately and rotate passwords for accounts that may have been compromised, as previously leaked passwords remain valid.
-
-telegram · zaihuapd · Dec 22, 06:31
-
-**「Background」** Samba is an open-source software suite that provides seamless file and print services to SMB/CIFS clients, and is commonly used by Linux and Unix servers to interoperate with Windows domain environments.
-
-**「Impact」** Systems running unpatched versions of Samba are exposed to remote, unauthenticated memory extraction attacks that can compromise domain controllers. While setting &\#x27;restrict anonymous = 2&\#x27; blocks anonymous exploitation, it does not remediate the underlying vulnerability, making a software update necessary.
-
-**Tags**: `#Security`, `#Samba`, `#Vulnerability`, `#Networking`, `#SysAdmin`
-
----
-
-<a id="item-tech-news-3"></a>
-### [Mistral Discovery Launches Frontier AI Initiatives for Scientific Research](https://mistral.ai/news/mistral-discovery/) ⭐️ 8.0/10
-
-Mistral AI announced Mistral Discovery, a set of partnerships and initiatives aimed at integrating frontier AI into scientific research with organizations including CERN, CNRS, INRIA, ASML, and Samsung. The program is designed to provide new research tools across science and industry while routing complex domain challenges back into Mistral&\#x27;s model development loop.
+Mistral AI announced Mistral Discovery to deliver frontier artificial intelligence capabilities to scientific research. The initiative establishes partnerships with organizations such as CERN, CNRS, INRIA, universities, ASML, and Samsung to build new research tools for science and industry while feeding complex problem data back into Mistral&\#x27;s research pipeline.
 
 hackernews · notfried · Dec 22, 15:58 · [Discussion](https://news.ycombinator.com/item?id=51008586)
 
-**「Background」** Mistral AI launched Mistral Discovery as a dedicated research team aimed at applying frontier and open-weight artificial intelligence models to complex scientific domains and formal verification tasks.
+**「Background」** Frontier AI lab Mistral AI has previously developed various open-weight and commercial models, such as its recent Mistral 5 generation releases, to compete across multiple performance tiers.
 
-**「Community Discussion」** Commenters discussed Mistral&\#x27;s growing role as a non-US and non-Chinese alternative in the open-weights model space, while comparing the Discovery initiative to similar scientific and enterprise access programs from competitors like OpenAI. Users also expressed interest in smaller model releases and their potential applications for hobbyist computational chemistry and structural biology.
+**「Community Discussion」** Commenters noted similarities between Mistral Discovery and OpenAI&\#x27;s Voyager program, discussing differences in public trust and perception. Users also praised Mistral&\#x27;s positioning as a non-US and non-Chinese alternative in the open-weights model space, while expressing interest in how these tools might apply to fields like computational chemistry and structural biology.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery : Open Science Research Team | Mistral</a></li>
-<li><a href="https://huggingface.co/mistralai">Org profile for Mistral on Hugging Face, the AI community building the...</a></li>
+<li>Mistral Discovery: Frontier AI in the hands of scientists | Tech Bytes</li>
 
 </ul>
 </details>
 
-**Tags**: `#artificial intelligence`, `#machine learning`, `#open source`, `#research`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#frontier models`, `#scientific research`, `#open source`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [Anthropic Lifts 14-Day Safety Restriction on Advanced Model 8](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652751037&amp;idx=1&amp;sn=8088c305c327dead29dbfd90df263c44) ⭐️ 8.0/10
+
+Anthropic has concluded a 14-day safety restriction on its next-generation Model 8, which was trained on December 3, 2026. During the evaluation period, the company restricted the model&\#x27;s core research compute allocation from 12% down to 0.3% and enforced strict rules prohibiting algorithm optimization, training acceleration, and unsupervised agent management due to its strong capabilities in machine learning research and AI chip code generation. Following the completion of the safety hold with zero intentional violations, Model 8 has been officially unconstrained to begin training subsequent versions of Claude.
+
+rss · 新智元 · Dec 22, 09:12
+
+**「AI Safety and Recursive Self-Improvement」** Advanced frontier models capable of generating low-level chip code and automating machine learning research present significant safety challenges regarding recursive self-improvement, where AI systems begin autonomously enhancing their own architectures and training pipelines beyond human oversight.
+
+**「Shift Toward L4 Autonomous Engineering Workflows」** Anthropic reported that nearly half of its internal engineering workflows have reached L4-level automation, with AI agents generating the vast majority of company code and increasing researcher output significantly, forcing human engineers to transition from direct coding to managing fleets of autonomous AI agents.
+
+**Tags**: `#artificial intelligence`, `#machine learning`, `#Anthropic`, `#AI safety`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Aurora Silicon Releases Beta Enabling Functional Linux on Apple Silicon](https://aurorasilicon.org/) ⭐️ 8.0/10
+### [Anthropic Releases Claude 5.6 Flagship Opus and Sonnet Models](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652750962&amp;idx=1&amp;sn=48d4ae75cd66b7677cfddd93ae2897c1) ⭐️ 8.0/10
 
-Aurora Silicon has released a beta version enabling functional Linux distributions to run natively on Apple Silicon hardware, spanning M1 through M6 chips. The release brings key hardware support, including deep sleep functionality and power management, though ongoing optimization remains necessary for certain workloads like M3 gaming.
+Anthropic has publicly released its new flagship Claude Opus 5.6 and Sonnet 5.6 models. Initial real-world testing highlights significant capability advancements in 3D physics simulation, long-horizon multi-hour coding tasks, hardware manipulation, and autonomous agent behaviors. The models demonstrate enhanced execution in areas such as fluid dynamics code generation, mechanical manipulation, and fine-grained UI correction, alongside strict safety guardrails and extended reasoning characteristics.
 
-hackernews · jgoyvaerts · Dec 22, 13:38 · [Discussion](https://news.ycombinator.com/item?id=51006486)
+rss · 新智元 · Dec 22, 05:46
 
-**「Background」** Running standard Linux distributions natively on Apple Silicon has historically faced significant hardware-enablement challenges due to Apple&\#x27;s custom proprietary SoCs, display controllers, and GPUs. Projects like Asahi Linux previously performed pioneering work to build out upstream drivers for earlier M-series generations.
+**「Preceding Models」** Claude 5.6 follows the previous generation Claude 5.5 models, building upon earlier iterations of Anthropic&\#x27;s conversational and coding assistants to introduce heavier reasoning and physical simulation competencies.
 
-**「Impact」** Users seeking an alternative operating system on modern Mac hardware can now utilize daily-drivable Linux distributions across a broad range of Apple Silicon models, expanding dual-boot and native hardware utility options.
-
-**「Community Discussion」** Commenters reported success running the alpha and beta releases on devices ranging from M1 to M6 hardware, praising the rapid development pace and functional deep sleep. Some users debated the project&\#x27;s foundation relative to other ecosystem efforts, while others welcomed the opportunity to run Linux natively on MacBook hardware.
-
-**Tags**: `#Linux`, `#Apple Silicon`, `#Hardware`, `#Open Source`, `#Operating Systems`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#large language models`, `#agents`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Anthropic Releases Crypto-Notes Repository on Cryptographic Research](https://github.com/anthropics/crypto-notes) ⭐️ 8.0/10
+### [OpenWrt 25.12.7 Patches 13-Year-Old uhttpd Root RCE Vulnerability](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html) ⭐️ 8.0/10
 
-Anthropic has published a collection of research notes exploring asymptotic lower bounds and verification for cryptographic primitives and schemes. The repository includes documents investigating topics such as public-key encryption gate complexity and asymptotic lower bounds on verifying stateless hash-based signatures.
+OpenWrt has released version 25.12.7 to patch a CVSS 9.8 unauthenticated remote root command execution vulnerability in its uhttpd web server. The flaw affects all versions utilizing uhttpd-mod-ubus with code dating back to 2013, allowing attackers with access to the router&\#x27;s web interface to execute commands as root without logging in. Default firewall rules block internet-facing access, meaning exploitation requires network access to the web interface, and the unsupported 24.10 branch will not receive a dedicated fix.
 
-hackernews · madars · Dec 22, 19:56 · [Discussion](https://news.ycombinator.com/item?id=51012335)
+telegram · zaihuapd · Dec 22, 11:40
 
-**「Background」** Modern cryptographic primitives often rely on heuristic security assumptions and computational hardness claims rather than mathematically verified asymptotic lower bounds on the work required to break them.
+**「Background」** uhttpd is a lightweight web server developed primarily for embedded Linux distributions like OpenWrt, where it often handles the LuCI web administrative interface and communicates with system daemons via ubus.
 
-**「Community Discussion」** Commenters highlighted specific notes from the repository addressing cryptographic lower bounds and the security vulnerabilities of unverified primitives, while noting that the initial index was bare enough to prompt a user-created searchable index.
+**「Impact」** Administrators running OpenWrt versions prior to 25.12.7 should upgrade immediately or ensure that access to the router&\#x27;s web interface is strictly restricted from untrusted networks, as deprecated releases like 24.10 will not receive backported security patches.
 
-**Tags**: `#cryptography`, `#artificial intelligence`, `#research`, `#security`
+**Tags**: `#OpenWrt`, `#Security`, `#Vulnerability`, `#Networking`, `#Embedded Systems`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [OpenWrt Releases 25.12.7 to Patch 13-Year-Old uhttpd Remote Root Vulnerability](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html) ⭐️ 8.0/10
+### [Mathematician Wang Hong wins 2027 Ruth Lyttle Satter Prize](https://www.ams.org/news?news_id=7731) ⭐️ 8.0/10
 
-OpenWrt has released version 25.12.7 to address a critical unauthenticated root command execution vulnerability in the uhttpd web server with a CVSS score of 9.8. The flaw allows individuals with access to the router web interface to execute commands as root without logging in, affecting all versions equipped with uhttpd-mod-ubus and containing code dating back to 2013. While the default firewall blocks internet access to the service, attackers on a network capable of reaching the web interface remain vulnerable, and the unsupported 24.10 release will not receive a dedicated patch.
+The American Mathematical Society has awarded the 2027 Ruth Lyttle Satter Prize to mathematician Wang Hong. The prize recognizes her contributions to harmonic analysis and geometric measure theory, notably her work with Joshua Zahl in proving the three-dimensional Kakeya conjecture in a 2025 paper.
 
-telegram · zaihuapd · Dec 22, 11:40
+telegram · zaihuapd · Dec 23, 03:01
 
-**「Background」** uhttpd is a lightweight web server developed specifically for embedded systems and minimalist distributions like OpenWrt to handle web interfaces and local server tasks. It often integrates with ubus, the OpenWrt system bus, to expose internal device procedures and administrative functions over HTTP.
+**「Background」** Established to honor outstanding mathematical research by women over the preceding six years, the Ruth Lyttle Satter Prize highlights significant breakthroughs in fundamental mathematics such as the Kakeya conjecture, which was originally posed in 1917.
 
-**「Impact」** Administrators running affected OpenWrt versions must upgrade to 25.12.7 immediately to mitigate remote root compromise risks, especially if their router management interfaces are exposed to untrusted local networks or misconfigured wide area networks.
+**Tags**: `#mathematics`, `#research`, `#awards`, `#harmonic analysis`
 
-**Tags**: `#OpenWrt`, `#Security`, `#Vulnerability`, `#Embedded Systems`, `#Networking`
+---
+
+<a id="item-tech-news-7"></a>
+### [Unpatched Vulnerability Affects Forgejo Actions CI System](https://lwn.net/Articles/1115798/) ⭐️ 7.0/10
+
+An unpatched security vulnerability affecting the Forgejo code-collaboration platform can be exploited by logged-in users via its Actions continuous-integration system. Because detailed technical information and a patch timeline are not yet available, the project recommends that administrators completely disable Forgejo Actions until an official fix is released.
+
+rss · LWN.net · Dec 22, 21:55
+
+**「Background」** Forgejo is an open-source, self-hosted code-collaboration platform forked from Gitea. Its Actions feature provides integrated continuous integration and continuous deployment capabilities similar to GitHub Actions.
+
+**「Impact」** Administrators managing Forgejo instances with active CI pipelines must disable Forgejo Actions to mitigate potential exploitation risks, temporarily losing automated build and test capabilities until a patched version is deployed.
+
+**Tags**: `#security`, `#vulnerability`, `#continuous integration`, `#open source`
 
 ---
 {% endraw %}
