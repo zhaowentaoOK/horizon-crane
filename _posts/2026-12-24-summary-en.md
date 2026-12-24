@@ -6,145 +6,185 @@ lang: en
 ---
 
 {% raw %}
-> From 59 items, 8 important content pieces were selected
+> From 62 items, 11 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Beating Optimized CUDA with Ordinary Rust and Portable SIMD](#item-tech-news-1) ⭐️ 8.0/10
-2. [OpenAI Proposes Federal Agency to Cap Frontier AI Intelligence Levels](#item-tech-news-2) ⭐️ 8.0/10
-3. [Zhipu Open-Sources GLM-5.4 Flagship Model with Loop Transformer Architecture](#item-tech-news-3) ⭐️ 8.0/10
-4. [Apple Issues Security Updates for iOS and macOS to Patch Traffic Interception Vulnerability](#item-tech-news-4) ⭐️ 8.0/10
-5. [Reverse-engineering a 1980s music-playing greeting card chip](#item-tech-news-5) ⭐️ 7.0/10
-6. [Paged Out Issue \#10 Released](#item-tech-news-6) ⭐️ 7.0/10
-7. [US Congress Passes Sweeping Export Controls and Remote-Access Restrictions on Advanced Semiconductors](#item-tech-news-7) ⭐️ 7.0/10
-
-**Financial News**
-1. [China Proposes Broader Definition for Virtual Currency Mining Regulation](#item-finance-news-1) ⭐️ 8.0/10
+1. [Beating optimized CUDA with ordinary Rust](#item-tech-news-1) ⭐️ 8.0/10
+2. [Paged Out Issue \#10 Released With Technical Articles](#item-tech-news-2) ⭐️ 8.0/10
+3. [Anthropic&\#x27;s Claude Code Team Shifts to Near 100% AI-Generated Code](#item-tech-news-3) ⭐️ 8.0/10
+4. [OpenAI Proposes Federal Agency to Cap Frontier AI Intelligence](#item-tech-news-4) ⭐️ 8.0/10
+5. [Zhipu Open-Sources GLM-5.4 Flagship Model with Loop Transformer Architecture](#item-tech-news-5) ⭐️ 8.0/10
+6. [Apple Patches iOS and macOS Certificate Validation Vulnerability](#item-tech-news-6) ⭐️ 8.0/10
+7. [Fireworks AI: DeepSeek V4.1 Flash Matches GPT-6.3 Astra Programming Scores at 1/44th the Cost](#item-tech-news-7) ⭐️ 8.0/10
+8. [US Congress Passes Sweeping Export Control and Remote Access Legislation in S. 6088](#item-tech-news-8) ⭐️ 7.0/10
+9. [LWN.net Weekly Edition for December 24, 2026](#item-tech-news-9) ⭐️ 7.0/10
+10. [LWN Publishes Its 2026 Annual Retrospective](#item-tech-news-10) ⭐️ 7.0/10
+11. [Reflecting on 25 Years of Python Iterators and Iterables](#item-tech-news-11) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Beating Optimized CUDA with Ordinary Rust and Portable SIMD](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) ⭐️ 8.0/10
+### [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) ⭐️ 8.0/10
 
-A technical analysis demonstrates that ordinary Rust code utilizing portable SIMD features can outperform optimized CUDA implementations on certain workloads by treating CPU vector units similarly to GPU warps. The Rust implementation relies on the nightly-only \#\!\[feature\(portable\_simd\)\] capability. A ported C++26 version using standard std::simd achieved comparable execution times and verified checksum results.
+An exploration demonstrates that high-performance computing results can be achieved by writing ordinary Rust code that treats GPU warps as CPU vector units rather than using traditional CUDA models. Commenters noted that viewing a GPU warp as a CPU vector unit makes programming models significantly more intuitive than treating individual threads as SIMT lanes. However, community members also reported that automated optimization tools and standard C++26 implementations could achieve comparable benchmark performance.
 
 hackernews · solaarphunk · Dec 23, 16:29 · [Discussion](https://news.ycombinator.com/item?id=51025260)
 
-**「Background」** Vector units in modern CPUs and warps in graphics processing units share architectural similarities for data-parallel execution. Programming models like CUDA typically abstract this using a single-instruction, multiple-threads paradigm, whereas portable SIMD approaches target CPU vector registers directly.
+**「Background」** CUDA has long relied on a Single Instruction, Multiple Threads \(SIMT\) programming model where individual threads act as execution lanes. In contrast, modern CPU and accelerator architectures frequently employ explicit vector units and SIMD operations to process multiple data elements in parallel.
 
-**「Impact」** Developers evaluating high-performance parallel workloads can consider portable SIMD abstractions in Rust or C++26 as viable alternatives to GPU-specific CUDA code, provided they can accommodate nightly toolchains for Rust or standard library support for C++26.
+**「Impact」** Developers experimenting with portable vectorization in Rust currently rely on nightly-only features like \`\#\!\[feature\(portable\_simd\)\]\`, whereas standard alternatives such as C++26 \`std::simd\` provide standardized SIMD capabilities.
 
-**「Community Discussion」** Commenters noted that mapping GPU warp concepts to CPU vector units clarifies parallel programming models. A community member successfully ported the logic to C++26 using std::simd, achieving performance comparable to the Rust version while avoiding Rust&\#x27;s nightly-only feature requirements.
+**「Community Discussion」** Commenters debated the underlying programming model, observing that treating a GPU warp as a CPU vector unit clarifies hardware behavior. Some contributors noted that baseline CUDA benchmarks could be improved using optimization tools, and that porting the logic to C++26 \`std::simd\` yielded similar execution speeds.
 
-**Tags**: `#Rust`, `#CUDA`, `#SIMD`, `#Performance Engineering`, `#Hardware`
+**Tags**: `#Rust`, `#CUDA`, `#High-Performance Computing`, `#Hardware Architecture`, `#SIMD`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [OpenAI Proposes Federal Agency to Cap Frontier AI Intelligence Levels](https://aihot.news/daily/2026-12-24) ⭐️ 8.0/10
+### [Paged Out Issue \#10 Released With Technical Articles](https://pagedout.institute/download/PagedOut_010.pdf) ⭐️ 8.0/10
 
-Sam Altman and OpenAI proposed establishing a dedicated federal agency to regulate frontier AI models by imposing intelligence caps tied to human capability levels. The proposed framework would allow these caps to scale upward as human capabilities grow while auditing development processes and data center security. Additionally, the proposal requires labs to submit safety cases before breaking through capability limits, and OpenAI stated it has already slowed its own capability growth while favoring a national framework over state-level legislation.
+The tenth issue of the technical zine Paged Out has been released as a free downloadable PDF. It provides a collection of concise, highly technical one-page articles covering various computing, security, and software engineering topics.
 
-rss · AIHOT 日报 · Dec 24, 00:00
+hackernews · todsacerdoti · Dec 23, 20:57 · [Discussion](https://news.ycombinator.com/item?id=51028780)
 
-**「Background on AI Governance」** As artificial intelligence capabilities advance rapidly toward human-equivalent and potentially superhuman thresholds, policymakers, civil society organizations, and AI labs have debated various regulatory frameworks to ensure safety and prevent unmitigated risks.
+**「Background」** Paged Out is a periodic open-access zine focused on short, dense, and technically rigorous pieces about low-level programming, computer systems, and security concepts.
 
-**「Regulatory and Development Impact」** If adopted, this proposal would establish standardized federal oversight for leading AI labs, shifting compliance from fragmented state regulations to a centralized national standard that directly constrains the release pace of frontier models.
+**「Community Discussion」** Readers praised the dense educational value of the new issue, highlighting specific pieces such as an article on Windows namespaces and another on a broken pseudorandom number generator in the Sega Genesis version of Monopoly. Commenters also inquired about purchasing the print version through Lulu.
 
-**Tags**: `#artificial intelligence`, `#ai governance`, `#machine learning`, `#industry news`, `#open source`
+**Tags**: `#software engineering`, `#computer systems`, `#security`, `#open source`, `#magazines`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Zhipu Open-Sources GLM-5.4 Flagship Model with Loop Transformer Architecture](http://z.ai/) ⭐️ 8.0/10
+### [Anthropic&\#x27;s Claude Code Team Shifts to Near 100% AI-Generated Code](https://simonwillison.net/2026/Dec/23/boris-cherny/) ⭐️ 8.0/10
 
-Zhipu has open-sourced its flagship GLM-5.4 model on Hugging Face, introducing the new Loop Transformer architecture. The model is positioned as a code-centric foundation for generalized programming, with official claims matching the intelligence of 2 to 3 trillion parameter models. Local deployment is supported across SGLang, vLLM, TokenSpeed, and Transformers alongside Z.ai platform API access, while Hugging Face Jobs enables fine-tuning, batch inference, benchmarking, and 4-bit quantization.
+Anthropic&\#x27;s Claude Code team transitioned from low single-digit percentages of AI-generated merged code at its February 2025 launch to nearly 100% fifteen months later. Team lead Boris Cherny reported writing no code by hand for over a year and noted that traditional long-term roadmaps have been abandoned in favor of short-term process iteration.
 
-telegram · zaihuapd · Dec 23, 14:53
+rss · Simon Willison · Dec 23, 10:29
 
-**「Background」** Zhipu&\#x27;s GLM series comprises large language models developed by the Beijing-based artificial intelligence company to advance Chinese and multilingual capabilities across conversational and reasoning tasks. Open-sourcing flagship models allows researchers and developers to host, adapt, and run evaluations locally on specialized inference engines.
+**「Background」** Traditional software engineering relies on human developers writing code manually and planning multi-month feature roadmaps. Coding assistants have evolved from syntax completion tools into autonomous agents capable of generating entire codebases.
 
-**「Impact」** Developers and organizations looking to deploy high-capacity models locally can now integrate GLM-5.4 using standard inference frameworks like vLLM and SGLang, or utilize Hugging Face Jobs for custom fine-tuning and quantization workflows.
+**「Impact」** Engineering teams adopting similar generative AI workflows must transition from long-term feature planning to continuous process refinement and real-time capability assessment.
 
-**Tags**: `#artificial intelligence`, `#open source`, `#machine learning`, `#software engineering`, `#large language models`
+**Tags**: `#artificial intelligence`, `#software engineering`, `#coding assistants`, `#productivity`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Apple Issues Security Updates for iOS and macOS to Patch Traffic Interception Vulnerability](https://support.apple.com/en-mide/150287) ⭐️ 8.0/10
+### [OpenAI Proposes Federal Agency to Cap Frontier AI Intelligence](https://aihot.news/daily/2026-12-24) ⭐️ 8.0/10
 
-Apple released system updates on December 21 to fix CVE-2026-114015, a certificate validation vulnerability affecting iOS and macOS versions prior to 27.3.1. The flaw allowed an attacker in a privileged network position to intercept network traffic and perform man-in-the-middle attacks. Following the disclosure, tool integration efforts emerged on GitHub, prompting recommendations for users of affected versions to update immediately.
+Represented by Sam Altman, OpenAI proposed establishing a dedicated federal agency to place a dynamic intelligence cap on frontier AI models tied to human capabilities, with limits that would rise alongside human progress. The framework would inspect leading laboratories and data center security, require safety cases when models approach or exceed caps, and preempt fragmented state-level legislation with a national standard. OpenAI stated that it has already voluntarily slowed its own capability growth and advocates for a unified federal approach.
+
+rss · AIHOT 日报 · Dec 24, 00:00
+
+**「Background」** As frontier artificial intelligence models advance rapidly in reasoning and autonomous execution, industry leaders and policymakers have increasingly debated how to govern safety risks and prevent unconstrained capability scaling before alignment techniques are fully mature.
+
+**「Impact」** If adopted, this proposal would shift AI governance from voluntary lab commitments and fragmented state laws to mandatory federal oversight, forcing frontier developers to alter their scaling timelines and subject their development processes to external regulatory audits.
+
+**Tags**: `#artificial intelligence`, `#AI governance`, `#machine learning`, `#large language models`, `#industry news`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [Zhipu Open-Sources GLM-5.4 Flagship Model with Loop Transformer Architecture](http://z.ai/) ⭐️ 8.0/10
+
+On December 23, Zhipu released its GLM-5.4 flagship model on Hugging Face, introducing the new Loop Transformer architecture with performance officially claimed to match models of 2 to 3 trillion parameters. The model is positioned for generalized programming tasks using code as a foundation, and it supports local deployment via SGLang, vLLM, TokenSpeed, and Transformers alongside Z.ai platform API calls. Additionally, Hugging Face Jobs supports fine-tuning, batch inference, benchmarking, and the generation of 4-bit quantized versions.
+
+telegram · zaihuapd · Dec 23, 14:53
+
+**「Background」** Open-source large language models have increasingly adopted alternative architectures and specialized training foundations, such as code-centric pretraining, to improve reasoning and efficiency without scaling traditional parameter counts linearly.
+
+**「Impact」** Developers and organizations looking for advanced open models can deploy GLM-5.4 locally using established inference frameworks or fine-tune and benchmark it directly through Hugging Face Jobs.
+
+**Tags**: `#artificial intelligence`, `#machine learning`, `#open source`, `#large language models`, `#software engineering`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [Apple Patches iOS and macOS Certificate Validation Vulnerability](https://support.apple.com/en-mide/150287) ⭐️ 8.0/10
+
+Apple released system updates on December 21 to patch CVE-2026-114015, a certificate validation vulnerability affecting iOS and macOS versions prior to 27.3.1. The flaw could allow an attacker in a privileged network position to intercept network traffic via a man-in-the-middle attack. Following the disclosure, an open-source pull request for the mitmproxy tool emerged to incorporate support for exploiting or testing against the vulnerability.
 
 telegram · zaihuapd · Dec 23, 15:58
 
-**「Background」** Certificate validation vulnerabilities typically involve flaws in how an operating system or application verifies the authenticity of digital certificates during network connections. When exploited, such weaknesses allow malicious actors to impersonate trusted servers and bypass encryption safeguards.
+**「Background」** Certificate validation flaws typically allow malicious actors to bypass standard TLS verification checks, enabling them to impersonate trusted servers and intercept encrypted communications.
 
-**「Impact」** Users running iOS or macOS versions prior to 27.3.1 face active interception risks and should upgrade to the latest patched software versions to secure their network communications.
+**「Impact」** Users running versions prior to 27.3.1 on iOS and macOS should immediately update their operating systems to mitigate the risk of network traffic interception.
 
 **Tags**: `#iOS`, `#macOS`, `#Security`, `#Vulnerability`, `#Apple`
 
 ---
 
-<a id="item-tech-news-5"></a>
-### [Reverse-engineering a 1980s music-playing greeting card chip](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) ⭐️ 7.0/10
-
-A technical breakdown details the reverse-engineering process of a tiny 1980s integrated circuit recovered from a holiday greeting card. The analysis examines the hardware implementation and architectural constraints used to produce holiday tunes on low-cost silicon. The findings illuminate vintage circuit design techniques and the physical layout of simple audio-generation hardware.
-
-hackernews · hasheddan · Dec 23, 20:02 · [Discussion](https://news.ycombinator.com/item?id=51028154)
-
-**「Background」** Music greeting cards from the 1980s typically relied on dedicated, low-cost integrated circuits designed to synthesize simple melodies and drive a tiny piezoelectric speaker. These mass-produced chips often employed minimalist logic gates and ROM structures to keep silicon area and manufacturing costs to an absolute minimum.
-
-**「Community Discussion」** Commenters noted the surprising architectural complexity hidden inside such inexpensive vintage hardware, such as integrated shift registers and test connections. Participants also shared nostalgic anecdotes about repurposing these melody chips for electronic doorbells and modifying other household novelty devices.
-
-**Tags**: `#reverse-engineering`, `#hardware`, `#embedded systems`, `#history of computing`
-
----
-
-<a id="item-tech-news-6"></a>
-### [Paged Out Issue \#10 Released](https://pagedout.institute/download/PagedOut_010.pdf) ⭐️ 7.0/10
-
-Paged Out has released Issue \#10 as a free downloadable PDF featuring concise, high-density technical articles on computer science and engineering. The new issue includes topics such as Windows namespaces, command-line parsing idioms, and pseudo-random number generator flaws in retro console games.
-
-hackernews · todsacerdoti · Dec 23, 20:57 · [Discussion](https://news.ycombinator.com/item?id=51028780)
-
-**「Background」** Paged Out is a periodic, community-driven publication designed like a zine that presents complex systems, programming, and security concepts in a strict one-page article format.
-
-**「Community Discussion」** Readers praised the issue for its high technical density, highlighting specific articles on Windows path prefix quirks and Sega Genesis game logic as both educational and entertaining.
-
-**Tags**: `#software engineering`, `#computer systems`, `#zine`, `#programming`
-
----
-
 <a id="item-tech-news-7"></a>
-### [US Congress Passes Sweeping Export Controls and Remote-Access Restrictions on Advanced Semiconductors](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) ⭐️ 7.0/10
+### [Fireworks AI: DeepSeek V4.1 Flash Matches GPT-6.3 Astra Programming Scores at 1/44th the Cost](https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents) ⭐️ 8.0/10
 
-Congress passed S. 6088 on December 20-21, 2026, codifying strict remote-access controls, the Super RASA framework, and expanded penalties into statute while moving to cut off Southeast Asian GPU clouds from parts and support. The bill cleared the Senate by unanimous consent and passed the House 331-0, following Bureau of Industry and Security \(BIS\) regulatory actions in November and December targeting advanced semiconductors and entity list additions. Industry analysis warns that these aggressive supply restrictions risk severe geopolitical retaliation.
+On December 23, Fireworks AI published an evaluation showing that DeepSeek V4.1 Flash achieved an 80% score on the DeepSWE programming benchmark compared to 77.8% for GPT-6.3 Astra, a difference within statistical error. The evaluation recorded a cost per attempt of $0.16 for DeepSeek V4.1 Flash and $6.98 for GPT-6.3 Astra, though Astra still leads in consistency when restricted to tasks solved on every attempt. These costs cover inference only and exclude human review expenses.
+
+telegram · zaihuapd · Dec 24, 03:00
+
+**「Background」** AI evaluation benchmarks like DeepSWE are designed to measure the automated programming and software engineering capabilities of large language models. Comparing open-weights models to proprietary systems helps developers evaluate the shifting cost-to-performance tradeoffs in production environments.
+
+**「Impact」** Development teams building AI coding agents can achieve comparable programming performance to high-end proprietary models while significantly reducing inference expenditure.
+
+**Tags**: `#artificial intelligence`, `#machine learning`, `#benchmarking`, `#cost efficiency`, `#software engineering`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [US Congress Passes Sweeping Export Control and Remote Access Legislation in S. 6088](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) ⭐️ 7.0/10
+
+Following a late-night legislative scramble, Congress passed S. 6088 on December 20-21, 2026, which codifies remote-access controls into statute, gives the Bureau of Industry and Security \(BIS\) 60 days to issue final rules, quadruples ECRA penalties, and enacts AI OVERWATCH, the Chip Security Act, and the MATCH Act. The bill cleared the Senate by unanimous consent at around 4:15 AM ET on December 20 after an initial NDAA cloture failure, and passed the House 331-0 on December 21 before heading to President Trump for signature. This follows a flurry of November and December BIS actions, including an Interim Final Rule on remote access closing loopholes with a February 17, 2026 compliance deadline, multiple Entity List additions across Southeast Asia, and the passage of the Chip EQUIP Act barring CHIPS Act recipients from buying foreign adversary fab equipment.
 
 rss · Semianalysis · Dec 23, 14:03
 
-**「Preceding Regulations」** The legislation follows a series of Bureau of Industry and Security policy actions, including a November 19 interim final rule closing remote-access loopholes for advanced semiconductors with a February 17 compliance deadline, alongside multiple rounds of Entity List additions targeting entities across Southeast Asia.
+**「Recent Escalations in US-China Technology Controls」** The Bureau of Industry and Security \(BIS\) has progressively tightened export controls on advanced semiconductors, tools, and cloud resources to limit China&\#x27;s artificial intelligence capabilities. These administrative actions have increasingly drawn legislative intervention, culminating in bipartisan efforts to embed technology restrictions and enforcement mechanisms permanently into federal law.
 
-**Tags**: `#semiconductors`, `#export controls`, `#geopolitics`, `#hardware`, `#policy`
+**Tags**: `#semiconductors`, `#export controls`, `#hardware`, `#geopolitics`, `#ai systems`
 
 ---
 
-## Financial News
+<a id="item-tech-news-9"></a>
+### [LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) ⭐️ 7.0/10
 
-<a id="item-finance-news-1"></a>
-### [China Proposes Broader Definition for Virtual Currency Mining Regulation](https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcaxh4239217.shtml) ⭐️ 8.0/10
+The LWN.net Weekly Edition for December 24, 2026, features a retrospective of the year 2026, previews of the upcoming Git 3.0 release, discussions on FUSE mounts, and an analysis of Python&\#x27;s iterables and iterators. Additional software briefs cover security updates for Forgejo and OpenWrt, CVE timezones, Linux Mint 27, openSUSE governance, and new versions of curl, Darktable 5.8.0, Git 2.98.0, systemd v263, and X.Org 26.1.0.
 
-China&\#x27;s National Development and Reform Commission opened a public consultation from December 22, 2026, to January 21, 2027, on a proposed regulatory definition of virtual currency mining that includes equipment production, sales, and pool operations.
+rss · LWN.net · Dec 24, 02:04
 
-telegram · zaihuapd · Dec 23, 11:20
+**「Background」** LWN.net is a prominent independent news and tracking publication focusing on Linux and the broader open-source software ecosystem. Its weekly editions synthesize core kernel development, systems software releases, and significant community policy discussions.
 
-**「Background」** The proposed definition corresponds to terms in the official industrial structure adjustment catalog as part of ongoing government efforts to prevent and manage financial risks associated with cryptocurrencies.
+**「Impact」** Developers and system administrators tracking upcoming changes should review the previews for Git 3.0 alongside recent security advisories for Forgejo and OpenWrt to prepare systems for future compatibility and vulnerability remediation.
 
-**「Impact」** The proposed rules could directly affect hardware manufacturers, maintenance providers, and pool operators in the cryptocurrency sector by explicitly bringing their operations under regulatory restrictions.
+**Tags**: `#Linux`, `#Open Source`, `#Git`, `#Software Engineering`, `#Security`
 
-**Tags**: `#Cryptocurrency`, `#Regulation`, `#China Economy`, `#Public Policy`
+---
+
+<a id="item-tech-news-10"></a>
+### [LWN Publishes Its 2026 Annual Retrospective](https://lwn.net/Articles/1113188/) ⭐️ 7.0/10
+
+LWN has published its annual year-end review for 2026, revisiting the predictions made at the beginning of the year and reflecting on significant developments across the Linux and open-source ecosystem. The retrospective evaluates how accurate those earlier forecasts proved to be as the year draws to a close.
+
+rss · LWN.net · Dec 23, 17:30
+
+**「Background」** LWN regularly publishes year-in-review assessments and prognostications to track major technical and community shifts within the open-source software landscape.
+
+**Tags**: `#Linux`, `#Open Source`, `#Industry Analysis`
+
+---
+
+<a id="item-tech-news-11"></a>
+### [Reflecting on 25 Years of Python Iterators and Iterables](https://lwn.net/Articles/1115141/) ⭐️ 7.0/10
+
+An LWN.net article explores the 25-year history and impact of the iterator protocol in Python, which originally shipped with Python 2.2 in December 2001. The protocol underpins everyday language features like for loops, list comprehensions, and iterable unpacking while enabling built-in helpers such as enumerate\(\) and reversed\(\). Its successful integration allows developers to loop effectively without needing to understand the underlying mechanics, though its design still introduces unexpected tradeoffs for programmers today.
+
+rss · LWN.net · Dec 23, 14:38
+
+**「Background」** Python&\#x27;s iterator protocol was introduced in Python 2.2, establishing a standardized way for objects to be traversed sequentially without requiring them to be stored fully in memory.
+
+**Tags**: `#Python`, `#Programming Languages`, `#Software Engineering`, `#History`
 
 ---
 {% endraw %}
