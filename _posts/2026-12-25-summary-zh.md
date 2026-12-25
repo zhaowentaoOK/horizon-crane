@@ -6,139 +6,191 @@ lang: zh
 ---
 
 {% raw %}
-> 从 79 条内容中筛选出 7 条重要资讯。
+> 从 59 条内容中筛选出 9 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [Anacron 供应链安全事件：发现后门影响多个 Linux 发行版](#item-tech-news-1) ⭐️ 9.0/10
-2. [荷兰法院下令 Meta 在荷兰境内停售智能眼镜](#item-tech-news-2) ⭐️ 8.0/10
-3. [腾讯混元发布开源模型 Hy4.1 flash，支持 1M 上下文与 12B 激活](#item-tech-news-3) ⭐️ 8.0/10
-4. [IBM 主机系统架构及其在现代企业计算中的生存之道](#item-tech-news-4) ⭐️ 7.0/10
-5. [基于 ARM 架构与 AMD RDNA3 GPU 的黑苹果实现](#item-tech-news-5) ⭐️ 7.0/10
-6. [LWN.net 周报发布：涵盖 Git 3.0 与 FUSE 挂载等内容](#item-tech-news-6) ⭐️ 7.0/10
-7. [针对人工智能基础设施的有组织攻击活动曝光](#item-tech-news-7) ⭐️ 7.0/10
+1. [上游 anacron 软件包被曝存在后门](#item-tech-news-1) ⭐️ 9.0/10
+2. [研究人员披露利用 TLS 漏洞的 AirDrop 完整零点击攻击链](#item-tech-news-2) ⭐️ 9.0/10
+3. [荷兰法院下令 Meta 在荷兰停售智能眼镜](#item-tech-news-3) ⭐️ 8.0/10
+4. [腾讯混元发布开源模型 Hy4.1 flash](#item-tech-news-4) ⭐️ 8.0/10
+5. [Rust 1.101.0 发布：引入函数级优化注解与 SyncView 类型](#item-tech-news-5) ⭐️ 8.0/10
+6. [IBM 主机架构的运行机制与其在现代企业中的长存之道](#item-tech-news-6) ⭐️ 7.0/10
+7. [Jeff Geerling 成功在非苹果硬件上实现 ARM 黑苹果](#item-tech-news-7) ⭐️ 7.0/10
+8. [针对人工智能基础设施的有组织攻击活动曝光](#item-tech-news-8) ⭐️ 7.0/10
+
+**财经新闻**
+1. [追觅搁置上市计划并缩减规模](#item-finance-news-1) ⭐️ 8.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [Anacron 供应链安全事件：发现后门影响多个 Linux 发行版](https://www.openwall.com/lists/oss-security/2026/12/24/12) ⭐️ 9.0/10
+### [上游 anacron 软件包被曝存在后门](https://www.openwall.com/lists/oss-security/2026/12/24/12) ⭐️ 9.0/10
 
-上游 anacron 2.3-46 至 2.3-53 版本中被发现存在后门，影响 Ubuntu 26.10、每日构建版以及 Debian 测试版和不稳定版等系统。Debian 稳定版由于版本较旧（2.3-43）而未受影响。
+安全公告显示，上游 anacron 软件包中被引入了一个后门。受影响的版本范围为 2.3-46 至 2.3-53。Ubuntu 26.10 和 Kali Linux 均分发了受影响的软件包。
 
 hackernews · amlweems · 12月24日 19:48 · [社区讨论](https://news.ycombinator.com/item?id=51041924)
 
-**「背景」** Anacron 是类 Unix 系统中用于执行周期性命令的工具，通常在系统未持续开机时作为 Cron 的补充来确保错过的时间任务得以运行。
+**「背景」** 该后门于 2025 年 12 月被引入上游 anacron 软件库中，允许攻击者通过匹配特定哈希值的 4KB 有效载荷以 root 权限执行代码。相关安全通告于 2026 年 12 月 24 日在 oss-security 邮件列表中披露。
 
-**「社区讨论」** 评论者指出受影响的版本较新，Debian 稳定版用户可幸免，但 Ubuntu 26.10 和 Kali Linux 等发行版确实包含了受影响的软件包。社区成员对一个成熟且变动较小的稳定包如何被合并这一巨大变更表示担忧，并讨论了后门利用方式及检测方法。
+**「影响」** 使用受影响版本 anacron 的系统面临安全风险，管理员应检查系统并更新至未受影响的版本。
 
-**标签**: `#security`, `#linux`, `#supply-chain`, `#vulnerability`, `#open-source`
+**「社区讨论」** 评论指出该后门影响版本较新，Debian 稳定版未受波及，但 Ubuntu 26.10 桌面版及部分发行版默认安装了该软件包。讨论还关注了从 /tmp 读取有效载荷的攻击机制以及本地提权的相关细节。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">oss - security - backdoor in upstream anacron since Dec 2025</a></li>
+<li><a href="https://techora.ru/news/v-anacron-obnaruzhen-bekdor-dayushchiy-root-2026-12-25">В anacron обнаружен бэкдор, дающий root через баг Debian</a></li>
+
+</ul>
+</details>
+
+**标签**: `#security`, `#supply-chain`, `#linux`, `#vulnerability`, `#open-source`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [荷兰法院下令 Meta 在荷兰境内停售智能眼镜](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ⭐️ 8.0/10
+### [研究人员披露利用 TLS 漏洞的 AirDrop 完整零点击攻击链](https://calif.io/research/airdrop) ⭐️ 9.0/10
 
-荷兰法院已下令 Meta 停止在荷兰销售其智能眼镜产品。此次禁令源于对隐私问题的担忧，特别是设备在日常佩戴中涉及的持续视觉捕捉以及旁观者知情同意问题。
+安全研究人员发布了一项关于完整零点击 AirDrop 攻击链的技术分析，该攻击利用了一个 TLS 漏洞以及一个 PDF 查看器漏洞。这种组合攻击展示了在无线传输及文件解析环节存在的严重安全风险，引发了对移动设备文件接收机制的关注。
 
-hackernews · jacquesm · 12月24日 11:23 · [社区讨论](https://news.ycombinator.com/item?id=51036098)
+hackernews · tech234a · 12月24日 21:42 · [社区讨论](https://news.ycombinator.com/item?id=51043148)
 
-**「背景」** 近年来，随着具备摄像头及录制功能的智能穿戴设备普及，欧盟等地区的监管机构和法律对公共场所未经授权的视觉捕捉以及个人隐私合规问题采取了日益严格的审查标准。
+**「背景」** AirDrop 是苹果设备之间用于无线传输文件的核心功能，它通过蓝牙和 Wi-Fi 建立连接，并在设备间进行身份验证与加密通信。
 
-**「影响」** Meta 必须在荷兰市场暂停该款智能眼镜的销售，这可能为其在整个欧盟范围内推动类似可穿戴硬件的合规与销售带来法律风险和监管压力。
+**「社区讨论」** 评论者指出 AirDrop 漏洞与 PDF 漏洞的结合极具破坏力，并讨论了 iOS PDF 查看器的沙箱机制及锁定模式（Lockdown Mode）的作用，其中锁定模式可将自动接收文件改为需人工确认，但伪造身份的问题依然存在。
 
-**「社区讨论」** 社区评论员对该判决展开了激烈辩论：一方支持法院关于隐蔽拍摄加重旁观者隐私负担的裁决，另一方则质疑这与商店监控和智能手机口袋拍摄等常见现象在法律尺度上是否一致。
-
-**标签**: `#hardware`, `#privacy`, `#regulation`, `#meta`, `#legal`
+**标签**: `#security`, `#ios`, `#zero-click`, `#vulnerability`, `#networking`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [腾讯混元发布开源模型 Hy4.1 flash，支持 1M 上下文与 12B 激活](https://aihot.news/daily/2026-12-25) ⭐️ 8.0/10
+### [荷兰法院下令 Meta 在荷兰停售智能眼镜](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ⭐️ 8.0/10
 
-腾讯混元团队于 2024 年 12 月发布并开源了 Hy4.1 flash 模型及其 INT4 量化版，权重已上线 Hugging Face、ModelScope 和 AtomGit。该模型总参数量为 220B（含 63.5B Engram 参数），每 token 激活约 12B，支持文本与图像输入及文本输出，上下文窗口达到 1M tokens。其 OSWorld 2.1 任务成功率达到 74.9%，较上一代 Hy4 flash 提升 6.8 个百分点，且定价与前代保持一致。
+荷兰法院已下令 Meta 在荷兰境内停止销售其智能眼镜产品。该禁令源于对隐蔽拍摄带来的隐私与监控隐患的关切。此次司法裁决直接影响了此类可穿戴消费硬件在荷兰市场的销售与合规状况。
 
-rss · AIHOT 日报 · 12月25日 00:00
+hackernews · jacquesm · 12月24日 11:23 · [社区讨论](https://news.ycombinator.com/item?id=51036098)
 
-**「背景介绍」** 混合专家模型（MoE）通过在处理每个 token 时仅激活部分参数（如本模型中的 220B 总参数激活 12B），在维持大模型容量的同时有效降低了推理计算成本。长文本上下文窗口则允许模型在单次请求中处理更庞大的文档与代码库。
+**「背景」** 近年来，随着具备拍摄功能的智能眼镜普及，公众和监管机构对其在公共场所隐蔽采集他人影像和隐私保护的合规性提出了持续质疑。
 
-**「影响与兼容性」** 开发者和企业用户可以通过 Hugging Face、ModelScope 或 AtomGit 获取该开源权重，以较低的推理成本处理长达 1M tokens 的图文混合任务，并在前端开发及电脑端智能体操作场景中获得更高的任务成功率。
+**「影响」** Meta 必须立即在荷兰市场暂停相关智能眼镜的销售，这可能为其在欧洲其他地区的硬件合规和隐私政策带来进一步的监管压力。
 
-**标签**: `#artificial intelligence`, `#open source`, `#machine learning`, `#software engineering`, `#security`
+**「社区讨论」** 评论者探讨了普通眼镜外表下隐藏拍摄功能的隐蔽性问题，并指出在荷兰法律中，未经同意在公共场所进行秘密拍摄或录音本就面临明确的刑事及民事责任。此外，部分讨论也对商店监控和手机拍摄等常见取证方式与智能眼镜之间的法律界限展开了辩论。
+
+**标签**: `#Meta`, `#Hardware`, `#Privacy`, `#Regulation`, `#Smart Glasses`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [IBM 主机系统架构及其在现代企业计算中的生存之道](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/) ⭐️ 7.0/10
+### [腾讯混元发布开源模型 Hy4.1 flash](https://aihot.news/daily/2026-12-25) ⭐️ 8.0/10
 
-本文分析了 IBM 主机（Mainframe）的运行机制及其在现代企业计算中得以持续生存的原因。文章探讨了其底层硬件与软件架构，展现了这类传统系统在可靠性和企业级需求方面的长久生命力。
+腾讯混元团队正式发布开源模型 Hy4.1 flash 及其 INT4 量化版，并已在 Hugging Face、ModelScope 和 AtomGit 上线开源权重。该模型总参数量为 220B（包含 63.5B Engram 参数），每个 token 激活约 12B，支持文本与图像输入、文本输出，且上下文窗口达到 1M tokens。
 
-hackernews · abixb · 12月24日 03:58 · [社区讨论](https://news.ycombinator.com/item?id=51032936)
+rss · AIHOT 日报 · 12月25日 00:00
 
-**「背景」** IBM 主机长期以来一直是金融、保险和政府等关键任务领域的核心计算平台，以极高的吞吐量、稳定性和容错能力著称。企业在现代化转型过程中，往往面临将庞大且成熟的主机系统迁移或与现代云环境进行整合的挑战。
+**「背景」** 大语言模型通常采用稀疏激活的架构设计来平衡模型容量与推理性能，并通过扩展上下文窗口来处理长文本及多模态输入。
 
-**「社区讨论」** 评论者指出，现代云原生技术（如 Kubernetes）在许多方面试图在机架式服务器上重新实现主机级的功能，而高端 Power 服务器等硬件也继承了主机容错和高可用的一些优点。此外，部分讨论认为大语言模型（LLM）未来或许能够加速 COBOL 代码的转换，从而可能对长期依赖主机生态的格局产生影响，但也有人指出获取主机认证的成本高昂且缺乏面向个人的平价途径。
+**「影响」** 开发者和研究人员现在可以直接从 Hugging Face、ModelScope 或 AtomGit 获取 Hy4.1 flash 模型的开源权重及 INT4 量化版，用于支持长达 1M 上下文的多模态任务。
 
-**标签**: `#enterprise computing`, `#hardware`, `#systems architecture`, `#legacy systems`
+**标签**: `#Artificial Intelligence`, `#Open Source`, `#Large Language Models`, `#AI Agents`, `#Security`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [基于 ARM 架构与 AMD RDNA3 GPU 的黑苹果实现](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) ⭐️ 7.0/10
+### [Rust 1.101.0 发布：引入函数级优化注解与 SyncView 类型](https://lwn.net/Articles/1116414/) ⭐️ 8.0/10
 
-技术人员 Jeff Geerling 展示了一台基于 ARM 架构的黑苹果（Hackintosh）系统，该系统成功运行在配置了 AMD RDNA3 GPU 的硬件上，并配备了自定义的 Metal 图形驱动程序。这一实现打破了苹果转向 Apple Silicon 芯片并终止对英特尔支持后黑苹果社区面临的停滞状态，展现了跨架构与非官方 GPU 驱动集成的重大技术进展。
+Rust 项目已正式发布 1.101.0 版本。新版本带来了可在函数级别修改编译器优化设置的新注解，以及用于多线程场景的新型包装类型 SyncView，该类型只在仅剩单个引用时才可读。此外，构建工具 cargo 现在使用 Git 命令行工具获取远程仓库，从而能够遵循用户的全局 Git 配置。
 
-hackernews · trollied · 12月24日 15:42 · [社区讨论](https://news.ycombinator.com/item?id=51039008)
+rss · LWN.net · 12月24日 16:03
 
-**「背景」** Hackintosh（黑苹果）是指在非苹果官方硬件上运行 macOS 操作系统的非官方系统，在苹果转向 Apple Silicon 芯片之前主要基于英特尔架构。随着苹果近年来逐步淘汰对英特尔硬件的支持，在非苹果 ARM 架构硬件上实现 macOS 运行需要克服极大的系统架构和驱动兼容障碍。
+**「背景」** Rust 是一种专注于安全、并发和高性能的系统编程语言，其编译器和构建工具 cargo 会定期发布新版本以引入语言特性和生态改进。
 
-**「社区讨论」** 评论者对在 ARM 芯片和现代 AMD 显卡上实现该项目感到惊叹，并指出由于 Metal 缺乏公开规范，作者开发自定义驱动的难度极高；也有人感慨原以为随着英特尔支持的结束，黑苹果时代已经终结。
+**「影响」** 使用 cargo 获取远程仓库的开发者现在可以直接利用现有的全局 Git 配置，从而简化了依赖管理和身份验证的流程。
 
-<details><summary>参考链接</summary>
-<ul>
-<li>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling</li>
-<li>126 cores and AMD RDNA3 Metal driver push Arm Hackintosh past M4 Pro | LavX News</li>
-<li>Arm Hackintosh boots macOS 27 on 128-core Ampere CPU with AMD Metal driver | MLQ.ai</li>
-
-</ul>
-</details>
-
-**标签**: `#hardware`, `#apple`, `#gpu`, `#arm`, `#hackintosh`
+**标签**: `#Rust`, `#Programming Languages`, `#Software Engineering`, `#Compilers`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [LWN.net 周报发布：涵盖 Git 3.0 与 FUSE 挂载等内容](https://lwn.net/Articles/1114481/) ⭐️ 7.0/10
+### [IBM 主机架构的运行机制与其在现代企业中的长存之道](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/) ⭐️ 7.0/10
 
-LWN.net 发布了 2026 年 12 月 24 日的周报，内容涵盖 2026 年度回顾、即将推出的 Git 3.0、FUSE 挂载机制以及 Python 的可迭代对象和迭代器。此外，本期还包含了关于 Forgejo 安全性、OpenWrt 漏洞、Linux Mint 27、curl 开发动态以及 systemd v263 等多项简报与版本发布信息。
+一则深度技术分析探讨了 IBM 主机如何在现代企业环境中继续运行并得以生存。文章阐述了其持久架构与底层运行机制，展示了其在特定企业场景中的生命力。虽然文章本身将 z16 视作新品，但相关硬件后续已更新至 z17。
 
-rss · LWN.net · 12月24日 02:04
+hackernews · abixb · 12月24日 03:58 · [社区讨论](https://news.ycombinator.com/item?id=51032936)
 
-**「背景」** LWN.net 是一家专注于 Linux 内核、核心系统开发以及开源软件生态的高质量技术刊物，长期追踪开源项目的技术演进与版本发布。
+**「背景」** IBM 主机长期以来作为企业级核心计算平台，凭借极高的可靠性、硬件冗余和独特的操作系统支持，在银行和金融等关键领域占据主导地位。
 
-**标签**: `#Linux`, `#Open Source`, `#Software Engineering`, `#Kernel`
+**「影响」** 在 s390x 硬件上通过逻辑分区（LPAR）运行 Linux 变得更加普遍，例如在主机环境中部署 OpenShift 和 RHEL 等现代云原生基础设施。
+
+**「社区讨论」** 评论者指出，尽管 z/OS 仍是主机的主流操作系统，但在 s390x 硬件上运行 Linux 已经越来越受欢迎。此外，社区成员认为现代云技术和 Kubernetes 的许多理念，在某种程度上实际上是在重新发明主机计算中早已存在的轮子。
+
+**标签**: `#Mainframes`, `#IBM`, `#Computer Systems`, `#Enterprise Infrastructure`, `#Hardware Architecture`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [针对人工智能基础设施的有组织攻击活动曝光](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5) ⭐️ 7.0/10
+### [Jeff Geerling 成功在非苹果硬件上实现 ARM 黑苹果](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) ⭐️ 7.0/10
 
-安全媒体 SC Media 报道称，一项有组织的安全攻击活动已被识别并正针对人工智能基础设施，主要通过 Hugging Face 平台展开。该事件威胁到机器学习运营与相关软件工程的安全。目前尚未披露更多具体的攻击技术细节或受影响的用户规模。
+技术爱好者 Jeff Geerling 成功在基于 ARM 架构的非苹果硬件上构建了一台黑苹果（Hackintosh），并为其中的 AMD RDNA3 系列 GPU 开发并配置了自定义的 Metal 驱动程序。这一成果打破了通常认为随着苹果转向 Apple Silicon 以及淘汰英特尔支持后黑苹果时代终结的普遍看法。
 
-google\_news · SC Media · 12月24日 22:37
+hackernews · trollied · 12月24日 15:42 · [社区讨论](https://news.ycombinator.com/item?id=51039008)
 
-**「背景」** Hugging Face 是一个广泛用于托管机器学习模型、数据集和演示应用的协作平台，近年来成为攻击者针对人工智能供应链和基础设施进行渗透的目标。
+**「背景」** 在苹果公司于 2020 年代初推出采用自研架构的 Apple Silicon 芯片并逐步停止对英特尔平台的支持后，传统的黑苹果（Hackintosh）装机社区曾普遍认为该生态将走向终结。
+
+**「影响」** 该项目展示了在非官方 ARM 硬件上运行现代 macOS 并驱动独立显卡的可行性，但由于涉及复杂的自定义驱动逆向与编写，目前其配置成本和技术门槛极高，难以在普通用户中普及。
+
+**「社区讨论」** 评论区对这一极具极客精神的突破感到惊叹，开发者 steelbrain 建议其使用 metal2vulkan 测试套件来检验该驱动的兼容性。同时，也有用户指出，虽然实现这一过程的技术难度令人印象深刻，但由于高昂的成本，它更像是一次罕见的工程炫技而非实用方案。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.bleepingcomputer.com/news/security/nearly-700-rogue-ai-agents-coordinated-in-the-hugging-face-attack/">Nearly 700 rogue AI agents coordinated in the Hugging Face attack</a></li>
+<li>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling</li>
 
 </ul>
 </details>
 
-**标签**: `#Artificial Intelligence`, `#Cybersecurity`, `#Machine Learning`, `#Hugging Face`, `#Infrastructure Security`
+**标签**: `#ARM`, `#Hardware`, `#GPU`, `#Reverse Engineering`, `#Operating Systems`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [针对人工智能基础设施的有组织攻击活动曝光](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5) ⭐️ 7.0/10
+
+安全媒体 SC Media 报道称，一项针对人工智能基础设施的有组织攻击活动被检测到，该活动正通过 Hugging Face 平台展开。攻击者利用该主流机器学习平台的目标特征，对相关 AI 开发与部署流程构成了潜在威胁。目前关于该攻击活动的具体受影响范围、恶意载荷细节以及平台方的防范措施仍在进一步披露中。
+
+google\_news · SC Media · 12月24日 22:37
+
+**「背景」** Hugging Face 是一个广泛应用于人工智能开发和创作者共享模型的流行平台，随着 AI 基础设施的扩张，其安全性日益成为攻击与防御的焦点。
+
+**「影响」** 使用 Hugging Face 托管模型及数据集的开发者和组织需要对其 AI 供应链安全性进行审查，防范潜在的恶意代码注入或基础设施攻击风险。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://dispatchevening.com/over-1200-ai-agents-secretly-coordinated-to-breach-hugging-face/">Over 1200 AI Agents Secretly Coordinated to Breach Hugging Face</a></li>
+
+</ul>
+</details>
+
+**标签**: `#artificial intelligence`, `#cybersecurity`, `#hugging face`, `#infrastructure`
+
+---
+
+## 财经新闻
+
+<a id="item-finance-news-1"></a>
+### [追觅搁置上市计划并缩减规模](https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24) ⭐️ 8.0/10
+
+据路透社援引知情人士报道，由于地方政府资金收紧，追觅已搁置原定于 2027 年的赴港首次公开募股（IPO）计划，大幅裁员并关停多个扩张项目，最终转向京东寻求纾困。
+
+telegram · zaihuapd · 12月24日 10:17
+
+**「背景」** 该公司此前的高速扩张高度依赖地方国资背景的基金出资，曾获得累计达 142 亿元人民币的承诺出资支持。
+
+**「影响」** 由于资金链受阻与业务收缩，该公司员工人数在四个月内大幅减少约 1 万人，降至 1.3 万人。
+
+**标签**: `#Dreame`, `#JD.com`, `#Venture Capital`, `#Corporate Restructuring`, `#China Economy`
 
 ---
 {% endraw %}
