@@ -6,143 +6,161 @@ lang: zh
 ---
 
 {% raw %}
-> 从 59 条内容中筛选出 7 条重要资讯。
+> 从 58 条内容中筛选出 9 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [NIST 更新密码算法过渡指南与时间表](#item-tech-news-1) ⭐️ 8.0/10
-2. [Ladybird 浏览器引擎推出 Windows 阿尔法版](#item-tech-news-2) ⭐️ 8.0/10
-3. [美国政府发布后量子密码学过渡联合声明](#item-tech-news-3) ⭐️ 8.0/10
-4. [阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型](#item-tech-news-4) ⭐️ 8.0/10
-5. [汽车 L2 辅助驾驶首个强制性国标发布，2027 年起实施](#item-tech-news-5) ⭐️ 8.0/10
+1. [美国 NIST 更新密码学过渡指南并设定后量子迁移期限](#item-tech-news-1) ⭐️ 8.0/10
+2. [Ladybird 浏览器发布 Windows 阿尔法版本](#item-tech-news-2) ⭐️ 8.0/10
+3. [阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型](#item-tech-news-3) ⭐️ 8.0/10
+4. [我国发布汽车 L2 辅助驾驶首个强制性国标，2027 年起实施](#item-tech-news-4) ⭐️ 8.0/10
+5. [大语言模型工作原理的直观可视化指南](#item-tech-news-5) ⭐️ 7.0/10
+6. [Paperless-ngx 开源文档管理系统评测](#item-tech-news-6) ⭐️ 7.0/10
 
 **财经新闻**
-1. [美联储会议纪要显示未来或将进一步加息](#item-finance-news-1) ⭐️ 9.0/10
-2. [市场监管总局发布外卖补贴十条规范](#item-finance-news-2) ⭐️ 8.0/10
+1. [美联储会议纪要显示官员预计将继续加息](#item-finance-news-1) ⭐️ 9.0/10
+2. [市场监管总局发布外卖补贴规范十条](#item-finance-news-2) ⭐️ 8.0/10
+3. [三星据报向苹果提出移动内存涨价](#item-finance-news-3) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [NIST 更新密码算法过渡指南与时间表](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
+### [美国 NIST 更新密码学过渡指南并设定后量子迁移期限](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
 
-美国国家标准与技术研究院（NIST）更新了密码算法过渡指南与时间表，设定了更为激进的完全转向后量子密码学的时间节点。根据更新后的规划，RSA 以及 P-384 及更大曲线的椭圆曲线密码学计划于 2028 年 12 月 31 日之后废止。
+美国国家安全局等五家机构发布联合声明，呼吁加速向后量子密码迁移。NIST 同日更新指南，宣布小于 384 位的椭圆曲线算法现已弃用，并将于 2027 年 12 月 31 日后正式禁用。此外，指南指出 RSA 等算法将在 2028 年底后弃用，并计划在 2032 年底后全面禁用。
 
 hackernews · jacobedawson · 12月30日 22:47 · [社区讨论](https://news.ycombinator.com/item?id=51125724)
 
-**「背景」** 美国国家标准与技术研究院（NIST）长期推进后量子密码学标准化的规划与竞赛，旨在制定能够抵御量子计算机攻击的新密码标准。
+**「背景」** 随着量子计算的潜在威胁日益逼近，传统非对称密码算法（如 RSA 和传统椭圆曲线算法）在未来可能被量子计算机破解。NIST 与相关安全机构正在持续推进全球密码体系向抗量子攻击的后量子密码（PQC）标准过渡。
 
-**「社区讨论」** 评论者对过渡时间表的激进程度及其实际可行性展开了讨论。有人认为这些较为紧迫的时间安排是为了应对后量子威胁的必要举措，也有人质疑在当前快速发展的技术环境下设定数年后的长周期计划是否切合实际。
+**「影响」** 依赖传统加密算法的组织和开发者必须评估其现有系统，并在 2027 年和 2032 年等关键截止日期前完成向后量子密码及更大曲线的迁移，以维持符合规范的安全性。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization">NIST Post - Quantum Cryptography Standardization - Wikipedia</a></li>
+**「社区讨论」** 评论区讨论了新指南中较为激进的时间表，部分用户认为两年后的禁用期限在快速发展的技术环境下具有挑战性，另有用户指出该页面的 JSON 接口可作为追踪加密标准变化的实用监控工具。
 
-</ul>
-</details>
-
-**标签**: `#cryptography`, `#security`, `#post-quantum`, `#nist`, `#compliance`
+**标签**: `#cryptography`, `#security`, `#post-quantum`, `#nist`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Ladybird 浏览器引擎推出 Windows 阿尔法版](https://ladybird.org/posts/windows-alpha/) ⭐️ 8.0/10
+### [Ladybird 浏览器发布 Windows 阿尔法版本](https://ladybird.org/posts/windows-alpha/) ⭐️ 8.0/10
 
-独立网页浏览器引擎 Ladybird 推出了 Windows 平台的 alpha 版本。该引擎完全从零构建，不依赖现有的主流浏览器内核。此次发布的 alpha 版本标志着该独立项目在跨平台支持方面取得了重要进展。
+独立浏览器和引擎项目 Ladybird 推出了 Windows 的 alpha 版本。该项目是一个不基于 Chromium 或 WebKit 的全新独立浏览器引擎，此次发布标志着其跨平台支持的重要进展。
 
 hackernews · frabjoused · 12月30日 16:50 · [社区讨论](https://news.ycombinator.com/item?id=51120999)
 
-**「背景」** Ladybird 最初作为 SerenityOS 操作系统的配套浏览器开发，随后独立为一个跨平台的通用网页浏览器项目。该项目致力于打造一个完全独立于 Blink、WebKit 和 Gecko 之外的新浏览器引擎。
+**「背景」** Ladybird 最初是从 SerenityOS 操作系统中分离出来的一个小型 HTML 实验项目，随后发展成为一个致力于摆脱对现有主流浏览器引擎垄断依赖的独立跨平台浏览器项目。
 
-**「社区讨论」** 社区用户对 Ladybird 的内存管理、启动速度以及其作为独立引擎的潜力进行了测试与讨论。有评论指出其内存释放迅速，也有用户关注扩展程序支持以及底层依赖库的管理方式。
+**「影响」** Windows 用户和开发者现在可以测试并使用这一全新的独立浏览器引擎，从而有助于为 Web 生态提供更多样化的引擎选择并协助发现潜在的兼容性问题。
 
-**标签**: `#browsers`, `#windows`, `#open source`, `#software engineering`
+**「社区讨论」** 社区评论对该项目从零构建的独立性表示赞赏，并测试了其内存占用表现，同时有开发者指出它未来在嵌入式渲染等领域可能具备良好应用前景。
+
+**标签**: `#browsers`, `#windows`, `#open source`, `#engine`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [美国政府发布后量子密码学过渡联合声明](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) ⭐️ 8.0/10
+### [阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型](https://aihot.news/daily/2026-12-31) ⭐️ 8.0/10
 
-美国政府发布了关于后量子密码学过渡的后续联合声明，提高了迁移紧迫性并提供了更具体的算法指导。新声明明确了针对特定密码算法分类的具体要求，填补了此前部分行业猜测的空白。官方指导意见的更新直接影响软件工程、安全合规以及整体的密码迁移规划。
+阿里巴巴 Qwen 团队正式发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图以及多轮编辑功能。该模型在生成速度、指令遵循和细节保留上相较前代有所提升，在演示中最高可支持 500 次换装编辑并维持像素级一致。此外，它单次请求最多支持 10 张参考图，能够原生生成带 alpha 通道的 RGBA 透明图像，并支持原生渲染数十种语言的文字以适应不同排版设计。
 
-hackernews · ledoge · 12月30日 22:10 · [社区讨论](https://news.ycombinator.com/item?id=51125217)
+rss · AIHOT 日报 · 12月31日 00:00
 
-**「背景」** 在此次联合声明发布之前，美国政府曾于 2026 年 6 月发布行政令，旨在加速推动国家向抗量子密码准备状态过渡。
+**「背景」** 大语言模型与多模态视觉技术近年来在图像生成和多轮连续编辑领域持续演进，如何降低长链路修改中的画质崩塌并增强文字渲染能力一直是前沿研究的方向。
 
-**「社区讨论」** 评论者指出，与以往的公告相比，该声明包含了更具体的算法指导，官方确认具有很高的实用价值。部分用户则讨论了这是否暗示相关漏洞正被积极利用，并对加密货币及相关合规标准（如 NIST 800-171 和 CMMC 2.0）受到的潜在影响表示关注。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">Joint Statement on Recent Advances in Cryptographic and ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Post-Quantum Cryptography`, `#Security`, `#Cryptography`, `#Government Policy`, `#Cybersecurity`
+**标签**: `#Artificial Intelligence`, `#Machine Learning`, `#Computer Vision`, `#Open Source`, `#AI Models`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型](https://aihot.news/daily/2026-12-31) ⭐️ 8.0/10
+### [我国发布汽车 L2 辅助驾驶首个强制性国标，2027 年起实施](https://www.cs.com.cn/ssgs/cj2020/2026/12/30/detail_2026123010062992.html) ⭐️ 8.0/10
 
-阿里巴巴 Qwen 团队于 12 月 30 日发布了 Qwen-Image-3.5 图像生成与编辑模型，支持文生图、图生图和多轮编辑。官方称该模型在经历上百轮编辑后仍能保持像素级一致性，单次请求最多支持 10 张参考图，并可原生输出带 alpha 通道的 RGBA 透明图像及数十种语言的文字排版。其定价为输入每张 0.008 美元（1K 与 2K 同价），输出 1K 每张 0.012 美元、2K 每张 0.024 美元。
+市场监管总局于 2026 年 12 月 30 日宣布，《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准将于 2027 年 1 月 1 日起正式实施。这是我国 L2 级组合驾驶辅助的首个强制性国标，根据功能将系统划分为基础单车道、基础多车道、领航驾驶辅助三类。标准对驾驶员状态检测与人机交互作出了明确规定，将试验场景扩展至施工区域识别、环岛通行等国内典型道路，并明确了数据记录与责任边界要求。
 
-rss · AIHOT 日报 · 12月31日 00:00
+telegram · zaihuapd · 12月30日 13:38
 
-**「背景介绍」** 图像生成与多轮编辑模型需要解决在连续修改过程中细节丢失和风格漂移的问题，同时在多图参考与透明通道生成上也对模型的多模态指令遵循能力提出了更高要求。
+**「背景」** 此前，我国 L2 级组合驾驶辅助系统主要依赖行业标准或企业标准，缺乏统一且具备法律强制力的国家级安全技术规范。随着自动驾驶及辅助驾驶技术的大规模普及，市场对明确责任边界、规范人机交互以及统一测试场景的安全标准的需求日益迫切。
 
-**「影响与兼容性」** 开发者和设计人员可以利用 Qwen-Image-3.5 的多轮编辑与原生 RGBA 输出能力进行更复杂的图像工作流创作，并根据按张计费的 API 价格进行成本评估。
+**「影响」** 汽车制造商和相关软件开发商必须在 2027 年 1 月 1 日前完成相关 L2 辅助驾驶系统的合规性调整，以满足新国标在安全要求、数据记录和典型场景测试上的硬性指标。
 
-**标签**: `#artificial intelligence`, `#image generation`, `#machine learning`, `#model release`, `#open source`
+**标签**: `#autonomous driving`, `#regulation`, `#automotive`, `#artificial intelligence`, `#safety standards`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [汽车 L2 辅助驾驶首个强制性国标发布，2027 年起实施](https://www.cs.com.cn/ssgs/cj2020/2026/12/30/detail_2026123010062992.html) ⭐️ 8.0/10
+### [大语言模型工作原理的直观可视化指南](https://www.jonathanlhuang.com/llms/) ⭐️ 7.0/10
 
-市场监管总局于 2026 年 12 月 30 日宣布，《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准将于 2027 年 1 月 1 日起正式实施。这是我国 L2 级组合驾驶辅助的首个强制性国标，标准将系统划分为基础单车道、基础多车道、领航驾驶辅助三类，并对驾驶员状态检测、人机交互、施工区域与环岛等典型道路场景响应及数据记录提出了明确要求。
+Jonathan Huang 发布了一份通过直观图形解释大语言模型（LLM）内部工作原理的在线视觉指南。该指南因其清晰的教育形式而受到技术社区的关注和好评。
 
-telegram · zaihuapd · 12月30日 13:38
+hackernews · jonathanhuang · 12月30日 16:38 · [社区讨论](https://news.ycombinator.com/item?id=51120884)
 
-**「背景」** 此前国内汽车 L2 级辅助驾驶系统主要依靠行业推荐标准或企业标准，缺乏统一的强制性安全技术门槛与责任界定规范。随着智能网联汽车的快速普及，出台国家标准以规范辅助驾驶功能分类、保障行车安全并明确人机责任边界已成为行业迫切需求。
+**「背景」** 理解大语言模型复杂的内部运作机制（如注意力机制与概率预测）通常需要抽象的数学和计算机科学背景，因此业界一直存在通过可视化手段降低其学习门槛的需求。
 
-**「影响」** 相关车企和供应链厂商必须在 2027 年 1 月 1 日前完成 L2 辅助驾驶系统的技术升级与合规整改，以满足新国标在驾驶员监测、场景识别及数据记录等方面的强制性合规要求。
+**「社区讨论」** 读者对该指南的视觉排版和教育形式给出了高度评价，但也有评论者认为其解释相对基础，并指出在推理模型和工具调用兴起的背景下，一些传统的提示词技巧可能已经发生变化。
 
-**标签**: `#autonomous driving`, `#regulatory standards`, `#automotive systems`, `#artificial intelligence`, `#safety`
+**标签**: `#artificial intelligence`, `#machine learning`, `#large language models`, `#education`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [Paperless-ngx 开源文档管理系统评测](https://lwn.net/Articles/1107829/) ⭐️ 7.0/10
+
+LWN 近期发文评测了开源文档管理系统 Paperless-ngx。该系统从早期项目 Paperless 和 Paperless-ng 演进而来，提供光学字符识别（OCR）、标签管理、全文检索以及基于事件更新的自动化工作流等核心功能，支持用户以极少的人工干预批量导入并管理扫描文档。
+
+rss · LWN.net · 12月30日 14:55
+
+**「背景」** LWN 上一次系统性探讨无纸化办公主题是在十年前，而 Paperless-ngx 作为近年来持续演进的开源解决方案，代表了当前文档数字化管理工具的技术水平。
+
+**标签**: `#open source`, `#software engineering`, `#document management`, `#automation`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [美联储会议纪要显示未来或将进一步加息](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) ⭐️ 9.0/10
+### [美联储会议纪要显示官员预计将继续加息](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) ⭐️ 9.0/10
 
-根据美联储公布的 12 月会议纪要，由于通胀持续且中性利率上升，官员们认为未来需要进一步加息，部分官员甚至对采取更大幅度的加息持开放态度。
+根据美联储公布的 12 月会议纪要，官员们预计未来需要进一步提高利率，若通货膨胀未能向 2%的目标靠拢，部分官员持开放更大加息力度的态度。
 
 rss · CNBC Finance · 12月30日 19:43
 
-**「背景介绍」** 在 12 月 8 日至 9 日的联邦公开市场委员会（FOMC）会议上，官员们一致投票决定将基准隔夜借款利率上调至 4%至 4.25%的目标区间，这是该行持续收紧货币政策的一部分。
+**「背景」** 在此次会议上，联邦公开市场委员会（负责制定美国利率和货币政策的机构）一致投票决定将联邦基金利率（即银行间隔夜拆借利率）上调至 4%-4.25%的目标区间。
 
-**「市场影响」** 利率预期升温导致金融市场出现波动，股票价格表现分化，同时美国国债收益率也在持续震荡。
+**「影响」** 面对持续收紧的货币政策预期，金融市场出现了波动，投资者在评估地缘政治风险与美联储利率政策走向的同时，导致股票市场表现分化、国债收益率起伏不定。
 
-**标签**: `#Federal Reserve`, `#Interest Rates`, `#Inflation`, `#Monetary Policy`, `#Economy`
+**标签**: `#Federal Reserve`, `#Interest Rates`, `#Inflation`, `#Monetary Policy`, `#FOMC Minutes`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [市场监管总局发布外卖补贴十条规范](https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=7818677859660477132&amp;amp;channelId=1215) ⭐️ 8.0/10
+### [市场监管总局发布外卖补贴规范十条](https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=7818677859660477132&amp;amp;channelId=1215) ⭐️ 8.0/10
 
-中国国家市场监督管理总局于 2026 年 12 月 30 日发布《外卖平台补贴行为规范十条》，规定外卖平台不得强制或变相强制商家参加补贴活动，且严禁要求商家和外卖骑手承担补贴成本。
+中国国家市场监督管理总局于 12 月 30 日发布《外卖平台补贴行为规范十条》，明确规定外卖平台不得强制或变相强制商家和骑手承担补贴成本。
 
 telegram · zaihuapd · 12月30日 12:53
 
-**「背景」** 此前外卖平台通过拼补贴、拼价格和控流量等手段加剧了非理性竞争，并损害了经营者、骑手及消费者的利益。
+**「背景」** 在此之前，部分外卖平台通过长期大额补贴和控制流量展开非理性竞争，损害了商家、骑手和消费者的利益。
 
-**「影响」** 该政策规范了餐饮外卖行业的竞争秩序，减轻了平台内商家和外卖骑手的财务负担。
+**「影响」** 这一规范有助于减轻外卖商家和骑手的成本负担，并遏制餐饮外卖行业的不正当竞争。
 
-**标签**: `#Regulation`, `#Food Delivery`, `#Antitrust`, `#Market Supervision`
+**标签**: `#Market Regulation`, `#Anti-Monopoly`, `#Food Delivery Industry`, `#Economic Policy`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [三星据报向苹果提出移动内存涨价](https://en.sedaily.com/article/20132686) ⭐️ 7.0/10
+
+据《首尔经济日报》报道，三星已向苹果提出将移动内存（DRAM）价格提高约 30%，预计 2027 年第一季度移动内存合约价环比最高上涨 21%。
+
+telegram · zaihuapd · 12月31日 00:47
+
+**「背景」** 由于半导体制造商将产能转向高带宽内存（HBM）与服务器内存，导致移动内存供应趋紧并推动价格上涨。
+
+**「影响」** 智能手机制造商和消费者将面临更高的移动设备内存采购成本。
+
+**标签**: `#Samsung`, `#Apple`, `#Semiconductors`, `#Memory Market`, `#Supply Chain`
 
 ---
 {% endraw %}
