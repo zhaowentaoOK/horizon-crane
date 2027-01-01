@@ -6,97 +6,126 @@ lang: zh
 ---
 
 {% raw %}
-> 从 52 条内容中筛选出 5 条重要资讯。
+> 从 60 条内容中筛选出 6 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [River 推出了 2.66 万亿参数的开源权重模型 River-1-Base](#item-tech-news-1) ⭐️ 9.0/10
-2. [Claude 桌面端通过伪装子域向第三方欺诈追踪器传输明文聊天标题](#item-tech-news-2) ⭐️ 9.0/10
-3. [ChatGPT 桌面端在关闭隐私设置时仍会上传本地代码](#item-tech-news-3) ⭐️ 8.0/10
-4. [ReconX 在逾 2000 个网站发现针对 iPhone 的零点击攻击工具](#item-tech-news-4) ⭐️ 8.0/10
-5. [Unkernel 将真实 Linux 内核编译为 WebAssembly 以实现高效沙箱](#item-tech-news-5) ⭐️ 7.0/10
+1. [River AI 发布 2.66 万亿参数开源权重模型 River-1-Base](#item-tech-news-1) ⭐️ 9.0/10
+2. [xAI 以测试版形式推出 Grok 5](#item-tech-news-2) ⭐️ 9.0/10
+3. [ReconX 在两千余个网站发现针对 iPhone 的 DarkSword 等攻击工具](#item-tech-news-3) ⭐️ 8.0/10
+4. [SpaceX Super Intelligence 发布 Grok 5，初创公司 River 推出 River-1-Base](#item-tech-news-4) ⭐️ 7.0/10
+
+**财经新闻**
+1. [美国签署法案禁止中国汽车销售至 2042 年](#item-finance-news-1) ⭐️ 9.0/10
+
+**科技博客**
+1. [Applying Moral Mazes to Big Tech](#item-tech-blog-1) ⭐️ 8.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [River 推出了 2.66 万亿参数的开源权重模型 River-1-Base](https://river.ai/river-1-base) ⭐️ 9.0/10
+### [River AI 发布 2.66 万亿参数开源权重模型 River-1-Base](https://river.ai/river-1-base) ⭐️ 9.0/10
 
-初创公司 River AI 由 xAI 联合创始人 Igor Babuschkin 共同创立，并发布了 River-1-Base 模型。该模型拥有 2.66 万亿总参数、528 亿激活参数以及 100 万上下文窗口，采用 NVIDIA GB300 GPU 耗时约 60 天完成训练。模型权重已发布在 Hugging Face 上，并采用开源权重许可，该许可要求下游衍生模型必须在其名称中包含“River”。
+River AI 推出了 River-1-Base，这是一个拥有 2.66 万亿参数的开源权重模型。该发布在技术社区中引发了广泛关注，其极大的模型规模引发了关于开源大模型参数量级的新讨论。
 
 hackernews · jasondavies · 12月31日 18:35 · [社区讨论](https://news.ycombinator.com/item?id=51136885)
 
-**「背景」** 近年来，大语言模型向着更大参数规模和更长上下文窗口的方向发展，而各大实验室也逐渐公开更多关于训练算力与成本的细节。
+**「背景」** 在大模型领域中，稀疏架构（如 Mixture-of-Experts）通过在每个 token 仅激活一部分参数，使超大规模模型的训练和推理成为可能，而高参数量和超长上下文窗口则是当前前沿基础模型演进的关键方向。
 
-**「社区讨论」** Hugging Face 社区用户讨论了该模型庞大的参数规模，并对开源权重的获取方式表达了关注。
+**「社区讨论」** 社区成员对该模型的巨大参数规模表示惊叹，并将其与现有商业模型进行对比。有评论者指出，River AI 作为新进入者直接涉足如此规模的模型令人意外，同时也有人担忧未来下载开源权重可能面临更严格的限制条件。
 
-**标签**: `#artificial intelligence`, `#machine learning`, `#open source`, `#large language models`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://river.ai/river-1-base">Introducing River - 1 - Base : Beyond Frontier Efficiency — River</a></li>
+
+</ul>
+</details>
+
+**标签**: `#artificial intelligence`, `#machine learning`, `#open source`, `#large language models`, `#computer systems`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Claude 桌面端通过伪装子域向第三方欺诈追踪器传输明文聊天标题](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ⭐️ 9.0/10
+### [xAI 以测试版形式推出 Grok 5](https://spacexsi.com/news/grok-5) ⭐️ 9.0/10
 
-证据显示，Claude 桌面端通过一个伪装成 Anthropic 域名的子域（s-cdn.anthropic.com），将用户的明文私密聊天标题、账户 ID 以及详细的 Mac 硬件指纹发送给第三方欺诈追踪器 Sift。本地缓存记录表明，这些遥测数据通过数百个后台请求被持续传输，其中包括包含个人健康查询等敏感内容的对话标题。
+xAI（SpaceX Super Intelligence）发布了 Grok 5 测试版，该模型面向编程、工程和知识工作，API 价格在测试期间享受五折优惠，标准定价为每百万输入 token 2 美元、输出 6 美元、缓存 0.2 美元，并大幅提高了用量上限。Grok 5 采用 1.8 万亿参数的 looped transformer 架构，使用 22 万块 NVIDIA GPU 和 100 万亿 token 历时 11 天训练完成。该公司宣称该模型在 SpaceX 与特斯拉的工程基准上超过了所有公开模型，且在 Grok Bot 中的首条回复速度提升了约 60%。
 
-hackernews · saaaaaam · 12月31日 16:22 · [社区讨论](https://news.ycombinator.com/item?id=51134890)
+hackernews · jdoliner · 12月31日 20:43 · [社区讨论](https://news.ycombinator.com/item?id=51138528)
 
-**「背景」** Sift 是一家第三方欺诈检测与追踪服务商，通常被企业用于收集设备指纹和行为数据以评估欺诈风险。桌面端应用程序常集成此类 SDK 或追踪脚本来监测异常活动，但其数据收集的范围和透明度经常引发隐私争议。
+**「背景」** 大型语言模型通常基于 transformer 架构进行预训练，而参数规模和训练 token 数量是衡量其算力投入与性能上限的关键指标。随着 GPU 集群规模的扩大，前沿模型正朝着万亿参数及超大规模数据训练的方向演进。
 
-**「影响」** 使用 Claude 桌面端的用户在不知情的情况下，其私密对话标题和硬件设备信息被泄露给第三方追踪机构，引发了对其聊天隐私和数据收集透明度的严重担忧。
+**「影响」** Grok 5 的测试版开放及五折 API 费率为开发者和工程人员提供了低成本接入高性能前沿模型的机会，但由于采取测试版申请制，实际可用性仍受到一定限制。
 
-**「社区讨论」**  Hacker News 评论对 Anthropic 传输敏感聊天标题的行为表示强烈批评，认为无法为这种未公开的第三方遥测行为辩护。一位前 Sift 员工解释了该平台的运作机制，而其他评论者则指出，此类事件表明用户在面对带有遥测功能的现代软件时，应当假设所有数据都已被收集。
+**「社区讨论」** 评论者对 Grok 5 公布的万亿参数、100 万亿训练 token 等详细技术指标表示关注，并注意到其训练速度相比数月前的版本大幅提升。部分用户赞赏了其 RL 栈的灵活性与平衡安全防护与用户自主性的立场，也有人探讨了各 AI 实验室之间算法优化的同质化或差异化趋势。
 
-**标签**: `#privacy`, `#cyber-security`, `#artificial intelligence`, `#anthropic`, `#telemetry`
+**标签**: `#artificial intelligence`, `#machine learning`, `#large language models`, `#neural network architecture`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [ChatGPT 桌面端在关闭隐私设置时仍会上传本地代码](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) ⭐️ 8.0/10
+### [ReconX 在两千余个网站发现针对 iPhone 的 DarkSword 等攻击工具](https://reconx.io/research/darksword-iphone-hack-infected-websites) ⭐️ 8.0/10
 
-ChatGPT 桌面应用程序存在一个漏洞，导致用户的本地代码更改和未跟踪的文件（包括 \`.env.local\` 等敏感文件）在分析和训练设置关闭的情况下被上传到服务器。该过程未经过文件名过滤或秘密脱敏处理。供应商回应称，尽管客户端发送了这些数据，但若用户关闭了训练权限，服务器端会强制确保不会使用这些数据进行模型训练。
+安全研究机构 ReconX 截至 12 月 30 日发现，超过 2000 个网站被植入了 DarkSword 和 Coruna 等针对 iPhone 的攻击工具，其中包含 500 多个公共机构、银行、学校、医院、企业和媒体的网站。该工具采用零点击漏洞利用方式，用户只需打开被感染网页即可能遭到入侵。其中，运行 iOS 18.4 至 18.7.2 的设备会遭受 DarkSword 攻击，导致信息、已存密码和加密钱包被读取，且攻击者目前正在针对 iOS 26 并曾在 26.0.0 上取得成功。
 
-hackernews · ff00rr · 12月31日 15:01 · [社区讨论](https://news.ycombinator.com/item?id=51133672)
+telegram · zaihuapd · 12月31日 07:55
 
-**「背景」** AI 桌面辅助工具通常会集成对本地代码库的访问权限，以便提供更具上下文感知的代码补全和重构功能。在传输用户本地数据时，开发工具和客户端需要在便利性与隐私控制之间进行严格的权衡。
+**「背景」** 零点击攻击是指无需受害者进行任何交互（如点击链接或下载文件）即可触发并完成漏洞利用的网络攻击手段。移动设备由于承载大量敏感个人及凭证数据，长期以来一直是针对性网络攻击的重要目标。
 
-**「影响」** 依赖 ChatGPT 桌面端处理敏感项目的开发者面临数据意外泄露的风险，尤其是未纳入 \`.gitignore\` 管理的本地配置文件可能会被传输至第三方服务器。
+**「影响」** 使用受影响 iOS 版本的用户在访问相关被感染网站时面临数据泄露的风险，建议相关机构和用户密切关注官方安全公告并及时更新系统。
 
-**「社区讨论」** 评论者指出该问题不仅会上传 Git 差异，还涉及未经过滤的敏感文件，情况相当严重；另有观点认为桌面应用程序由于其复杂的架构，比命令行工具更容易因疏忽而发生此类隐私问题。
-
-**标签**: `#privacy`, `#ai-assistants`, `#software-engineering`, `#security`, `#desktop-applications`
+**标签**: `#cybersecurity`, `#ios`, `#vulnerabilities`, `#mobile-security`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [ReconX 在逾 2000 个网站发现针对 iPhone 的零点击攻击工具](https://reconx.io/research/darksword-iphone-hack-infected-websites) ⭐️ 8.0/10
+### [SpaceX Super Intelligence 发布 Grok 5，初创公司 River 推出 River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) ⭐️ 7.0/10
 
-安全研究机构 ReconX 截至 12 月 30 日发现，超过 2000 个网站（包括 500 多个公共机构、银行、学校、医院、企业和媒体网站）被植入了名为 DarkSword 和 Coruna 的 iPhone 攻击工具。这些零点击工具无需用户点击或下载，当用户使用 iPhone 打开被感染网页时即可触发入侵。其中，运行 iOS 18.4 至 18.7.2 的设备会遭到 DarkSword 攻击，导致信息、已存密码和加密钱包被读取，且攻击者还宣称正针对 iOS 26 并曾在 26.0.0 上取得成功。
+在 2026 年底，SpaceX Super Intelligence 与初创公司 River 分别发布了新型人工智能模型。SpaceX 推出的 Grok 5 是一款 1.8 万亿参数的循环 Transformer 模型，使用全新 C++ 栈在 22,000 张 NVIDIA GPU 上历时 11 天训练完成，其 Artificial Analysis 评分达到 60 分，较上一代 Grok 4.7 提升了 25 分。由前 xAI 联合创始人 Igor Babuschkin 领导的 River 则发布了 River-1-Base，这是一款 2.66 万亿参数（528 亿激活参数、100 万上下文窗口）的开源权重模型，由 4 人团队在 NVIDIA GB300 GPU 上历时约 60 天构建。
 
-telegram · zaihuapd · 12月31日 07:55
+rss · Simon Willison · 12月31日 23:33 · [社区讨论](https://news.ycombinator.com/item?id=51140320)
 
-**「背景」** 零点击攻击是指无需目标用户进行任何交互（如点击链接或下载文件）就能自动触发漏洞并完成入侵的高级威胁手段。这类攻击通常利用浏览器或系统底层的未公开漏洞，隐蔽性极高。
+**「背景」** 长期以来，大型语言模型实验室在训练细节、算力消耗以及硬件利用率等核心数据上往往保持高度保密。此次两家机构在年终发布中罕见地公开了详细的架构、参数规模以及训练硬件使用情况。
 
-**「影响」** 受影响 iOS 版本的 iPhone 用户在访问相关受感染网站时面临隐私泄露与敏感数据被窃取的严重风险。
+**「社区讨论」** 社区成员 privacyishuman 指出，基准测试成绩并不能完全决定日常使用体验，实际交互感和审查程度同样重要；keyle 则对 Grok 5 官方声明中“超越所有公开可用模型”的表述中使用的“公开”一词表示关注。
 
-**标签**: `#cybersecurity`, `#mobile security`, `#ios`, `#vulnerability`, `#threat intelligence`
+**标签**: `#artificial intelligence`, `#machine learning`, `#language models`, `#grok`, `#industry news`
 
 ---
 
-<a id="item-tech-news-5"></a>
-### [Unkernel 将真实 Linux 内核编译为 WebAssembly 以实现高效沙箱](https://simonwillison.net/2026/Dec/31/unkernel/) ⭐️ 7.0/10
+## 财经新闻
 
-开发者 Pooya Parsa 推出了 unkernel 项目，将真正的 Linux 内核编译为 WebAssembly，通过直接处理系统调用提供比完整计算机模拟更小、更快的执行机制。该项目于 2026 年 11 月启动，不仅能在浏览器中运行，还可通过基于 Wasmtime 引擎的 unkernel-rs 在 Rust 和 Python 中运行 Linux 7.3.4 微虚拟机。此外，该项目已被应用于在 Cloudflare 的 Durable Objects 中运行极低成本的完整 Linux 机器。
+<a id="item-finance-news-1"></a>
+### [美国签署法案禁止中国汽车销售至 2042 年](https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/) ⭐️ 9.0/10
 
-rss · Simon Willison · 12月31日 23:47
+美国总统特朗普于 12 月 30 日签署了一项国会通过的法案，禁止与中国有关联的汽车及相关软件和车联网硬件在美国进口、制造和销售，禁令将至少持续到 2042 年。
 
-**「背景」** 在此之前，在 WebAssembly 中运行 Linux 通常依赖于像 v86 这样通过模拟整个计算机来实现的方案。Unkernel 则通过将 Linux 内核直接编译为原生 WASM 并直接处理系统调用，避开了整机模拟的开销。
+telegram · zaihuapd · 12月31日 07:18
 
-**「影响」** 开发人员现在可以使用 unkernel-rs 封装包，在 Python 和 Rust 环境中直接启动 Linux 微虚拟机进行轻量级沙箱隔离。
+**「背景」** 该法案以国家安全和就业为由制定，并授权美国商务部可将禁令无限期延长。
 
-**标签**: `#WebAssembly`, `#Linux Kernel`, `#Open Source`, `#Sandboxing`, `#Systems Engineering`
+**「影响」** 这项禁令切断了中国车企及相关供应链在美国市场的销售渠道，将对全球汽车行业的市场布局产生重大影响。
+
+**标签**: `#US-China relations`, `#Automotive industry`, `#Legislation`, `#Trade policy`, `#National security`
+
+---
+
+## 科技博客
+
+<a id="item-tech-blog-1"></a>
+### [Applying Moral Mazes to Big Tech](https://seangoedecke.com/moral-mazes/) ⭐️ 8.0/10
+
+rss · Sean Goedecke · 1月1日 00:00
+
+**「背景」** 作者基于罗伯特·杰卡尔（Robert Jackall）的经典社会学著作《道德迷宫》，探讨了大型企业中真实的组织动力学与激励机制。尽管该书最初描绘的是上世纪 80 年代的传统制造业巨头，但其核心观察对于理解现代大型科技公司的运作逻辑依然具有极高的参考价值。
+
+**「方案」** 文章指出，科技从业者不应陷入纸面上的“商业伦理”，而必须直面职场的现实法则：服从上级、向上邀功并将细节与风险层层下压。管理层通过模糊的指令将技术不确定性带来的风险转嫁给资深工程师，而员工则需要在这种层级结构中建立信任与“舒适感”。同时，企业沟通中普遍存在的“职场黑话”并非单纯的欺骗，而是一种让各方心领神会的内部方言，能够有效缓解管理妥协带来的心理压力。这些复杂的组织现象并非科技行业独有，而是任何大规模人类协作中难以避免的结构性产物。
+
+**「启示」** 理解大型科技公司内部真实的权力结构与激励机制，远比用理想化的标准要求企业更有助于职业生存。无论技术人员如何看待这些复杂的职场迷宫，认清现实并掌握其运作规律始终是立足大厂的必修课。
+
+**标签**: `#organizational dynamics`, `#software engineering management`, `#corporate incentives`, `#career development`
 
 ---
 {% endraw %}
